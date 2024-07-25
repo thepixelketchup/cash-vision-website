@@ -14,6 +14,7 @@ export const metadata: Metadata = {
 	icons: {
 		icon: `https://fav.farm/🖤`,
 	},
+	title: 'Cash Vision',
 }
 
 export default async function RootLayout({

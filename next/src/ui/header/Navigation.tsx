@@ -42,7 +42,7 @@ const headerMenu = [
 	},
 	{
 		text: 'Contact Us',
-		href: '/contact',
+		href: '/contact-us',
 	},
 ]
 
