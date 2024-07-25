@@ -1,30 +1,39 @@
 'use client'
 
-import { useRef } from 'react'
+import { FormEvent, useRef } from 'react'
 
 const ContactForm = () => {
-	const subRef = useRef(null)
-	const emailRef = useRef(null)
-	const messageRef = useRef(null)
+	const subRef = useRef<HTMLInputElement>(null)
+	const emailRef = useRef<HTMLInputElement>(null)
+	const messageRef = useRef<HTMLTextAreaElement>(null)
 
-	async function handleSubmit(e) {
+	async function handleSubmit(e: FormEvent) {
 		e.preventDefault()
-		const email = emailRef.current.value
-		const subject = subRef.current.value
-		const message = messageRef.current.value
+		if (emailRef.current && subRef.current && messageRef.current) {
+			const email = emailRef.current.value
+			const subject = subRef.current.value
+			const message = messageRef.current.value
 
-		const response = await fetch('api/sendEmail', {
-			method: 'POST',
-			headers: {
-				'content-type': 'application/json',
-			},
-			body: JSON.stringify({ email, subject, message }),
-		})
-		const result = await response.json()
-		if (result.success) {
-			alert('Email sent and data stored successfully')
+			try {
+				const response = await fetch('/api/sendEmail', {
+					method: 'POST',
+					headers: {
+						'Content-Type': 'application/json',
+					},
+					body: JSON.stringify({ email, subject, message }),
+				})
+				const result = await response.json()
+				if (result.success) {
+					alert('Email sent and data stored successfully')
+				} else {
+					alert(`Error: ${result.message}`)
+				}
+			} catch (error) {
+				console.error('Error sending email:', error)
+				alert('An error occurred while sending the email.')
+			}
 		} else {
-			alert(`Error: ${result.message}`)
+			alert('Please fill in all fields.')
 		}
 	}
 	return (

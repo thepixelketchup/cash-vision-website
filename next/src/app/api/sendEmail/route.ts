@@ -3,7 +3,7 @@ import nodemailer from "nodemailer";
 import { firestore } from "../../firebaseConfig";
 import { collection, addDoc } from "firebase/firestore";
 
-export async function POST(req) {
+export async function POST(req: NextRequest) {
     try {
         const { email, subject, message } = await req.json();
 
