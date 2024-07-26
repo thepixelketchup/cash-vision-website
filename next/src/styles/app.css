@@ -101,7 +101,7 @@
 	}
 
 	.action {
-		@apply _btn frosted-glass text-balance rounded border border-transparent bg-gradient-to-br from-accent/70 to-accent text-white shadow;
+		@apply _btn frosted-glass text-balance rounded border border-transparent bg-gradient-to-br from-accent/70 to-accent text-black shadow;
 	}
 
 	.action-outline {
