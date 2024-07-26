@@ -1,14 +1,15 @@
 // import { GoogleTagManager } from '@next/third-parties/google'
-import type { Metadata } from 'next'
-import SkipToContent from '@/ui/SkipToContent'
+import '@/styles/app.css'
 import Announcement from '@/ui/Announcement'
-import Header from '@/ui/header'
 import Footer from '@/ui/footer'
-import { draftMode } from 'next/headers'
-import { VisualEditing } from 'next-sanity'
+import Header from '@/ui/header'
+import SkipToContent from '@/ui/SkipToContent'
 import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
-import '@/styles/app.css'
+import type { Metadata } from 'next'
+import { VisualEditing } from 'next-sanity'
+import { draftMode } from 'next/headers'
+import Script from 'next/script'
 
 export const metadata: Metadata = {
 	icons: {
@@ -36,6 +37,10 @@ export default async function RootLayout({
 
 				<Analytics />
 				<SpeedInsights />
+				<Script
+					src="//code.tidio.co/6ldousdhdfsvriygosxf1i7xbnzjhuuf.js"
+					async
+				></Script>
 				{draftMode().isEnabled && <VisualEditing />}
 			</body>
 		</html>
