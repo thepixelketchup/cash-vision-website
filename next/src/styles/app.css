@@ -9,6 +9,10 @@
 		min-width: 0;
 	}
 
+	textarea {
+		resize: none;
+	}
+
 	[hidden] {
 		display: none !important;
 	}
