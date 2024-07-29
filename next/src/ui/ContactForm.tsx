@@ -73,16 +73,16 @@ const ContactForm = () => {
 	}
 
 	return (
-		<div className="flex max-h-[750px] flex-col gap-8 rounded-3xl bg-white p-10 shadow-xl">
+		<div className="flex w-[80%] flex-col gap-8 rounded-3xl bg-white p-4 shadow-xl md:p-10 xl:w-2/5">
 			<div>
-				<h1 className="pb-2 text-5xl font-medium">Get in Touch</h1>
-				<p className="text-lg text-gray-500">You can reach us anytime</p>
+				<h1 className="pb-2 text-3xl font-medium md:text-5xl">Get in Touch</h1>
+				<p className="text-sm text-gray-500">You can reach us anytime</p>
 			</div>
 			<form
 				onSubmit={handleSubmit}
 				className="flex h-full w-full flex-col items-center gap-3"
 			>
-				<div className="flex w-full items-center justify-center gap-5">
+				<div className="flex w-full flex-col items-center justify-center gap-3 sm:flex-row">
 					{contactFormFields.slice(0, 2).map((field, index) => (
 						<CustomInput
 							key={index}
@@ -109,7 +109,7 @@ const ContactForm = () => {
 					Submit{loading && `ting`}{' '}
 					{loading && <ClipLoader size={20} color="#fff" />}
 				</button>
-				<p className="text-center text-gray-500">
+				<p className="text-center text-sm text-gray-500 md:text-base">
 					By contacting us, you agree to our{' '}
 					<Link href="/terms-of-service" className="text-slate-800">
 						Terms of service
@@ -143,7 +143,7 @@ const CustomInput = forwardRef<
 					ref={ref as React.Ref<HTMLTextAreaElement>}
 					name={name}
 					placeholder={placeholder}
-					className="w-full rounded-2xl border border-gray-200 px-4 py-3 text-lg outline-none"
+					className="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
 					rows={8}
 				></textarea>
 			) : (
@@ -152,7 +152,7 @@ const CustomInput = forwardRef<
 					type={type}
 					name={name}
 					placeholder={placeholder}
-					className="w-full rounded-full border border-gray-200 px-4 py-3 text-lg outline-none"
+					className="w-full rounded-full border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
 				/>
 			)}
 		</>
