@@ -10,7 +10,7 @@ const headerMenu = [
 	},
 	{
 		text: 'About Us',
-		href: '/about',
+		href: '/about-us',
 	},
 	{
 		text: 'Tax',
@@ -22,7 +22,7 @@ const headerMenu = [
 	},
 	{
 		text: 'Make an Appointment',
-		href: '/appointment',
+		href: '/book-appointment',
 	},
 	{
 		text: 'Knowledge Hub',
@@ -35,10 +35,6 @@ const headerMenu = [
 	{
 		text: 'Webinars',
 		href: '/webinars',
-	},
-	{
-		text: 'FAQs',
-		href: '/faq',
 	},
 	{
 		text: 'Contact Us',
