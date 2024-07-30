@@ -6,8 +6,11 @@ export default function BookAppointment() {
 		<>
 			<div
 				className="calendly-inline-widget"
-				data-url="https://calendly.com/developer-thepixelketchup/30min?hide_event_type_details=1&hide_gdpr_banner=1"
-				style={{ minWidth: '320px', height: '700px' }}
+				data-url="https://calendly.com/developer-thepixelketchup/cash-vision"
+				style={{
+					minWidth: '320px',
+					height: '800px',
+				}}
 			></div>
 			<Script
 				type="text/javascript"
