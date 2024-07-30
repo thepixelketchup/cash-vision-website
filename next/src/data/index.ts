@@ -1,3 +1,10 @@
+export interface FAQItem {
+	heading: string
+	category: string
+	subcategory: string
+	content: string
+}
+
 export const staticpagesContent = {
 	faq: {
 		title: 'FAQs',
@@ -6,6 +13,18 @@ export const staticpagesContent = {
 				heading: 'FAQ 1',
 				category: 'mortgage',
 				subcategory: 'general',
+				content: 'Lorem Ipsum',
+			},
+			{
+				heading: 'FAQ 2',
+				category: 'tax',
+				subcategory: 'general',
+				content: 'Lorem Ipsum',
+			},
+			{
+				heading: 'FAQ 3',
+				category: 'tax',
+				subcategory: 'income-tax',
 				content: 'Lorem Ipsum',
 			},
 		],
