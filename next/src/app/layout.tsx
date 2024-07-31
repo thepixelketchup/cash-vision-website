@@ -1,6 +1,7 @@
 // import { GoogleTagManager } from '@next/third-parties/google'
 import '@/styles/app.css'
 import Announcement from '@/ui/Announcement'
+import CookieConsent from '@/ui/CookieConsent'
 import Footer from '@/ui/footer'
 import Header from '@/ui/header'
 import SkipToContent from '@/ui/SkipToContent'
@@ -31,6 +32,8 @@ export default async function RootLayout({
 				<SkipToContent />
 				{/* <Announcement /> */}
 				<Header />
+				<CookieConsent />
+
 				<main id="main-content" tabIndex={-1}>
 					{children}
 				</main>
