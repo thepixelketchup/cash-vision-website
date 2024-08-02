@@ -1,4 +1,4 @@
-import FAQComponent from '../../../../ui/FAQComponent'
+import FAQComponent from '@/ui/FAQComponent'
 
 const TaxFAQPage = ({ params }: { params: { subcategory: string } }) => {
 	const { subcategory } = params

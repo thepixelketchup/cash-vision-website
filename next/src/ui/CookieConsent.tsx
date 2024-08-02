@@ -11,9 +11,7 @@ const CookieConsent = () => {
 		setShowConsent(hasCookie('cookieConsent'))
 		let interval: any
 		if (showConsent) {
-			interval = setInterval(() => {
-				console.log('Cookies are active')
-			}, 2500)
+			console.log('Cookies accepted')
 		}
 
 		return () => {

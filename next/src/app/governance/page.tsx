@@ -1,4 +1,4 @@
-import { staticpagesContent } from '@/data'
+import { staticPagesContent } from '@/data'
 import Link from 'next/link'
 
 const page = () => {
@@ -6,12 +6,12 @@ const page = () => {
 		<div className="flex min-h-screen w-full justify-center gap-4 px-5 py-16">
 			<div className="container max-w-6xl">
 				<h2 className="text-5xl">
-					{staticpagesContent.governance.content.heading}
+					{staticPagesContent.governance.content.heading}
 				</h2>
 				<br />
 				<div className="flex items-center justify-center">
 					<ul className="grid grid-cols-1 justify-center gap-8 md:grid-cols-2 lg:grid-cols-3">
-						{staticpagesContent.governance.content.files.map((file, index) => (
+						{staticPagesContent.governance.content.files.map((file, index) => (
 							<li key={index} className="flex flex-col justify-start">
 								<InfoCard
 									name={file.name}

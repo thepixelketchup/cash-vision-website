@@ -1,37 +1,24 @@
 'use client'
 
-import { useRouter } from 'next/navigation'
-import React, { useState } from 'react'
-import { FiChevronDown, FiChevronUp } from 'react-icons/fi'
-import { FAQItem, staticpagesContent } from '../data'
-
-interface FAQComponentProps {
-	category: string
-	subcategory?: string
-}
+import React, { useMemo, useState } from 'react'
+import dynamic from 'next/dynamic'
+const Breadcrumbs = dynamic(() => import('./Breadcrumbs'))
+import { staticPagesContent } from '../data'
+import Link from 'next/link'
+import { formatSubcategoryName } from '@/lib/utils'
+import { FAQComponentProps, FAQItem } from '@/types/FaqTypes'
+import { FaChevronDown, FaChevronUp } from 'react-icons/fa6'
 
 const FAQComponent: React.FC<FAQComponentProps> = ({
 	category,
 	subcategory,
 }) => {
-	const router = useRouter()
-	const { faqItems } = staticpagesContent.faq
+	const faqItems = useMemo(() => staticPagesContent.faq.faqItems, [])
 
 	const [openIndex, setOpenIndex] = useState<number | null>(null)
 
 	const handleToggle = (index: number) => {
 		setOpenIndex(openIndex === index ? null : index)
-	}
-
-	const handleSubcategoryChange = (subcategory: string) => {
-		router.push(`/${category}/faq/${subcategory}`)
-	}
-
-	const formatSubcategoryName = (name: string) => {
-		return name
-			.split('-')
-			.map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-			.join(' ')
 	}
 
 	const filteredItems = faqItems.filter(
@@ -40,74 +27,50 @@ const FAQComponent: React.FC<FAQComponentProps> = ({
 			(!subcategory || item.subcategory === subcategory),
 	)
 
-	const subcategories = Array.from(
-		new Set(
+	const subcategories = useMemo(
+		() =>
 			faqItems
 				.filter((item) => item.category === category)
 				.map((item) => item.subcategory),
-		),
+		[faqItems, category],
 	)
 
 	return (
 		<div className="min-h-screen bg-gray-100 p-6">
 			<div className="mx-auto max-w-7xl">
-				<nav className="mb-4 text-gray-700">
-					<ol className="list-reset flex">
-						<li>
-							<a href={`/${category}/faq`} className="text-blue-600">
-								{category.charAt(0).toUpperCase() + category.slice(1)}
-							</a>
-						</li>
-						{subcategory && (
-							<>
-								<li>
-									<span className="mx-2">/</span>
-								</li>
-								<li>{formatSubcategoryName(subcategory)}</li>
-							</>
-						)}
-					</ol>
-				</nav>
+				<Breadcrumbs category={category} subcategory={subcategory} />
 				<div className="mb-4">
 					<h1 className="text-4xl font-bold text-gray-900">
-						{staticpagesContent.faq.title}
+						{staticPagesContent.faq.title}
 					</h1>
 					{!subcategory && (
-						<div className="mt-2 rounded-lg bg-white p-4 shadow-lg">
-							{subcategories.map((subcat) => (
-								<div key={subcat} className="mb-2">
-									<button
-										className="w-full rounded-lg bg-gray-200 px-4 py-2 text-left text-gray-700 focus:outline-none"
-										onClick={() => handleSubcategoryChange(subcat)}
-									>
-										{formatSubcategoryName(subcat)}
-									</button>
+						<FAQContainer>
+							{subcategories.map((subcat, index) => (
+								<div key={index} className="mb-2">
+									<Link href={`/${category}/faq/${subcat}`}>
+										<FaqButton>{formatSubcategoryName(subcat)}</FaqButton>
+									</Link>
 								</div>
 							))}
-						</div>
+						</FAQContainer>
 					)}
 				</div>
 				{subcategory && (
-					<div className="rounded-lg bg-white p-4 shadow-lg">
+					<FAQContainer>
 						{filteredItems.map((item: FAQItem, index: number) => (
 							<div key={index} className="mb-4 border-b border-gray-200">
-								<button
-									className="flex w-full justify-between rounded-lg bg-gray-100 px-4 py-2 text-left text-gray-900 focus:outline-none"
-									onClick={() => handleToggle(index)}
-								>
+								<FaqButton onClick={() => handleToggle(index)}>
 									<span>{item.heading}</span>
 									<span className="ml-4">
-										{openIndex === index ? <FiChevronUp /> : <FiChevronDown />}
+										{openIndex === index ? <FaChevronUp /> : <FaChevronDown />}
 									</span>
-								</button>
+								</FaqButton>
 								{openIndex === index && (
-									<div className="px-4 pb-2 pt-4 text-gray-700">
-										{item.content}
-									</div>
+									<div className="p-4 pb-2 text-gray-700">{item.content}</div>
 								)}
 							</div>
 						))}
-					</div>
+					</FAQContainer>
 				)}
 			</div>
 		</div>
@@ -115,3 +78,26 @@ const FAQComponent: React.FC<FAQComponentProps> = ({
 }
 
 export default FAQComponent
+
+function FaqButton({
+	children,
+	onClick,
+}: {
+	children: React.ReactNode
+	onClick?: () => void
+}) {
+	return (
+		<button
+			className="flex w-full justify-between rounded-lg bg-gray-100 px-4 py-2 text-left text-gray-800 focus:outline-none"
+			onClick={onClick}
+		>
+			{children}
+		</button>
+	)
+}
+
+function FAQContainer({ children }: { children: React.ReactNode }) {
+	return (
+		<div className="mt-2 rounded-lg bg-white p-4 shadow-lg">{children}</div>
+	)
+}
