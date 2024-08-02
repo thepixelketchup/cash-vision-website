@@ -36,6 +36,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 		{
 			url: process.env.NEXT_PUBLIC_BASE_URL + '/book-appointment',
 		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/blog',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/cookie-policy',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/book-appointment',
+		},
 	]
 
 	return [...Object.values(allPages).flat(), ...staticPages]
