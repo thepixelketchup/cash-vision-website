@@ -5,7 +5,11 @@ import processMetadata from '@/lib/processMetadata'
 
 export default async function Page() {
 	const page = await getPage()
-	return <Modules modules={page?.modules} />
+	return (
+		<>
+			<Modules modules={page?.modules} />
+		</>
+	)
 }
 
 export async function generateMetadata() {
