@@ -1,12 +1,12 @@
 import React from 'react'
-import { staticpagesContent } from '../../data'
+import { staticPagesContent } from '../../data'
 import StaticPage from '../../ui/StaticPage'
 
 const Copyright: React.FC = () => {
 	return (
 		<StaticPage
-			title={staticpagesContent.copyright.title}
-			content={staticpagesContent.copyright.content}
+			title={staticPagesContent.copyright.title}
+			content={staticPagesContent.copyright.content}
 		/>
 	)
 }

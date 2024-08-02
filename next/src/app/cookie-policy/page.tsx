@@ -1,12 +1,12 @@
 import React from 'react'
-import { staticpagesContent } from '../../data'
+import { staticPagesContent } from '../../data'
 import StaticPage from '../../ui/StaticPage'
 
 const CookiePolicy: React.FC = () => {
 	return (
 		<StaticPage
-			title={staticpagesContent.cookiePolicy.title}
-			content={staticpagesContent.cookiePolicy.content}
+			title={staticPagesContent.cookiePolicy.title}
+			content={staticPagesContent.cookiePolicy.content}
 		/>
 	)
 }

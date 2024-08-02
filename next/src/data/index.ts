@@ -1,11 +1,4 @@
-export interface FAQItem {
-	heading: string
-	category: string
-	subcategory: string
-	content: string
-}
-
-export const staticpagesContent = {
+export const staticPagesContent = {
 	faq: {
 		title: 'FAQs',
 		faqItems: [

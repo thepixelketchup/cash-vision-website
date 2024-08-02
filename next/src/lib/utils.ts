@@ -17,3 +17,12 @@ export function slug(str: string) {
 		.replace(/^-+/, '')
 		.replace(/-+$/, '')
 }
+
+export const formatSubcategoryName = (name: string) => {
+	return name.includes('-')
+		? name
+			.split('-')
+			.map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+			.join(' ')
+		: name.charAt(0).toUpperCase() + name.slice(1)
+}

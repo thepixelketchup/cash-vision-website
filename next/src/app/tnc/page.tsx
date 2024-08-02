@@ -1,12 +1,12 @@
 import React from 'react'
-import { staticpagesContent } from '../../data'
+import { staticPagesContent } from '../../data'
 import StaticPage from '../../ui/StaticPage'
 
 const TermsAndConditions: React.FC = () => {
 	return (
 		<StaticPage
-			title={staticpagesContent.tnc.title}
-			content={staticpagesContent.tnc.content}
+			title={staticPagesContent.tnc.title}
+			content={staticPagesContent.tnc.content}
 		/>
 	)
 }
