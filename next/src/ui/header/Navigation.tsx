@@ -40,6 +40,10 @@ const headerMenu = [
 		text: 'Contact Us',
 		href: '/contact-us',
 	},
+	{
+		text: 'Governance',
+		href: '/governance',
+	},
 ]
 
 export default function Menu() {
