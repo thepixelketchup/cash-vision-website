@@ -30,15 +30,15 @@ export default async function BlogList({
 	)
 
 	return (
-		<section className="section space-y-8">
-			{intro && (
-				<header className="richtext">
-					<PortableText value={intro} />
-				</header>
-			)}
+		// <section className="section space-y-8">
+		// 	{intro && (
+		// 		<header className="richtext">
+		// 			<PortableText value={intro} />
+		// 		</header>
+		// 	)}
 
-			{displayFilters && <Filtering predefinedFilters={predefinedFilters} />}
-
+		// 	{displayFilters && <Filtering predefinedFilters={predefinedFilters} />}
+		<div className="min-h-screen w-full">
 			<List
 				posts={posts}
 				predefinedFilters={predefinedFilters}
@@ -49,6 +49,7 @@ export default async function BlogList({
 						: 'carousel max-xl:full-bleed md:overflow-fade-r pb-4 [--size:320px] max-xl:px-4',
 				)}
 			/>
-		</section>
+		</div>
+		// </section>
 	)
 }
