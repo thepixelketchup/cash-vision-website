@@ -4,6 +4,8 @@ import css from './Hero.module.css'
 import heroImg from '../../assets/hero.avif'
 import Image from 'next/image'
 import Link from 'next/link'
+import CustomButton from '../CustomButton'
+import { FaSackDollar } from 'react-icons/fa6'
 
 export default function Hero({
 	content,
@@ -67,12 +69,12 @@ function CTAButtons({
 	return (
 		<div className="flex gap-5 py-5">
 			{btnInfo.map((btn, index) => (
-				<button
+				<CustomButton
 					key={index}
-					className="rounded-md bg-white px-8 py-2.5 font-medium text-black shadow-md"
-				>
-					{btn.text}
-				</button>
+					variants="loading"
+					type="button"
+					text={btn.text}
+				/>
 			))}
 		</div>
 	)

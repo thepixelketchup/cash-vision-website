@@ -10,11 +10,20 @@ const config: Config = {
 				canvas: '#fff',
 
 				accent: '#000',
+				btnPrimary: "",
+				btnSecondary: "",
+				btnDestructive: "",
+				btnOutline: "",
+				btnGray: "",
 			},
 			fontFamily: {},
 			maxHeight: {
 				fold: 'calc(100svh - var(--header-height))',
 			},
+			backgroundImage: {
+				'primary-gradient': 'linear-gradient(186.66deg, #425E8C 5.23%, #2C3F5D 76.44%)',
+				'destructive-gradient': 'linear-gradient(116.92deg, #E0B8A9 -1.96%, #B14D29 56.02%)'
+			}
 		},
 	},
 	plugins: [
