@@ -16,3 +16,9 @@ export type CustomButtonProps = {
     | 'loading'
     Icon?: IconType
 }
+
+export type BannerProps = {
+    imgUrl?: string
+    heading: string
+    subheading: string
+}

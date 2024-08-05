@@ -1,9 +1,9 @@
 import { fetchSanity, groq } from '@/lib/sanity/fetch'
-import { PortableText } from '@portabletext/react'
-import Filtering from '@/ui/modules/blog/BlogList/Filtering'
 import List from './List'
 import { stegaClean } from '@sanity/client/stega'
 import { cn } from '@/lib/utils'
+import Banner from '@/ui/Banner'
+import bannerImg from '../../../../assets/hero.avif'
 
 export default async function BlogList({
 	intro,
@@ -30,15 +30,12 @@ export default async function BlogList({
 	)
 
 	return (
-		// <section className="section space-y-8">
-		// 	{intro && (
-		// 		<header className="richtext">
-		// 			<PortableText value={intro} />
-		// 		</header>
-		// 	)}
-
-		// 	{displayFilters && <Filtering predefinedFilters={predefinedFilters} />}
 		<div className="min-h-screen w-full">
+			<Banner
+				imgUrl="https://media.istockphoto.com/id/1354201038/vector/money-or-business-or-salary-concept-illustration-with-cartoon-3d-rendered-hand-holding.jpg?s=612x612&w=0&k=20&c=NyNIXtizXiJ2BstPd57pk8DRl7hgMpQfXf4gjgQdP28="
+				heading="Privacy Statement Cash Vision"
+				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+			/>
 			<List
 				posts={posts}
 				predefinedFilters={predefinedFilters}
@@ -50,6 +47,5 @@ export default async function BlogList({
 				)}
 			/>
 		</div>
-		// </section>
 	)
 }
