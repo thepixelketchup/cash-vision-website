@@ -1,26 +1,42 @@
 export const staticPagesContent = {
 	faq: {
 		title: 'FAQs',
-		faqItems: [
-			{
-				heading: 'FAQ 1',
-				category: 'mortgage',
-				subcategory: 'general',
-				content: 'Lorem Ipsum',
-			},
-			{
-				heading: 'FAQ 2',
-				category: 'tax',
-				subcategory: 'general',
-				content: 'Lorem Ipsum',
-			},
-			{
-				heading: 'FAQ 3',
-				category: 'tax',
-				subcategory: 'income-tax',
-				content: 'Lorem Ipsum',
-			},
-		],
+		tax: {
+			general: [
+				{
+					heading: 'FAQ 1',
+					content: 'Lorem Ipsum',
+				},
+				{
+					heading: 'FAQ 2',
+					content: 'Lorem Ipsum',
+				},
+			],
+			'income-tax': [
+				{
+					heading: 'FAQ 3',
+					content: 'Lorem Ipsum',
+				},
+			],
+		},
+		mortgage: {
+			general: [
+				{
+					heading: 'FAQ 1',
+					content: 'Lorem Ipsum',
+				},
+				{
+					heading: 'FAQ 2',
+					content: 'Lorem Ipsum',
+				},
+			],
+			expat: [
+				{
+					heading: 'FAQ 3',
+					content: 'Lorem Ipsum',
+				},
+			],
+		},
 	},
 	tnc: {
 		title: 'Terms and Conditions',
