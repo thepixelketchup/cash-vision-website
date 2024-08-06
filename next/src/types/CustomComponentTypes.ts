@@ -1,5 +1,7 @@
 import { IconType } from 'react-icons'
 
+// CustomButton Component
+
 export type CustomButtonProps = {
 	text?: string
 	className?: string
@@ -17,11 +19,15 @@ export type CustomButtonProps = {
 	Icon?: IconType
 }
 
+// Banner Component
+
 export type BannerProps = {
 	imgUrl?: string
 	heading: string
 	subheading: string
 }
+
+// TabNavigation Component
 
 export type TabNavigationProps = {
 	baseUrl: string
@@ -31,4 +37,25 @@ export type TabListItemProps = {
 	baseUrl: string
 	path: string
 	label: string
+}
+
+// FAQAccordion Component
+
+export type FAQItem = {
+	heading: string
+	content: string
+}
+
+export type FAQCategory = {
+	[category: string]: FAQItem[]
+}
+
+export type FAQData = {
+	title: string
+	tax: FAQCategory
+	mortgage: FAQCategory
+}
+
+export type FAQAccordionProps = {
+	category: 'all' | 'tax' | 'mortgage'
 }
