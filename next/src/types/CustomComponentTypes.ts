@@ -8,14 +8,14 @@ export type CustomButtonProps = {
 	onClick?: () => void
 	type: 'button' | 'submit' | 'reset'
 	variants?:
-		| 'primary'
-		| 'secondary'
-		| 'destructive'
-		| 'outline'
-		| 'ghost'
-		| 'icon'
-		| 'withIcon'
-		| 'loading'
+	| 'primary'
+	| 'secondary'
+	| 'destructive'
+	| 'outline'
+	| 'ghost'
+	| 'icon'
+	| 'withIcon'
+	| 'loading'
 	Icon?: IconType
 }
 
@@ -31,6 +31,7 @@ export type BannerProps = {
 
 export type TabNavigationProps = {
 	baseUrl: string
+	className?: string
 }
 
 export type TabListItemProps = {
