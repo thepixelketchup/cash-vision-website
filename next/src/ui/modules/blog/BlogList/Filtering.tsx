@@ -2,6 +2,7 @@ import { fetchSanity, groq } from '@/lib/sanity/fetch'
 import Filter from './Filter'
 import css from './Filtering.module.css'
 import { cn } from '@/lib/utils'
+import MobileFiltering from './MobileFiltering'
 
 export default async function Filtering({
 	predefinedFilters,
@@ -23,16 +24,20 @@ export default async function Filtering({
 	)
 
 	return (
-		<fieldset>
-			<legend className="sr-only">Filter by category</legend>
-
-			<div className={cn(css.list, 'filtering group flex flex-wrap gap-1')}>
+		<>
+			<MobileFiltering filtered={filtered} />
+			<div
+				className={cn(
+					css.list,
+					'filtering group relative bottom-5 hidden flex-wrap items-center gap-1 rounded-lg bg-lightBrown md:flex',
+				)}
+			>
 				<Filter label="All" />
 
 				{filtered?.map((category, key) => (
 					<Filter label={category.title} value={category._id} key={key} />
 				))}
 			</div>
-		</fieldset>
+		</>
 	)
 }
