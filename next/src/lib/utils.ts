@@ -1,6 +1,9 @@
 import { twMerge } from 'tailwind-merge'
 import { clsx, type ClassValue } from 'clsx'
 
+export const cx = (...classNames: string[]) =>
+	classNames.filter(Boolean).join(" ");
+
 export function cn(...inputs: ClassValue[]) {
 	return twMerge(clsx(inputs))
 }
