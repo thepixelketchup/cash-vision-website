@@ -1,19 +1,13 @@
 import { fetchSanity, groq } from '@/lib/sanity/fetch'
 import List from './List'
-import { stegaClean } from '@sanity/client/stega'
-import { cn } from '@/lib/utils'
 import Banner from '@/ui/Banner'
-import TabNavigation from '@/ui/TabNavigation'
 import Filtering from './Filtering'
 
 export default async function BlogList({
-	layout,
 	limit = 100,
 	displayFilters,
 	predefinedFilters,
 }: Partial<{
-	intro: any
-	layout: 'grid' | 'carousel'
 	limit: number
 	displayFilters: boolean
 	predefinedFilters: Sanity.BlogCategory[]
