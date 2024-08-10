@@ -4,10 +4,12 @@ import { stegaClean } from '@sanity/client/stega'
 import { cn } from '@/lib/utils'
 import Banner from '@/ui/Banner'
 import TabNavigation from '@/ui/TabNavigation'
+import Filtering from './Filtering'
 
 export default async function BlogList({
 	layout,
 	limit = 100,
+	displayFilters,
 	predefinedFilters,
 }: Partial<{
 	intro: any
@@ -34,7 +36,7 @@ export default async function BlogList({
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<TabNavigation baseUrl="/blog" className="relative bottom-5" />
+			<Filtering predefinedFilters={predefinedFilters} />
 			<List posts={posts} predefinedFilters={predefinedFilters} />
 		</div>
 	)

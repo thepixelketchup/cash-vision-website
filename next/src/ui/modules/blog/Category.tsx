@@ -6,9 +6,9 @@ export default function Category({
 	label?: string
 }) {
 	return (
-		<>
-			<span className="text-accent/40">#</span>
-			{label || value?.title}
-		</>
+		<div>
+			{`${label && label[0].toUpperCase()}${label && label.slice(1)}` ||
+				`${value?.title[0].toUpperCase()}${value?.title.slice(1)}`}
+		</div>
 	)
 }
