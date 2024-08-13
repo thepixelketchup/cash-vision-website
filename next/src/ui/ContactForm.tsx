@@ -1,8 +1,8 @@
 'use client'
 
-import Link from 'next/link'
-import { FormEvent, useRef, forwardRef, useState } from 'react'
+import { FormEvent, forwardRef, useRef, useState } from 'react'
 import ClipLoader from 'react-spinners/ClipLoader'
+import CustomButton from './CustomButton'
 
 const ContactForm = () => {
 	const emailRef = useRef<HTMLInputElement>(null)
@@ -73,10 +73,14 @@ const ContactForm = () => {
 	}
 
 	return (
-		<div className="flex w-[80%] flex-col gap-8 rounded-3xl bg-white p-4 shadow-xl md:p-10 xl:w-2/5">
+		<div className="flex flex-col gap-8">
 			<div>
-				<h1 className="pb-2 text-3xl font-medium md:text-5xl">Get in Touch</h1>
-				<p className="text-sm text-gray-500">You can reach us anytime</p>
+				<h1 className="pb-2 text-3xl font-medium md:text-5xl">
+					Do you have any question or comments?
+				</h1>
+				<p className="text-lightGray text-sm">
+					We are always looking for a next great project
+				</p>
 			</div>
 			<form
 				onSubmit={handleSubmit}
@@ -102,23 +106,12 @@ const ContactForm = () => {
 						placeholder={field.placeholder}
 					/>
 				))}
-				<button
+				<CustomButton
+					variants="primary"
 					type="submit"
-					className="flex w-full items-center justify-center gap-3 rounded-full bg-slate-800 py-3 text-xl text-white transition-all duration-200 ease-in-out hover:bg-opacity-90"
-				>
-					Submit{loading && `ting`}{' '}
-					{loading && <ClipLoader size={20} color="#fff" />}
-				</button>
-				<p className="text-center text-sm text-gray-500 md:text-base">
-					By contacting us, you agree to our{' '}
-					<Link href="/terms-of-service" className="text-slate-800">
-						Terms of service
-					</Link>{' '}
-					and{' '}
-					<Link href="/privacy-policy" className="text-slate-800">
-						Privacy Policy
-					</Link>
-				</p>
+					text={loading ? 'Sending' : 'Send'}
+					className="w-1/2"
+				/>
 			</form>
 		</div>
 	)
@@ -139,21 +132,29 @@ const CustomInput = forwardRef<
 	return (
 		<>
 			{type === 'textarea' ? (
-				<textarea
-					ref={ref as React.Ref<HTMLTextAreaElement>}
-					name={name}
-					placeholder={placeholder}
-					className="w-full rounded-2xl border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
-					rows={8}
-				></textarea>
+				<div className="flex w-full flex-col gap-2">
+					<label className="font-bold text-darkBlue">
+						{name[0].toUpperCase() + name.slice(1)}
+					</label>
+					<textarea
+						ref={ref as React.Ref<HTMLTextAreaElement>}
+						name={name}
+						placeholder={placeholder}
+						className="w-full rounded-lg border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
+						rows={8}
+					></textarea>
+				</div>
 			) : (
-				<input
-					ref={ref as React.Ref<HTMLInputElement>}
-					type={type}
-					name={name}
-					placeholder={placeholder}
-					className="w-full rounded-full border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
-				/>
+				<div className="flex w-full flex-col gap-2">
+					<label className="font-bold text-darkBlue">{placeholder}</label>
+					<input
+						ref={ref as React.Ref<HTMLInputElement>}
+						type={type}
+						name={name}
+						placeholder={placeholder}
+						className="w-full rounded-lg border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
+					/>
+				</div>
 			)}
 		</>
 	)

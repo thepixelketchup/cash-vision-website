@@ -18,6 +18,12 @@ const config: Config = {
 
 				lightBrown: '#E6AA94',
 				darkBrown: '#6A2E19',
+
+				lightBlue: '#EBF2F7',
+				blue: '#C4D9E6',
+				darkBlue: '#2C3F5D',
+
+				lightGray: 'rgba(21, 20, 57, 0.4)',
 			},
 			fontFamily: {},
 			maxHeight: {

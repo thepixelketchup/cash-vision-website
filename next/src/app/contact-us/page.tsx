@@ -1,15 +1,31 @@
+import Banner from '@/ui/Banner'
 import ContactForm from '@/ui/ContactForm'
+import CustomButton from '@/ui/CustomButton'
+import { FaSquareInstagram } from 'react-icons/fa6'
+import { IoLogoFacebook } from 'react-icons/io'
+import { IoCallOutline } from 'react-icons/io5'
+import { MdOutlineEmail } from 'react-icons/md'
+import { SlLocationPin } from 'react-icons/sl'
 
 export default function Page() {
 	return (
 		<>
-			<div className="flex min-h-screen w-full flex-col items-center justify-around gap-8 bg-gradient-to-r from-blue-50 to-cyan-50 py-10 xl:flex-row">
-				<ContactUsInfo />
-				<ContactForm />
+			<Banner
+				imgUrl="https://media.istockphoto.com/id/1354201038/vector/money-or-business-or-salary-concept-illustration-with-cartoon-3d-rendered-hand-holding.jpg?s=612x612&w=0&k=20&c=NyNIXtizXiJ2BstPd57pk8DRl7hgMpQfXf4gjgQdP28="
+				heading="Privacy Statement Cash Vision"
+				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+			/>
+			<div className="flex min-h-screen w-full flex-col items-center justify-around gap-8 py-10 xl:flex-row xl:items-start">
+				<div className="w-[80%] xl:w-[30%]">
+					<ContactUsInfo />
+				</div>
+				<div className="m-10 w-[80%] xl:m-0 xl:w-[30%]">
+					<ContactForm />
+				</div>
 			</div>
-			<div className="h-screen w-full">
+			{/* <div className="h-screen w-full">
 				<Location />
-			</div>
+			</div> */}
 		</>
 	)
 }
@@ -17,22 +33,87 @@ export default function Page() {
 function ContactUsInfo() {
 	return (
 		<div className="p-7 sm:p-4 md:p-0">
-			<h1 className="pb-3 text-4xl font-medium lg:text-7xl">Contact Us</h1>
+			<h1 className="pb-3 text-3xl font-medium lg:text-5xl">
+				Come visit us or call us at
+			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				<p>
-					Email, call or complete the form to learn how
-					<br />
-					Cash Vision can solve your mortgage related problems.
+				<p className="text-lightGray text-sm">
+					We appreciate each customer and we are proud that 60% of clients come
+					back to work with us again.
 				</p>
-				<div>
-					<h3>Email:</h3>
-					<p>Tax Advice - info@cash-vision.nl</p>
-					<p>Mortgage Advice - mortgage@cash-vision.nl</p>
+				<div className="relative mt-8 max-w-md rounded-md bg-lightBlue p-4">
+					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
+						<SlLocationPin className="text-blue-darkBlue h-6 w-6 p-[1px]" />
+					</div>
+					<div className="ml-12 mt-1">
+						<h2 className="text-xl font-semibold text-darkBlue">
+							Headquarters
+						</h2>
+						<p className="mb-4 text-darkBlue">
+							Burgemeester Stramanweg 101, <br />
+							2.0.7 1101 AA Amsterdam
+						</p>
+						<h3 className="text-lg font-semibold text-darkBlue">
+							Opening Hours
+						</h3>
+						<p className="text-darkBlue">
+							Mon - Fri 9:00 am - 6:00 pm <br />
+							Sat - Sun Closed
+						</p>
+					</div>
 				</div>
-				<div>
-					<h3>Phone Number</h3>
-					<p>Tax Advice - 0639406777</p>
-					<p>Mortgage Advice - 0681091600</p>
+				<div className="relative mt-4 max-w-md rounded-md bg-lightBlue p-4">
+					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
+						<IoCallOutline className="text-blue-darkBlue h-6 w-6 p-[1px]" />
+					</div>
+					<div className="ml-12 mt-1">
+						<h2 className="text-xl font-semibold text-darkBlue">Tax</h2>
+						<p className="mb-4 text-darkBlue">0639406777</p>
+						<h3 className="text-lg font-semibold text-darkBlue">Mortgage</h3>
+						<p className="text-darkBlue">0681091600</p>
+					</div>
+				</div>
+				<div className="relative mt-4 max-w-md rounded-md bg-lightBlue p-4">
+					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
+						<MdOutlineEmail className="text-blue-darkBlue h-6 w-6 p-[1px]" />
+					</div>
+					<div className="ml-12 mt-1">
+						<h2 className="text-xl font-semibold text-darkBlue">Tax</h2>
+						<p className="mb-4 text-darkBlue">info@cash-vision.nl</p>
+						<h3 className="text-lg font-semibold text-darkBlue">Mortgage</h3>
+						<p className="text-darkBlue">mortgage@cash-vision.nl</p>
+					</div>
+				</div>
+				<div className="pt-3">
+					<hr className="h-[1px] border-none bg-darkBlue" />
+					<h2 className="pt-4 text-lg font-semibold lg:text-2xl">
+						Follow us on Socials
+					</h2>
+					<div className="grid grid-cols-3 pl-1 pt-4">
+						<div className="flex gap-1">
+							<IoLogoFacebook className="h-[21px] w-[21px]" />
+							<p className="text-sm">Facebook</p>
+						</div>
+						<div className="flex gap-1">
+							<FaSquareInstagram className="h-[21px] w-[21px]" />
+							<p className="text-sm">Instagram</p>
+						</div>
+					</div>
+				</div>
+				<div className="pt-3">
+					<hr className="h-[1px] border-none bg-darkBlue" />
+					<h2 className="pt-4 text-3xl font-semibold lg:text-5xl">
+						Prefer a call?
+					</h2>
+					<p className="text-lightGray pb-4 pt-2 text-sm">
+						You can schedule a call with us at anytime at your preferred time
+						slot. We would love to talk to you.
+					</p>
+					<CustomButton
+						variants="primary"
+						type="button"
+						text="Book an Appointment"
+					/>
 				</div>
 			</div>
 		</div>
