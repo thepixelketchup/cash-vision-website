@@ -2,10 +2,10 @@ import { cn } from '@/lib/utils'
 import Category from './Category'
 
 export default function Categories({
-	asideBlogs = false,
+	asideBlogs,
 	categories,
 }: {
-	asideBlogs: boolean
+	asideBlogs?: boolean
 	categories?: Sanity.BlogCategory[]
 }) {
 	if (!categories?.length) return null
