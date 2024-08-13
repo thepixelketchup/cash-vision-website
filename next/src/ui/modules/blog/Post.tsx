@@ -4,6 +4,7 @@ import Content from '../RichtextModule/Content'
 import { cn } from '@/lib/utils'
 import css from './Post.module.css'
 import BlogBanner from './BlogBanner'
+import BottomBanner from './BottomBanner'
 
 export default async function Post({
 	post,
@@ -20,10 +21,10 @@ export default async function Post({
 	)
 
 	return (
-		<article>
+		<article className="py-10">
 			<BlogBanner post={post} crumbs={crumbs} />
 			<div className="section grid gap-8 lg:grid-cols-[1fr,auto]">
-				<aside className="lg:sticky-below-header mx-auto w-full max-w-lg self-start [--offset:1rem] lg:order-1 lg:w-[350px]">
+				<aside className="lg:sticky-below-header mx-auto w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:w-[350px]">
 					<TableOfContents blogs={allBlogs} />
 				</aside>
 
@@ -34,6 +35,7 @@ export default async function Post({
 					<hr />
 				</Content>
 			</div>
+			<BottomBanner />
 		</article>
 	)
 }

@@ -6,7 +6,6 @@ import processMetadata from '@/lib/processMetadata'
 
 export default async function Page({ params }: Props) {
 	const allPosts = await getAllPosts()
-	console.log('All Posts')
 	const post = await getPost(params)
 	if (!post) notFound()
 	return <Post post={post} allBlogs={allPosts} />

@@ -10,7 +10,9 @@ export default function Categories({
 }) {
 	if (!categories?.length) return null
 
-	const customStyling = asideBlogs ? 'p-2 text-[10px]' : null
+	const customStyling = asideBlogs
+		? 'p-0 text-sm bg-transparent text-[rgba(21,20,57,0.3)]'
+		: null
 
 	return (
 		<ul className="flex min-w-[50px] max-w-[200px] flex-wrap gap-2">

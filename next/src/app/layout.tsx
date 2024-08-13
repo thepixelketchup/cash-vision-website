@@ -1,6 +1,4 @@
-// import { GoogleTagManager } from '@next/third-parties/google'
 import '@/styles/app.css'
-import Announcement from '@/ui/Announcement'
 import CookieConsent from '@/ui/CookieConsent'
 import Footer from '@/ui/footer'
 import Header from '@/ui/header'
@@ -11,9 +9,15 @@ import type { Metadata } from 'next'
 import { VisualEditing } from 'next-sanity'
 import { draftMode } from 'next/headers'
 import Script from 'next/script'
-import { Poppins } from 'next/font/google'
+import { Poppins, DM_Sans } from 'next/font/google'
 
 const poppins = Poppins({
+	subsets: ['latin', 'latin-ext'],
+	weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+	style: ['normal', 'italic'],
+})
+
+const dm_sans = DM_Sans({
 	subsets: ['latin', 'latin-ext'],
 	weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
 	style: ['normal', 'italic'],
@@ -33,11 +37,8 @@ export default async function RootLayout({
 }) {
 	return (
 		<html lang="en">
-			{/* <GoogleTagManager gtmId='' /> */}
-
-			<body className={poppins.className}>
+			<body className={`${dm_sans.className} ${poppins.className}`}>
 				<SkipToContent />
-				{/* <Announcement /> */}
 				<Header />
 				<CookieConsent />
 

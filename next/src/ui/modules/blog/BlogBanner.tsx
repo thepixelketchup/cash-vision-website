@@ -33,7 +33,6 @@ const BlogBanner = ({
 							internal: crumb,
 						})) as Omit<Sanity.Link[], '_type' | 'label'>
 					}
-					currentPage={post}
 				/>
 				<div className="flex h-full flex-col flex-wrap justify-center gap-x-4">
 					<Date value={post.publishDate} />
