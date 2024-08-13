@@ -25,7 +25,11 @@ const config: Config = {
 
 				lightGray: 'rgba(21, 20, 57, 0.4)',
 			},
-			fontFamily: {},
+			fontFamily: {
+				poppins: ['Poppins', 'sans-serif'],
+				dm_Sans: ['DM Sans', 'sans-serif'],
+				product_sans: ['Product Sans', 'sans-serif'],
+			},
 			maxHeight: {
 				fold: 'calc(100svh - var(--header-height))',
 			},
@@ -36,6 +40,8 @@ const config: Config = {
 					'linear-gradient(116.92deg, #E0B8A9 -1.96%, #B14D29 56.02%)',
 				'banner-gradient':
 					'linear-gradient(103.71deg, #F7E8D3 32.55%, #E4B16A 100%)',
+				'banner-gradient-reversed':
+					'linear-gradient(103.71deg, #F7E8D3 32.55%, #FFFFFF 100%)',
 			},
 		},
 	},

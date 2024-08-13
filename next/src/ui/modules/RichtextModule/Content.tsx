@@ -10,25 +10,34 @@ export default function Content({
 	children,
 }: { value: any } & React.HTMLProps<HTMLDivElement>) {
 	return (
-		<div
-			className={cn(
-				'richtext mx-auto w-full space-y-[1em] [&>:first-child]:!mt-0',
-				className,
-			)}
-		>
+		<div className={cn('space-y-[1em] [&>:first-child]:!mt-0', className)}>
 			<PortableText
 				value={value}
 				components={{
 					block: {
-						h2: (node) => <AnchoredHeading as="h2" {...node} />,
-						h3: (node) => <AnchoredHeading as="h3" {...node} />,
-						h4: (node) => <AnchoredHeading as="h4" {...node} />,
-						h5: (node) => <AnchoredHeading as="h5" {...node} />,
-						h6: (node) => <AnchoredHeading as="h6" {...node} />,
+						h1: (node) => <RichTextLine Tag="h1">{node.children}</RichTextLine>,
+						h2: (node) => (
+							<RichTextLine Tag="h2" className="text-[32px]">
+								{node.children}
+							</RichTextLine>
+						),
+						h3: (node) => <RichTextLine Tag="h3">{node.children}</RichTextLine>,
+						h4: (node) => (
+							<RichTextLine Tag="h4" className="text-[22px] font-medium">
+								{node.children}
+							</RichTextLine>
+						),
+						h5: (node) => <RichTextLine Tag="h5">{node.children}</RichTextLine>,
+						h6: (node) => <RichTextLine Tag="h6">{node.children}</RichTextLine>,
 						blockquote: ({ children }) => (
 							<blockquote className="border-l-2 pl-4">
 								<p>{children}</p>
 							</blockquote>
+						),
+						normal: (node) => (
+							<RichTextLine Tag="p" className="font-medium">
+								{node.children}
+							</RichTextLine>
 						),
 					},
 					types: {
@@ -41,4 +50,16 @@ export default function Content({
 			{children}
 		</div>
 	)
+}
+
+function RichTextLine({
+	Tag,
+	children,
+	className,
+}: {
+	Tag: keyof JSX.IntrinsicElements
+	children: React.ReactNode
+	className?: string
+}) {
+	return <Tag className={cn(className)}>{children}</Tag>
 }

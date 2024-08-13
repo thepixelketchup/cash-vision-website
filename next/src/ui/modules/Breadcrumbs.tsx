@@ -10,7 +10,7 @@ export default async function Breadcrumbs({
 	currentPage: Sanity.Page | Sanity.BlogPost
 }>) {
 	return (
-		<nav className="section py-4 text-sm">
+		<nav className="w-full py-4 text-left text-sm">
 			<ol
 				className="flex flex-wrap items-center gap-x-2 gap-y-1"
 				itemScope
