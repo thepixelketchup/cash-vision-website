@@ -11,6 +11,13 @@ import type { Metadata } from 'next'
 import { VisualEditing } from 'next-sanity'
 import { draftMode } from 'next/headers'
 import Script from 'next/script'
+import { Poppins } from 'next/font/google'
+
+const poppins = Poppins({
+	subsets: ['latin', 'latin-ext'],
+	weight: ['100', '200', '300', '400', '500', '600', '700', '800', '900'],
+	style: ['normal', 'italic'],
+})
 
 export const metadata: Metadata = {
 	icons: {
@@ -28,7 +35,7 @@ export default async function RootLayout({
 		<html lang="en">
 			{/* <GoogleTagManager gtmId='' /> */}
 
-			<body className="bg-canvas text-ink">
+			<body className={poppins.className}>
 				<SkipToContent />
 				{/* <Announcement /> */}
 				<Header />

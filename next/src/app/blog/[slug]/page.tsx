@@ -5,9 +5,11 @@ import Post from '@/ui/modules/blog/Post'
 import processMetadata from '@/lib/processMetadata'
 
 export default async function Page({ params }: Props) {
+	const allPosts = await getAllPosts()
+	console.log('All Posts')
 	const post = await getPost(params)
 	if (!post) notFound()
-	return <Post post={post} />
+	return <Post post={post} allBlogs={allPosts} />
 }
 
 export async function generateMetadata({ params }: Props) {
@@ -47,6 +49,20 @@ async function getPost(params: Props['params']) {
 	)
 }
 
+async function getAllPosts(limit: number = 10) {
+	return await fetchSanity<Sanity.BlogPost[]>(
+		groq`*[_type == 'blog.post'][0...$limit]|order(publishDate desc){
+			...,
+			categories[]->
+		}`,
+		{
+			params: { limit },
+			tags: ['posts'],
+		},
+	)
+}
+
 type Props = {
 	params: { slug?: string }
+	allPosts: Sanity.BlogPost[]
 }
