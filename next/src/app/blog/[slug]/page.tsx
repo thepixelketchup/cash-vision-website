@@ -63,5 +63,4 @@ async function getAllPosts(limit: number = 10) {
 
 type PageProps = {
 	params: { slug?: string }
-	allPosts: Sanity.BlogPost[]
 }
