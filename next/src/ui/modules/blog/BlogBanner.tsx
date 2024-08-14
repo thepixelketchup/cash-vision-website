@@ -11,14 +11,16 @@ const BlogBanner = ({
 	post: Sanity.BlogPost
 	crumbs: Sanity.Page[]
 }) => {
-	const { src } = useNextSanityImage(client, post.metadata.image)
+	const imageProps = useNextSanityImage(client, post.metadata.image ?? null)
 
 	return (
 		<header
 			className="flex h-[60vh] items-center justify-center md:p-10"
 			style={{
-				background: `linear-gradient(103.71deg, rgba(247, 232, 211, 0.7) 32.55%, transparent), url(${src})`,
-				backgroundSize: 'cover',
+				background: imageProps?.src
+					? `linear-gradient(103.71deg, rgba(247, 232, 211, 0.7) 32.55%, transparent), url(${imageProps.src})`
+					: 'linear-gradient(103.71deg, rgba(247, 232, 211, 0.7) 32.55%, transparent)',
+				backgroundSize: imageProps?.src ? 'cover' : undefined,
 				backgroundPosition: 'center',
 				backgroundRepeat: 'no-repeat',
 				minHeight: '60vh',
