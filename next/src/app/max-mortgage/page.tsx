@@ -1,0 +1,23 @@
+import Script from 'next/script'
+
+const page = () => {
+	return (
+		<div>
+			<iframe
+				data-hypotheekbond-tool="maxmortgage-iframe"
+				data-auto-scrolling="enabled"
+				src="https://07c0bc1c-0d9b-45ea-9278-6a3927522b4d.tools.hypotheekbond.nl/maxmortgage"
+				style={{ width: '100%' }}
+				scrolling="no"
+				referrerPolicy="origin"
+				allowTransparency={true}
+			></iframe>
+			<Script
+				type="text/javascript"
+				src="https://s.hstatic.nl/js/iframe/iframeResizer.min.js"
+			></Script>
+		</div>
+	)
+}
+
+export default page
