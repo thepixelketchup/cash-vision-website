@@ -4,14 +4,14 @@ import { notFound } from 'next/navigation'
 import Post from '@/ui/modules/blog/Post'
 import processMetadata from '@/lib/processMetadata'
 
-export default async function Page({ params }: Props) {
+export default async function Page({ params }: PageProps) {
 	const allPosts = await getAllPosts()
 	const post = await getPost(params)
 	if (!post) notFound()
 	return <Post post={post} allBlogs={allPosts} />
 }
 
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params }: PageProps) {
 	const post = await getPost(params)
 	if (!post) notFound()
 	return processMetadata(post)
@@ -25,7 +25,7 @@ export async function generateStaticParams() {
 	return slugs.map((slug) => ({ slug }))
 }
 
-async function getPost(params: Props['params']) {
+async function getPost(params: PageProps['params']) {
 	return await fetchSanity<Sanity.BlogPost>(
 		groq`*[_type == 'blog.post' && metadata.slug.current == $slug][0]{
 			...,
@@ -61,7 +61,7 @@ async function getAllPosts(limit: number = 10) {
 	)
 }
 
-type Props = {
+type PageProps = {
 	params: { slug?: string }
 	allPosts: Sanity.BlogPost[]
 }

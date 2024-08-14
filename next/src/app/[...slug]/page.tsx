@@ -5,13 +5,13 @@ import { notFound } from 'next/navigation'
 import Modules from '@/ui/modules'
 import processMetadata from '@/lib/processMetadata'
 
-export default async function Page({ params }: Props) {
+export default async function Page({ params }: PageProps) {
 	const page = await getPage(params)
 	if (!page) notFound()
 	return <Modules modules={page?.modules} page={page} />
 }
 
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params }: PageProps) {
 	const page = await getPage(params)
 	if (!page) notFound()
 	return processMetadata(page)
@@ -29,7 +29,7 @@ export async function generateStaticParams() {
 	return slugs.map((slug) => ({ slug: slug.split('/') }))
 }
 
-async function getPage(params: Props['params']) {
+async function getPage(params: PageProps['params']) {
 	return await fetchSanity<Sanity.Page>(
 		groq`*[
 			_type == 'page' &&
@@ -50,6 +50,6 @@ async function getPage(params: Props['params']) {
 	)
 }
 
-type Props = {
+type PageProps = {
 	params: { slug?: string[] }
 }
