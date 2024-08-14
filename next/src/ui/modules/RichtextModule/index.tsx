@@ -26,7 +26,7 @@ export default function RichtextModule({
 						stegaClean(tocPosition) === 'right' && 'lg:order-last',
 					)}
 				>
-					<TableOfContents headings={headings} />
+					{/* <TableOfContents headings={headings} /> */}
 				</aside>
 			)}
 
