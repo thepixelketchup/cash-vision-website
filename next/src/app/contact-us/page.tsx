@@ -1,11 +1,54 @@
 import Banner from '@/ui/Banner'
 import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
+import { IconType } from 'react-icons'
 import { FaSquareInstagram } from 'react-icons/fa6'
 import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
+
+const contactInfoData = [
+	{
+		icon: SlLocationPin,
+		content: [
+			{
+				heading: 'Headquarters',
+				subheading: `Burgemeester Stramanweg 101, <br /> 2.0.7 1101 AA Amsterdam`,
+			},
+			{
+				heading: 'Opening Hours',
+				subheading: `Mon - Fri 9:00 am - 6:00 pm <br /> Sat - Sun Closed`,
+			},
+		],
+	},
+	{
+		icon: IoCallOutline,
+		content: [
+			{
+				heading: 'Tax',
+				subheading: `0639406777`,
+			},
+			{
+				heading: 'Mortgage',
+				subheading: `0681091600`,
+			},
+		],
+	},
+	{
+		icon: MdOutlineEmail,
+		content: [
+			{
+				heading: 'Tax',
+				subheading: `info@cash-vision.nl`,
+			},
+			{
+				heading: 'Mortgage',
+				subheading: `mortgage@cash-vision.nl`,
+			},
+		],
+	},
+]
 
 export default function Page() {
 	return (
@@ -33,63 +76,23 @@ export default function Page() {
 function ContactUsInfo() {
 	return (
 		<div className="p-7 sm:p-4 md:p-0">
-			<h1 className="pb-3 text-3xl font-medium lg:text-5xl">
+			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
 				Come visit us or call us at
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				<p className="text-lightGray text-sm">
+				<p className="text-sm text-lightGray">
 					We appreciate each customer and we are proud that 60% of clients come
 					back to work with us again.
 				</p>
-				<div className="relative mt-8 max-w-md rounded-md bg-lightBlue p-4">
-					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
-						<SlLocationPin className="text-blue-darkBlue h-6 w-6 p-[1px]" />
-					</div>
-					<div className="ml-12 mt-1">
-						<h2 className="text-xl font-semibold text-darkBlue">
-							Headquarters
-						</h2>
-						<p className="mb-4 text-darkBlue">
-							Burgemeester Stramanweg 101, <br />
-							2.0.7 1101 AA Amsterdam
-						</p>
-						<h3 className="text-lg font-semibold text-darkBlue">
-							Opening Hours
-						</h3>
-						<p className="text-darkBlue">
-							Mon - Fri 9:00 am - 6:00 pm <br />
-							Sat - Sun Closed
-						</p>
-					</div>
-				</div>
-				<div className="relative mt-4 max-w-md rounded-md bg-lightBlue p-4">
-					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
-						<IoCallOutline className="text-blue-darkBlue h-6 w-6 p-[1px]" />
-					</div>
-					<div className="ml-12 mt-1">
-						<h2 className="text-xl font-semibold text-darkBlue">Tax</h2>
-						<p className="mb-4 text-darkBlue">0639406777</p>
-						<h3 className="text-lg font-semibold text-darkBlue">Mortgage</h3>
-						<p className="text-darkBlue">0681091600</p>
-					</div>
-				</div>
-				<div className="relative mt-4 max-w-md rounded-md bg-lightBlue p-4">
-					<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
-						<MdOutlineEmail className="text-blue-darkBlue h-6 w-6 p-[1px]" />
-					</div>
-					<div className="ml-12 mt-1">
-						<h2 className="text-xl font-semibold text-darkBlue">Tax</h2>
-						<p className="mb-4 text-darkBlue">info@cash-vision.nl</p>
-						<h3 className="text-lg font-semibold text-darkBlue">Mortgage</h3>
-						<p className="text-darkBlue">mortgage@cash-vision.nl</p>
-					</div>
-				</div>
+				{contactInfoData.map((data, index) => (
+					<ContactCard key={index} Icon={data.icon} content={data.content} />
+				))}
 				<div className="pt-3">
 					<hr className="h-[1px] border-none bg-darkBlue" />
 					<h2 className="pt-4 text-lg font-semibold lg:text-2xl">
 						Follow us on Socials
 					</h2>
-					<div className="grid grid-cols-3 pl-1 pt-4">
+					<div className="flex items-center gap-5 pl-1 pt-4">
 						<div className="flex gap-1">
 							<IoLogoFacebook className="h-[21px] w-[21px]" />
 							<p className="text-sm">Facebook</p>
@@ -105,7 +108,7 @@ function ContactUsInfo() {
 					<h2 className="pt-4 text-3xl font-semibold lg:text-5xl">
 						Prefer a call?
 					</h2>
-					<p className="text-lightGray pb-4 pt-2 text-sm">
+					<p className="pb-4 pt-2 text-sm text-lightGray">
 						You can schedule a call with us at anytime at your preferred time
 						slot. We would love to talk to you.
 					</p>
@@ -115,6 +118,37 @@ function ContactUsInfo() {
 						text="Book an Appointment"
 					/>
 				</div>
+			</div>
+		</div>
+	)
+}
+
+function ContactCard({
+	Icon,
+	content,
+}: {
+	Icon: IconType
+	content: Record<string, string>[]
+}) {
+	return (
+		<div className="relative mt-8 max-w-md rounded-md bg-lightBlue p-4">
+			<div className="absolute -top-4 left-4 rounded-full bg-blue p-2 shadow-md">
+				<Icon className="text-blue-darkBlue h-6 w-6 p-[1px]" />
+			</div>
+			<div className="ml-12 mr-5 mt-1 text-darkBlue">
+				{content.map((data, index) => (
+					<div className="flex flex-col gap-1" key={index}>
+						<h2
+							className={`font-semibold ${index == 0 ? 'text-xl' : 'text-lg'}`}
+						>
+							{data.heading}
+						</h2>
+						<p
+							className={index == 0 ? 'mb-4' : ''}
+							dangerouslySetInnerHTML={{ __html: data.subheading }}
+						/>
+					</div>
+				))}
 			</div>
 		</div>
 	)
