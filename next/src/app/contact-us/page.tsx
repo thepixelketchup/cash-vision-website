@@ -33,11 +33,11 @@ export default function Page() {
 function ContactUsInfo() {
 	return (
 		<div className="p-7 sm:p-4 md:p-0">
-			<h1 className="pb-3 text-3xl font-medium lg:text-5xl">
+			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
 				Come visit us or call us at
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				<p className="text-lightGray text-sm">
+				<p className="text-sm text-lightGray">
 					We appreciate each customer and we are proud that 60% of clients come
 					back to work with us again.
 				</p>
@@ -105,7 +105,7 @@ function ContactUsInfo() {
 					<h2 className="pt-4 text-3xl font-semibold lg:text-5xl">
 						Prefer a call?
 					</h2>
-					<p className="text-lightGray pb-4 pt-2 text-sm">
+					<p className="pb-4 pt-2 text-sm text-lightGray">
 						You can schedule a call with us at anytime at your preferred time
 						slot. We would love to talk to you.
 					</p>
