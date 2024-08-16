@@ -21,7 +21,7 @@ export default async function Post({
 	)
 
 	return (
-		<article className="w-full max-w-2xl pb-10">
+		<article className="w-full pb-10">
 			<BlogBanner post={post} crumbs={crumbs} />
 			<div className="section grid gap-8 lg:grid-cols-[1fr,auto]">
 				<aside className="lg:sticky-below-header mx-auto hidden w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
