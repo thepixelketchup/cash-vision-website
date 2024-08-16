@@ -46,6 +46,7 @@ const config: Config = {
 			},
 			boxShadow: {
 				all: '0 4px 8px rgba(0, 0, 0, 0.1), 0 -4px 8px rgba(0, 0, 0, 0.1), 4px 0 8px rgba(0, 0, 0, 0.1), -4px 0 8px rgba(0, 0, 0, 0.1)',
+				'inset-custom': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.1)',
 			},
 		},
 	},
