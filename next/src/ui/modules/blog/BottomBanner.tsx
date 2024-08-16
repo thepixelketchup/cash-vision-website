@@ -4,28 +4,26 @@ import CustomButton from '@/ui/CustomButton'
 
 const BottomBanner = () => {
 	return (
-		<div className="mb-10 mt-20 flex h-[30vh] w-full items-center justify-center">
-			<div className="flex h-full w-[65%] items-center justify-around rounded bg-opacity-70 bg-banner-gradient-reversed shadow-xl">
-				<div className="flex h-full flex-col justify-center gap-5">
-					<div>
-						<h1 className="text-3xl font-bold">
-							Want to get a personal advice?
-						</h1>
-						<p className="w-[30rem] text-lg">
-							There are no charges applied to this call. Please feel free to
-							schedule it at your own convenience.{' '}
-						</p>
-					</div>
+		<div className="mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center md:h-[30vh]">
+			<div className="flex h-full w-[90%] flex-col items-center justify-around rounded bg-opacity-70 bg-banner-gradient-reversed p-6 shadow-xl md:w-[65%] md:flex-row md:p-10">
+				<div className="flex w-full flex-col justify-center gap-5 text-center md:text-left">
+					<h1 className="text-2xl font-bold md:text-3xl">
+						Want to get personal advice?
+					</h1>
+					<p className="w-full text-base md:w-[30rem] md:text-lg">
+						There are no charges applied to this call. Please
+						<br /> feel free to schedule it at your own convenience.
+					</p>
 					<CustomButton
 						type="button"
 						text="Book an Appointment"
-						className="w-[300px]"
+						className="w-full lg:w-[300px]"
 					/>
 				</div>
 				<Image
 					src={bottomBanner}
 					alt="bottom-banner"
-					className="relative bottom-10 aspect-auto w-[350px]"
+					className="relative bottom-0 hidden aspect-auto w-[200px] md:bottom-10 lg:block lg:w-[300px]"
 				/>
 			</div>
 		</div>

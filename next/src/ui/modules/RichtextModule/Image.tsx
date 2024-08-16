@@ -11,7 +11,7 @@ export default function Image({
 	return (
 		<figure className="max-lg:full-bleed !mb-4 !mt-8 space-y-2 text-center md:![grid-column:bleed]">
 			<Img
-				className="mx-auto max-h-svh w-auto bg-neutral-50"
+				className="mx-auto max-h-svh w-[90%] bg-neutral-50 md:w-full"
 				image={value}
 				imageWidth={1500}
 			/>
