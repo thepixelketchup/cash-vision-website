@@ -21,16 +21,19 @@ export default async function Post({
 	)
 
 	return (
-		<article className="py-10">
+		<article className="w-full max-w-2xl pb-10">
 			<BlogBanner post={post} crumbs={crumbs} />
 			<div className="section grid gap-8 lg:grid-cols-[1fr,auto]">
-				<aside className="lg:sticky-below-header mx-auto w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:w-[350px]">
+				<aside className="lg:sticky-below-header mx-auto hidden w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
 					<TableOfContents blogs={allBlogs} />
 				</aside>
 
 				<Content
 					value={post.body}
-					className={cn(css.body, 'min-h-screen w-[90%]')}
+					className={cn(
+						css.body,
+						'mx-auto min-h-screen w-full px-5 text-justify lg:w-[90%]',
+					)}
 				>
 					<hr />
 				</Content>

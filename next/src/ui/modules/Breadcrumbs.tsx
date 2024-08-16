@@ -1,3 +1,4 @@
+import { cn } from '@/lib/utils'
 import { Fragment } from 'react'
 import CTA from '@/ui/CTA'
 import { stegaClean } from '@sanity/client/stega'
@@ -5,12 +6,14 @@ import { stegaClean } from '@sanity/client/stega'
 export default async function Breadcrumbs({
 	crumbs,
 	currentPage,
+	className,
 }: Partial<{
 	crumbs: Sanity.Link[]
 	currentPage: Sanity.Page | Sanity.BlogPost
+	className: string
 }>) {
 	return (
-		<nav className="w-full py-4 text-left text-sm">
+		<nav className={cn('w-full py-4 text-left text-sm', className)}>
 			<ol
 				className="flex flex-wrap items-center gap-x-2 gap-y-1"
 				itemScope
