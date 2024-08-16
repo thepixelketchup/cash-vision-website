@@ -5,6 +5,7 @@ import { cn } from '@/lib/utils'
 import css from './Post.module.css'
 import BlogBanner from './BlogBanner'
 import BottomBanner from './BottomBanner'
+import ProgressBar from '@/ui/ProgressBar'
 
 export default async function Post({
 	post,
@@ -22,6 +23,7 @@ export default async function Post({
 
 	return (
 		<article className="w-full pb-10">
+			<ProgressBar />
 			<BlogBanner post={post} crumbs={crumbs} />
 			<div className="section grid gap-8 lg:grid-cols-[1fr,auto]">
 				<aside className="lg:sticky-below-header mx-auto hidden w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
