@@ -13,7 +13,7 @@ export default function BookAppointment() {
 						Schedule a call in just a few clicks!
 					</h1>
 				</div>
-				<div className="sm:shadow-all my-10 w-full sm:w-4/5 lg:mx-10 lg:w-2/5">
+				<div className="sm:shadow-all my-10 w-full sm:w-4/5 lg:mx-10 lg:mt-0 lg:w-2/5 xl:w-[35%] 2xl:w-[30%]">
 					<div
 						className="calendly-inline-widget"
 						data-url="https://calendly.com/developer-thepixelketchup/cash-vision?hide_event_type_details=1"
