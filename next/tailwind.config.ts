@@ -24,6 +24,7 @@ const config: Config = {
 				darkBlue: '#2C3F5D',
 
 				lightGray: 'rgba(21, 20, 57, 0.4)',
+				beige: 'rgba(253, 250, 246, 1)',
 			},
 			fontFamily: {
 				poppins: ['Poppins', 'sans-serif'],
@@ -42,6 +43,9 @@ const config: Config = {
 					'linear-gradient(103.71deg, #F7E8D3 32.55%, #E4B16A 100%)',
 				'banner-gradient-reversed':
 					'linear-gradient(103.71deg, #F7E8D3 32.55%, #FFFFFF 100%)',
+			},
+			boxShadow: {
+				all: '0 4px 8px rgba(0, 0, 0, 0.1), 0 -4px 8px rgba(0, 0, 0, 0.1), 4px 0 8px rgba(0, 0, 0, 0.1), -4px 0 8px rgba(0, 0, 0, 0.1)',
 			},
 		},
 	},
