@@ -26,7 +26,7 @@ export default async function BlogList({
 	return (
 		<div className="flex min-h-screen w-full flex-col items-center justify-center">
 			<Banner
-				imgUrl="https://media.istockphoto.com/id/1354201038/vector/money-or-business-or-salary-concept-illustration-with-cartoon-3d-rendered-hand-holding.jpg?s=612x612&w=0&k=20&c=NyNIXtizXiJ2BstPd57pk8DRl7hgMpQfXf4gjgQdP28="
+				imgUrl="https://images.unsplash.com/photo-1485113771930-4e8b61c60d64?q=80&w=2970&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>

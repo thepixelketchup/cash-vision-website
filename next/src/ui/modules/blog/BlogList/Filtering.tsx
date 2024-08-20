@@ -23,6 +23,8 @@ export default async function Filtering({
 			predefinedFilters.some((filter) => filter._id === category._id),
 	)
 
+	console.log('FILTERS: ', filtered)
+
 	return (
 		<>
 			<MobileFiltering filtered={filtered} />

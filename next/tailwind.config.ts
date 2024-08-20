@@ -27,6 +27,10 @@ const config: Config = {
 				beige: 'rgba(253, 250, 246, 1)',
 				"beige-dark": 'rgba(212, 140, 39, 1)'
 			},
+			padding: {
+				sides: "138px",
+				mobileSides: "40px"
+			},
 			fontFamily: {
 				poppins: ['Poppins', 'sans-serif'],
 				dm_Sans: ['DM Sans', 'sans-serif'],
@@ -43,7 +47,7 @@ const config: Config = {
 				'banner-gradient':
 					'linear-gradient(103.71deg, #F7E8D3 32.55%, #E4B16A 100%)',
 				'banner-gradient-reversed':
-					'linear-gradient(103.71deg, #F7E8D3 32.55%, #FFFFFF 100%)',
+					'linear-gradient(103.71deg, #F7E8D3 23.44%, rgba(173, 162, 148, 0) 100%)',
 			},
 			boxShadow: {
 				all: '0 4px 8px rgba(0, 0, 0, 0.1), 0 -4px 8px rgba(0, 0, 0, 0.1), 4px 0 8px rgba(0, 0, 0, 0.1), -4px 0 8px rgba(0, 0, 0, 0.1)',
