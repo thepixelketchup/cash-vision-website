@@ -326,4 +326,29 @@
 	.anim-fade-to-b {
 		--y: -1rem;
 	}
+
+	.center {
+		width: 30px;
+	}
+
+	.center:before,
+	.center:after,
+	.center div {
+		background: #000;
+		content: '';
+		display: block;
+		height: 3px;
+		border-radius: 300px;
+		margin: 7px 0;
+		transition: 0.5s;
+	}
+	.center.clicked:before {
+		transform: translateY(12px) rotate(135deg);
+	}
+	.center.clicked:after {
+		transform: translateY(-8px) rotate(-135deg);
+	}
+	.center.clicked div {
+		transform: scale(0);
+	}
 }
