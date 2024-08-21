@@ -38,14 +38,9 @@ export default function List({
 	}
 
 	return (
-		<Container className="my-20">
-			<div className="grid gap-10 md:grid-cols-2 lg:gap-10">
-				{filtered.slice(0, 2).map((post, index) => (
-					<PostPreview key={index} post={post} />
-				))}
-			</div>
-			<div className="mt-10 grid gap-10 md:grid-cols-2 lg:gap-10 xl:grid-cols-3">
-				{filtered.slice(2, 14).map((post, index) => (
+		<Container className="px-mobileSides my-10">
+			<div className="grid gap-10 md:grid-cols-2 lg:gap-10 xl:grid-cols-3">
+				{filtered.map((post, index) => (
 					<PostPreview key={index} post={post} />
 				))}
 			</div>

@@ -2,20 +2,18 @@ import { BannerProps } from '@/types/CustomComponentTypes'
 
 const Banner: React.FC<BannerProps> = ({ heading, subheading, imgUrl }) => {
 	return (
-		<div className="bg-banner-gradient flex h-[60vh] w-full items-center justify-center border border-gray-200">
-			<div className="container flex h-full flex-col-reverse items-center px-4 py-8 md:flex-row md:justify-around md:py-0">
+		<div className="px-mobileSides flex min-h-[60vh] w-full items-center justify-center border border-gray-200 bg-banner-gradient">
+			<div className="container flex h-full flex-col-reverse items-center px-0 py-8 md:flex-row md:justify-between md:px-5 md:py-0">
 				<div className="flex h-full w-full flex-col justify-center gap-3 text-left text-[#1E0E62] md:w-2/5">
-					<h1 className="text-3xl font-bold sm:text-4xl md:text-5xl">
+					<h1 className="text-2xl font-bold sm:text-3xl md:text-4xl">
 						{heading}
 					</h1>
-					<p className="text-sm font-medium sm:text-base md:text-lg">
-						{subheading}
-					</p>
+					<p className="md:text-md text-sm font-medium">{subheading}</p>
 				</div>
 				<img
 					src={imgUrl}
 					alt="banner-img"
-					className="mt-4 aspect-auto w-[60%] max-w-xs mix-blend-multiply sm:mt-0 sm:w-[50%] md:h-[60%] md:w-[40%] lg:h-[80%]"
+					className="mt-4 aspect-auto w-full mix-blend-multiply sm:mt-0 sm:w-[50%] md:h-[60%] md:w-[40%]"
 				/>
 			</div>
 		</div>

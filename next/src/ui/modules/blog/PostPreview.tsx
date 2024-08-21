@@ -2,7 +2,8 @@ import Link from 'next/link'
 import processUrl from '@/lib/processUrl'
 import Img from '@/ui/Img'
 import Date from '@/ui/Date'
-import Categories from './Categories'
+import { cn } from '@/lib/utils'
+import Category from './Category'
 
 export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
 	return (
@@ -17,11 +18,35 @@ export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
 					imageWidth={800}
 				/>
 			</figure>
+			<PreviewCategories categories={post.categories} />
 			<div className="h3 group-hover:underline">{post.metadata.title}</div>
 			<div className="flex flex-wrap gap-x-4">
 				<Date value={post.publishDate} />
-				<Categories categories={post.categories} />
 			</div>
 		</Link>
+	)
+}
+
+function PreviewCategories({
+	asideBlogs,
+	categories,
+}: {
+	asideBlogs?: boolean
+	categories?: Sanity.BlogCategory[]
+}) {
+	if (!categories?.length) return null
+
+	const customStyling = asideBlogs
+		? 'p-0 text-sm bg-transparent text-[rgba(21,20,57,0.3)]'
+		: null
+
+	return (
+		<ul className="flex flex-wrap gap-2">
+			{categories.map((category, key) => (
+				<li key={key} className={cn('text-md flex text-black', customStyling)}>
+					#<Category value={category} label={category.title} />
+				</li>
+			))}
+		</ul>
 	)
 }

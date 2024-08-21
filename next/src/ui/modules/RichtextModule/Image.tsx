@@ -9,9 +9,9 @@ export default function Image({
 	}
 }) {
 	return (
-		<figure className="max-lg:full-bleed !mb-4 !mt-8 space-y-2 text-center md:![grid-column:bleed]">
+		<figure className="max-lg:full-bleed !mb-4 !mt-8 flex items-center justify-center space-y-2 text-center md:![grid-column:bleed]">
 			<Img
-				className="mx-auto max-h-svh w-[90%] bg-neutral-50 md:w-full"
+				className="px-mobileSides max-h-svh bg-neutral-50 md:w-full md:px-0"
 				image={value}
 				imageWidth={1500}
 			/>

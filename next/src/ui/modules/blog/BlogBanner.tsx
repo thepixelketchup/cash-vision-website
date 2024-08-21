@@ -17,7 +17,7 @@ const BlogBanner = ({
 	const imageProps = useNextSanityImage(client, post.metadata.image ?? null)
 
 	return (
-		<header className="flex flex-col items-center justify-center bg-banner-gradient-reversed p-4 md:p-0">
+		<header className="px-mobileSides flex flex-col items-center justify-center bg-banner-gradient-reversed p-4 md:p-0">
 			{/* Breadcrumbs at the top on all screen sizes */}
 			<Breadcrumbs
 				crumbs={
@@ -52,7 +52,7 @@ const BlogBanner = ({
 					overflow: 'hidden',
 				}}
 			>
-				<div className="container flex h-full flex-col justify-center space-y-4">
+				<div className="flex h-full w-full flex-col justify-center space-y-4 lg:w-[95%] xl:w-[80%]">
 					<Breadcrumbs
 						crumbs={
 							crumbs?.map((crumb) => ({
@@ -63,22 +63,18 @@ const BlogBanner = ({
 						className="mb-4 hidden md:mb-0 md:flex"
 					/>
 					<Date value={post.publishDate} />
-					<h1 className="w-full text-[28px] font-semibold leading-snug sm:text-[36px] md:w-[500px] md:text-[50px]">
-						{post.metadata.title.split(':')[0]}:
-						<br />
-						{post.metadata.title.split(':')[1]}
+					<h1 className="w-full text-[28px] font-semibold leading-snug sm:text-[36px] md:text-[48px] lg:w-[80%]">
+						{post.metadata.title}
 					</h1>
 					<Categories categories={post.categories} />
 				</div>
 			</div>
 
 			{/* Date and title for mobile screens */}
-			<div className="flex flex-col items-start space-y-2 md:hidden">
+			<div className="flex w-full flex-col items-start space-y-2 md:hidden">
 				<Date value={post.publishDate} />
-				<h1 className="text-[28px] font-semibold leading-snug">
-					{post.metadata.title.split(':')[0]}:
-					<br />
-					{post.metadata.title.split(':')[1]}
+				<h1 className="w-full text-[20px] font-semibold leading-snug">
+					{post.metadata.title}
 				</h1>
 				<Categories categories={post.categories} />
 			</div>
