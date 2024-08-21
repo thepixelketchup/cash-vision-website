@@ -12,14 +12,14 @@ export default async function Header() {
 			<div
 				className={cn(
 					css.header,
-					'mx-auto flex max-w-screen-2xl items-center justify-between gap-x-6 p-4',
+					'mx-auto flex items-center justify-between gap-x-6 p-3',
 				)}
 			>
 				<div className="[grid-area:logo]">
 					<Link className={cn('h3 md:h2 inline-block max-w-[250px]')} href="/">
 						<Image
 							src={logo}
-							className="inline-block max-h-[1.2em] w-auto invert"
+							className="inline-block w-auto max-w-[160px] invert"
 							alt="cash-vision"
 						/>
 					</Link>
