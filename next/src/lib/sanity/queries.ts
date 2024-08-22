@@ -43,7 +43,8 @@ export const modulesQuery = groq`
 		...,
 		link{ ${linkQuery} }
 	},
-	_type == 'blog-list' => { predefinedFilters[]-> },
+	_type == 'blog-list' => { predefinedFilters[]-> ,
+		tabNavigationFilters[]-> },
 	_type == 'breadcrumbs' => { crumbs[]{ ${linkQuery} } },
 	_type == 'creative-module' => {
 		modules[]{

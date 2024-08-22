@@ -23,6 +23,7 @@ export default async function Filtering({
 			predefinedFilters.some((filter) => filter._id === category._id),
 	)
 
+	filtered.reverse()
 	console.log('FILTERS: ', filtered)
 
 	return (
