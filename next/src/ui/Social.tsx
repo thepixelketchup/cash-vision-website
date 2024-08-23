@@ -2,16 +2,14 @@ import { getSite } from '@/lib/sanity/queries'
 import CTA from './CTA'
 import { cn } from '@/lib/utils'
 
-import {
-	FaFacebookF,
-	FaGithub,
-	FaInstagram,
-	FaLinkedinIn,
-	FaTiktok,
-	FaXTwitter,
-	FaYoutube,
-} from 'react-icons/fa6'
+import { FaLinkedin, FaTiktok, FaYoutube } from 'react-icons/fa6'
 import { IoIosLink } from 'react-icons/io'
+import {
+	FaFacebookSquare,
+	FaGithubSquare,
+	FaInstagramSquare,
+	FaTwitterSquare,
+} from 'react-icons/fa'
 
 export default async function Social({
 	className,
@@ -31,7 +29,12 @@ export default async function Social({
 								link={item}
 								key={key}
 							>
-								<Icon url={item.external} aria-label={item.label} />
+								<Icon
+									size={18}
+									url={item.external}
+									aria-label={item.label}
+									className="text-lightGray"
+								/>
 							</CTA>
 						)
 
@@ -50,17 +53,17 @@ function Icon({
 	if (!url) return null
 
 	return url?.includes('facebook.com') ? (
-		<FaFacebookF {...props} />
+		<FaFacebookSquare {...props} />
 	) : url?.includes('github.com') ? (
-		<FaGithub {...props} />
+		<FaGithubSquare {...props} />
 	) : url?.includes('instagram.com') ? (
-		<FaInstagram {...props} />
+		<FaInstagramSquare {...props} />
 	) : url?.includes('linkedin.com') ? (
-		<FaLinkedinIn {...props} />
+		<FaLinkedin {...props} />
 	) : url?.includes('tiktok.com') ? (
 		<FaTiktok {...props} />
 	) : url?.includes('twitter.com') || url?.includes('x.com') ? (
-		<FaXTwitter {...props} />
+		<FaTwitterSquare {...props} />
 	) : url?.includes('youtube.com') ? (
 		<FaYoutube {...props} />
 	) : (

@@ -1,5 +1,15 @@
 import { IconType } from 'react-icons'
 
+export type FooterLinkType = {
+	link: string
+	href: string
+}
+
+export type FooterLinksProps = {
+	title: string
+	links: FooterLinkType[]
+}
+
 // CustomButton Component
 
 export type CustomButtonProps = {
