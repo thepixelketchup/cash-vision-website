@@ -8,6 +8,7 @@ const page = () => {
 				data-auto-scrolling="enabled"
 				src="https://07c0bc1c-0d9b-45ea-9278-6a3927522b4d.tools.hypotheekbond.nl/maxmortgage"
 				style={{ width: '100%' }}
+				frameBorder="0"
 				scrolling="no"
 				referrerPolicy="origin"
 				allowTransparency={true}
