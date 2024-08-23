@@ -2,7 +2,7 @@ import Script from 'next/script'
 
 const page = () => {
 	return (
-		<div>
+		<div className="min-h-screen w-full py-20">
 			<iframe
 				data-hypotheekbond-tool="maxmortgage-iframe"
 				data-auto-scrolling="enabled"
