@@ -7,10 +7,12 @@ export default async function BlogList({
 	limit = 100,
 	displayFilters,
 	predefinedFilters,
+	tabNavigationFilters,
 }: Partial<{
 	limit: number
 	displayFilters: boolean
 	predefinedFilters: Sanity.BlogCategory[]
+	tabNavigationFilters: Sanity.BlogCategory[]
 }>) {
 	const posts = await fetchSanity<Sanity.BlogPost[]>(
 		groq`*[_type == 'blog.post'][0...$limit]|order(publishDate desc){
@@ -30,7 +32,7 @@ export default async function BlogList({
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<Filtering predefinedFilters={predefinedFilters} />
+			<Filtering predefinedFilters={tabNavigationFilters} />
 			<List posts={posts} predefinedFilters={predefinedFilters} />
 		</div>
 	)

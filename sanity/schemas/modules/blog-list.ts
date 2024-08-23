@@ -55,6 +55,18 @@ export default defineType({
 			description: 'Filter posts by category',
 			group: 'filtering',
 		}),
+		defineField({
+			name: 'tabNavigationFilters',
+			type: 'array',
+			of: [
+				{
+					type: 'reference',
+					to: [{ type: 'blog.category' }],
+				},
+			],
+			description: 'Filter posts by tab navigation',
+			group: 'filtering',
+		}),
 	],
 	preview: {
 		select: {
