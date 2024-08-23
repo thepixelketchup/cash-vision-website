@@ -26,31 +26,35 @@ export default async function Footer() {
 			</div>
 
 			{/* Footer */}
-			<footer className="relative z-20 bg-ink text-center text-canvas">
-				<div className="section border-b border-canvas/20">
-					<div className="mx-auto max-w-screen-xl space-y-8">
-						<div className="flex flex-wrap justify-between gap-x-12 gap-y-8">
-							<div className="flex flex-col gap-3 self-start max-sm:mx-auto max-sm:items-center">
-								<Link className="h3 md:h2 max-w-max" href="/">
-									{logoImage ? (
-										<Img
-											className="max-h-[1.5em] w-auto"
-											image={logoImage}
-											alt={logo?.name || title}
-										/>
-									) : (
-										title
-									)}
-								</Link>
+			<footer className="shadow-footer relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black md:max-h-[50vh]">
+				<div className="flex h-full w-full items-center justify-center">
+					<div className="flex h-full w-full flex-col items-center justify-evenly gap-5 sm:flex-row sm:items-start sm:gap-0">
+						<div className="flex flex-col gap-3">
+							<Link href="/">
+								{logoImage ? (
+									<Img
+										className="max-h-[3.5em] w-auto invert"
+										image={logoImage}
+										alt={logo?.name || title}
+									/>
+								) : (
+									title
+								)}
+							</Link>
+							<p className="font-bold">Tax & Mortgage Advisors</p>
+							<div className="flex items-center">
 								<Social />
 							</div>
-							<Navigation />
 						</div>
+						<Navigation />
 					</div>
 				</div>
-				<div className="flex flex-wrap justify-center gap-x-6 gap-y-2 p-4 text-sm">
-					&copy; {new Date().getFullYear()}{' '}
-					{copyright ? <PortableText value={copyright} /> : title}
+				<div className="flex w-full flex-col p-4 text-base text-lightGray md:flex-row md:justify-around">
+					<div className="flex items-center justify-center gap-1">
+						&copy;{copyright ? <PortableText value={copyright} /> : title}
+						{new Date().getFullYear()}. All rights reserved.
+					</div>
+					<p>Designed and Built by The Curious Bunny</p>
 				</div>
 			</footer>
 		</div>

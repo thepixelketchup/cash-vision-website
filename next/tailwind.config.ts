@@ -22,6 +22,7 @@ const config: Config = {
 				lightBlue: '#EBF2F7',
 				blue: '#C4D9E6',
 				darkBlue: '#2C3F5D',
+				footerBlue: "#1E0E62",
 
 				lightGray: 'rgba(21, 20, 57, 0.4)',
 				beige: 'rgba(253, 250, 246, 1)',
@@ -48,6 +49,7 @@ const config: Config = {
 			boxShadow: {
 				all: '0 4px 8px rgba(0, 0, 0, 0.1), 0 -4px 8px rgba(0, 0, 0, 0.1), 4px 0 8px rgba(0, 0, 0, 0.1), -4px 0 8px rgba(0, 0, 0, 0.1)',
 				'inset-custom': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.1)',
+				footer: "0 0 10px rgba(0,0,0,0.1)"
 			},
 		},
 	},
