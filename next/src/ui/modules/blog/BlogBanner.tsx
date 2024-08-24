@@ -15,9 +15,10 @@ const BlogBanner = ({
 	crumbs: Sanity.Page[]
 }) => {
 	const imageProps = useNextSanityImage(client, post.metadata.image ?? null)
+	crumbs.reverse()
 
 	return (
-		<header className="px-mobileSides flex flex-col items-center justify-center bg-banner-gradient-reversed p-4 md:p-0">
+		<header className="flex flex-col items-center justify-center bg-banner-gradient-reversed p-4 px-mobileSides md:p-0">
 			{/* Breadcrumbs at the top on all screen sizes */}
 			<Breadcrumbs
 				crumbs={
@@ -43,8 +44,8 @@ const BlogBanner = ({
 				className="hidden h-[60vh] w-full items-center justify-center md:flex md:p-10"
 				style={{
 					background: imageProps?.src
-						? `linear-gradient(103.71deg, rgba(247, 232, 211, 0.7) 32.55%, transparent), url(${imageProps.src})`
-						: 'linear-gradient(103.71deg, rgba(247, 232, 211, 0.7) 32.55%, transparent)',
+						? `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 32.55%, transparent), url(${imageProps.src})`
+						: 'linear-gradient(103.71deg, rgba(247, 232, 211, 1) 32.55%, transparent)',
 					backgroundSize: 'cover',
 					backgroundPosition: 'center',
 					backgroundRepeat: 'no-repeat',
@@ -52,7 +53,7 @@ const BlogBanner = ({
 					overflow: 'hidden',
 				}}
 			>
-				<div className="flex h-full w-full flex-col justify-center space-y-4 lg:w-[95%] xl:w-[80%]">
+				<div className="flex h-full w-full flex-col justify-between space-y-4 lg:w-[95%] xl:w-[80%]">
 					<Breadcrumbs
 						crumbs={
 							crumbs?.map((crumb) => ({
@@ -62,11 +63,13 @@ const BlogBanner = ({
 						}
 						className="mb-4 hidden md:mb-0 md:flex"
 					/>
-					<Date value={post.publishDate} />
-					<h1 className="w-full text-[28px] font-semibold leading-snug sm:text-[36px] md:text-[48px] lg:w-[80%]">
-						{post.metadata.title}
-					</h1>
-					<Categories categories={post.categories} />
+					<div className="flex flex-col">
+						<Date value={post.publishDate} />
+						<h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] sm:text-[36px] md:text-[48px] lg:w-[50%]">
+							{post.metadata.title}
+						</h1>
+						<Categories categories={post.categories} />
+					</div>
 				</div>
 			</div>
 

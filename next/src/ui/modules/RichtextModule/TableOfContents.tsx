@@ -8,8 +8,8 @@ export default function TableOfContents({
 	blogs: Sanity.BlogPost[]
 }) {
 	return (
-		<div className="accordion font-dm_Sans rounded-lg bg-[#FCF6ED] px-4 py-7">
-			<h5 className="text-sm font-bold uppercase text-[rgba(21,20,57,0.3)]">
+		<div className="accordion rounded-lg bg-[#FCF6ED] px-4 py-7 font-dm_Sans">
+			<h5 className="text-sm font-black uppercase leading-[1.5em] tracking-[2px] text-[rgba(21,20,57,0.3)]">
 				You might Also find
 				<br /> these interesting
 			</h5>
@@ -36,7 +36,7 @@ function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
 				/>
 			</div>
 			<div className="flex h-full w-1/2 flex-col justify-between gap-2 py-2">
-				<h3 className="text-[rgba(30, 14, 98, 1)] line-clamp-3 text-[14px] leading-relaxed">
+				<h3 className="line-clamp-3 text-[14px] leading-relaxed text-darkBlue">
 					{blog.metadata.title}
 				</h3>
 				<Categories asideBlogs categories={blog.categories} />

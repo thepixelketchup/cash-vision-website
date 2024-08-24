@@ -4,15 +4,15 @@ import CustomButton from '@/ui/CustomButton'
 
 const BottomBanner = () => {
 	return (
-		<div className="px-mobileSides mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center md:min-h-[30vh]">
-			<div className="flex h-full w-full flex-col items-center justify-around rounded bg-opacity-70 bg-banner-gradient-reversed p-6 shadow-xl md:flex-row md:p-10 xl:w-[80%]">
-				<div className="flex w-full flex-col justify-center gap-5 text-center md:text-left">
-					<h1 className="text-2xl font-bold md:text-3xl">
+		<div className="mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center px-mobileSides md:min-h-[30vh]">
+			<div className="relative flex h-full w-full flex-col items-center justify-around rounded-lg bg-opacity-70 bg-banner-gradient-reversed p-6 shadow-all md:flex-row md:py-10 lg:px-16 xl:w-[80%]">
+				<div className="flex w-full flex-col items-center justify-center gap-5 text-center md:text-left lg:items-start">
+					<h1 className="text-center text-2xl font-bold md:text-3xl lg:text-left">
 						Want to get personal advice?
 					</h1>
-					<p className="w-full text-base md:w-[30rem] md:text-lg">
-						There are no charges applied to this call. Please
-						<br /> feel free to schedule it at your own convenience.
+					<p className="w-full text-center text-base md:text-lg lg:text-left xl:w-[30rem]">
+						There are no charges applied to this call. Please <br />
+						feel free to schedule it at your own convenience.
 					</p>
 					<CustomButton
 						type="button"
@@ -23,7 +23,7 @@ const BottomBanner = () => {
 				<Image
 					src={bottomBanner}
 					alt="bottom-banner"
-					className="relative bottom-0 hidden aspect-auto w-[200px] md:bottom-10 lg:block lg:w-[300px]"
+					className="absolute bottom-0 right-8 hidden aspect-auto w-[200px] md:bottom-8 lg:block lg:w-[320px]"
 				/>
 			</div>
 		</div>

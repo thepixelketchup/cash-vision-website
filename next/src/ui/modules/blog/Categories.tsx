@@ -4,14 +4,16 @@ import Category from './Category'
 export default function Categories({
 	asideBlogs,
 	categories,
+	className,
 }: {
 	asideBlogs?: boolean
 	categories?: Sanity.BlogCategory[]
+	className?: string
 }) {
 	if (!categories?.length) return null
 
 	const customStyling = asideBlogs
-		? 'p-0 text-sm bg-transparent text-[rgba(21,20,57,0.3)]'
+		? 'py-[2px] px-1 text-sm rounded-none bg-transparent text-black bg-beige550'
 		: null
 
 	return (
@@ -20,8 +22,9 @@ export default function Categories({
 				<li
 					key={key}
 					className={cn(
-						'text-md rounded-md bg-stone-950 px-5 py-2 text-white',
+						'bg-categoryBrown rounded-md px-5 py-2 text-sm text-white',
 						customStyling,
+						className,
 					)}
 				>
 					<Category value={category} label={category.title} />
