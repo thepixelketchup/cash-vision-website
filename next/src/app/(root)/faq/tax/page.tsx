@@ -1,8 +1,8 @@
 import Banner from '@/ui/Banner'
 import FAQAccordion from '@/ui/FAQAccordion'
-import { staticPagesContent } from '../../../data/index'
-import TabNavigation from '../../../ui/TabNavigation'
-import Accordion from '../../../ui/modules/AccordionList'
+import { staticPagesContent } from '../../../../data/index'
+import TabNavigation from '../../../../ui/TabNavigation'
+import Accordion from '../../../../ui/modules/AccordionList'
 
 const FAQPage: React.FC = () => {
 	return (
@@ -14,7 +14,7 @@ const FAQPage: React.FC = () => {
 			/>
 			<TabNavigation baseUrl="/faq" className="relative bottom-5" />
 			<div className="p-4">
-				<FAQAccordion category="mortgage" />
+				<FAQAccordion category="tax" />
 			</div>
 		</div>
 	)
