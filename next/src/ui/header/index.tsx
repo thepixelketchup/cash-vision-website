@@ -12,7 +12,7 @@ export default async function Header() {
 			<div
 				className={cn(
 					css.header,
-					'mx-auto flex items-center justify-between gap-x-6 p-3',
+					'mx-auto flex items-center justify-between gap-x-6 p-3 px-mobileSides lg:px-sides',
 				)}
 			>
 				<div className="[grid-area:logo]">
