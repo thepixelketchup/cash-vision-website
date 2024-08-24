@@ -26,6 +26,7 @@ const config: Config = {
 
 				lightGray: 'rgba(21, 20, 57, 0.4)',
 				beige: 'rgba(253, 250, 246, 1)',
+				"beige-light": 'rgba(252, 246, 237, 1)',
 				"beige-dark": 'rgba(212, 140, 39, 1)'
 			},
 			padding: {

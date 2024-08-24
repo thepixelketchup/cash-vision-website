@@ -27,6 +27,7 @@ export type CustomButtonProps = {
 	| 'withIcon'
 	| 'loading'
 	Icon?: IconType
+	href?: string
 }
 
 // Banner Component

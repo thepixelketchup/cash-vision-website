@@ -1,5 +1,6 @@
 import { cn } from '@/lib/utils'
 import { CustomButtonProps } from '@/types/CustomComponentTypes'
+import Link from 'next/link'
 import React from 'react'
 import { CgSpinner } from 'react-icons/cg'
 
@@ -10,6 +11,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 	type,
 	variants,
 	Icon,
+	href,
 }) => {
 	let variantStyles
 	switch (variants) {
@@ -43,19 +45,38 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 			break
 	}
 	return (
-		<button
-			className={cn(
-				'flex items-center justify-center rounded px-8 py-2.5 text-white transition-all duration-150 ease-in-out hover:shadow-xl active:shadow-inset-custom',
-				className,
-				variantStyles,
+		<>
+			{!href ? (
+				<button
+					className={cn(
+						'flex items-center justify-center rounded px-8 py-2.5 text-white transition-all duration-150 ease-in-out hover:shadow-xl active:shadow-inset-custom',
+						className,
+						variantStyles,
+					)}
+					onClick={onClick}
+					type={type}
+				>
+					{Icon && <Icon />}
+					{variants === 'loading' && <CgSpinner />}
+					{text}
+				</button>
+			) : (
+				<Link
+					href={href}
+					className={cn(
+						'flex items-center justify-center rounded px-8 py-2.5 text-white transition-all duration-150 ease-in-out hover:shadow-xl active:shadow-inset-custom',
+						className,
+						variantStyles,
+					)}
+					onClick={onClick}
+					type={type}
+				>
+					{Icon && <Icon />}
+					{variants === 'loading' && <CgSpinner />}
+					{text}
+				</Link>
 			)}
-			onClick={onClick}
-			type={type}
-		>
-			{Icon && <Icon />}
-			{variants === 'loading' && <CgSpinner />}
-			{text}
-		</button>
+		</>
 	)
 }
 
