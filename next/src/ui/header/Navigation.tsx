@@ -31,16 +31,6 @@ const headerMenu = [
 
 export default function Menu() {
 	return (
-		// <nav className="flex items-center justify-between max-md:flex-col">
-		// 	<div className="absolute left-0 top-full w-full gap-5 bg-white md:static md:flex md:w-auto md:items-center md:justify-center md:gap-x-5 md:gap-y-2 md:bg-transparent">
-		// 		{headerMenu.map((link, index) => (
-		// 			<Link key={index} href={link.href}>
-		// 				<p className="block p-4 md:inline-block md:p-0">{link.text}</p>
-		// 			</Link>
-		// 		))}
-		// 		<CustomButton type="button" text="Book an Appointment" />
-		// 	</div>
-		// </nav>
 		<>
 			<DesktopNavigation />
 			<MobileNavigation />
@@ -56,7 +46,11 @@ function DesktopNavigation() {
 					<Link href={link.href}>{link.text}</Link>
 				</li>
 			))}
-			<CustomButton type="button" text="Book an Appointment" />
+			<CustomButton
+				type="button"
+				text="Book an Appointment"
+				href="/book-appointment"
+			/>
 		</ul>
 	)
 }
@@ -93,6 +87,7 @@ function MobileNavigation() {
 							type="button"
 							text="Book an Appointment"
 							className="w-full"
+							href="/book-appointment"
 						/>
 					</ul>
 				</>
