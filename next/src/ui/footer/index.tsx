@@ -1,13 +1,14 @@
+import footerImg from '@/assets/footer.png'
 import { getSite } from '@/lib/sanity/queries'
-import Navigation from './Navigation'
+import { cn } from '@/lib/utils'
 import Social from '@/ui/Social'
 import { PortableText } from '@portabletext/react'
+import Image from 'next/image'
 import Link from 'next/link'
 import Img from '../Img'
-import Image from 'next/image'
-import footerImg from '@/assets/footer.png'
+import Navigation from './Navigation'
 
-export default async function Footer() {
+export default async function Footer({ className }: { className?: string }) {
 	const { title, logo, copyright } = await getSite()
 
 	const logoImage = logo?.image?.light || logo?.image?.default
@@ -16,7 +17,7 @@ export default async function Footer() {
 		<div className="w-full">
 			{/* Image with partial overlap above footer */}
 			<div className="relative z-10 -mb-12 flex justify-center overflow-hidden">
-				<div className="flex h-[80%] w-full justify-center">
+				<div className={cn('flex h-[80%] w-full justify-center', className)}>
 					<Image
 						src={footerImg}
 						alt="footer-image"
@@ -26,9 +27,9 @@ export default async function Footer() {
 			</div>
 
 			{/* Footer */}
-			<footer className="relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
+			<footer className="shadow-footer relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black">
 				<div className="flex h-full w-full items-center justify-center pb-16 pt-10">
-					<div className="flex h-full w-full flex-col items-center justify-between gap-5 px-mobileSides sm:flex-row sm:items-start sm:gap-0 lg:px-sides">
+					<div className="px-mobileSides lg:px-sides flex h-full w-full flex-col items-center justify-between gap-5 sm:flex-row sm:items-start sm:gap-0">
 						<div className="flex flex-col gap-3">
 							<Link href="/">
 								{logoImage ? (
@@ -49,7 +50,7 @@ export default async function Footer() {
 						<Navigation />
 					</div>
 				</div>
-				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray lg:px-sides">
+				<div className="px-mobileSides lg:px-sides flex w-full flex-col items-center justify-center text-base text-lightGray">
 					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
 					<div className="flex w-full items-center justify-between py-8 text-sm">
 						<div className="flex items-center justify-center gap-1">

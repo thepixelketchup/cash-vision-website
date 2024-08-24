@@ -1,6 +1,6 @@
 import React from 'react'
-import { staticPagesContent } from '../../data'
-import StaticPage from '../../ui/StaticPage'
+import { staticPagesContent } from '../../../data'
+import StaticPage from '../../../ui/StaticPage'
 
 const Disclaimer: React.FC = () => {
 	return (
