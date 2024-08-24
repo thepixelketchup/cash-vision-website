@@ -8,7 +8,7 @@ const page = () => {
 				data-hypotheekbond-tool="renteoverzicht-all-iframe"
 				data-auto-scrolling="enabled"
 				src="https://a5775a10-338f-4daa-b5a7-9e69c5c13c15.tools.hypotheekbond.nl/renteoverzicht/all"
-				style={{ width: '100%', height: '800px' }}
+				style={{ width: '100%', minHeight: '800px' }}
 				frameBorder="0"
 				scrolling="yes"
 				referrerPolicy="origin"
