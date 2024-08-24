@@ -1,3 +1,4 @@
+import { StaticImageData } from 'next/image'
 import { IconType } from 'react-icons'
 
 export type FooterLinkType = {
@@ -33,7 +34,7 @@ export type CustomButtonProps = {
 // Banner Component
 
 export type BannerProps = {
-	imgUrl?: string
+	imgUrl?: string | StaticImageData
 	heading: string
 	subheading: string
 }

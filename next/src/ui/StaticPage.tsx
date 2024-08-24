@@ -1,5 +1,6 @@
 import React from 'react'
 import Banner from './Banner'
+import staticBannerImg from '@/assets/blog_bottom_banner.png'
 
 interface Content {
 	heading: string
@@ -16,11 +17,11 @@ const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
 	return (
 		<>
 			<Banner
-				imgUrl="https://images.unsplash.com/photo-1485113771930-4e8b61c60d64?q=80&w=2970&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+				imgUrl={staticBannerImg}
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<div className="px-mobileSides lg:px-sides mx-auto py-4">
+			<div className="mx-auto px-mobileSides py-4 lg:px-sides">
 				<h1 className="mb-6 text-3xl font-bold">{title}</h1>
 				{content.map((section, index) => (
 					<div key={index} className="mb-6">
