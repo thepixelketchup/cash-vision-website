@@ -2,6 +2,7 @@ import { cn } from '@/lib/utils'
 import { Fragment } from 'react'
 import CTA from '@/ui/CTA'
 import { stegaClean } from '@sanity/client/stega'
+import { CgChevronRight } from 'react-icons/cg'
 
 export default async function Breadcrumbs({
 	crumbs,
@@ -23,8 +24,8 @@ export default async function Breadcrumbs({
 					<Fragment key={key}>
 						<Crumb link={crumb} position={key + 1} />
 
-						<li className="opacity-20" role="presentation">
-							/
+						<li className="font-bold" role="presentation">
+							<CgChevronRight />
 						</li>
 					</Fragment>
 				))}

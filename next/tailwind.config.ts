@@ -19,6 +19,8 @@ const config: Config = {
 				lightBrown: '#E6AA94',
 				darkBrown: '#6A2E19',
 
+				categoryBrown: "#472F0D",
+
 				lightBlue: '#EBF2F7',
 				blue: '#C4D9E6',
 				darkBlue: '#2C3F5D',
@@ -27,7 +29,8 @@ const config: Config = {
 				lightGray: 'rgba(21, 20, 57, 0.4)',
 				beige: 'rgba(253, 250, 246, 1)',
 				"beige-light": 'rgba(252, 246, 237, 1)',
-				"beige-dark": 'rgba(212, 140, 39, 1)'
+				"beige-dark": 'rgba(212, 140, 39, 1)',
+				beige550: 'rgba(241, 214, 177, 1)'
 			},
 			padding: {
 				sides: "138px",
@@ -46,13 +49,13 @@ const config: Config = {
 					'linear-gradient(186.66deg, #425E8C 5.23%, #2C3F5D 76.44%)',
 				'destructive-gradient':
 					'linear-gradient(116.92deg, #E0B8A9 -1.96%, #B14D29 56.02%)',
-				'banner-gradient':
-					'linear-gradient(103.71deg, #F7E8D3 32.55%, #E4B16A 100%)',
+				'banner-gradient': 'linear-gradient(103.71deg, rgba(247, 232, 211, 1) 20%, #F7E8D3 40%, #E4B16A 100%)',
+
 				'banner-gradient-reversed':
 					'linear-gradient(103.71deg, #F7E8D3 23.44%, rgba(173, 162, 148, 0) 100%)',
 			},
 			boxShadow: {
-				all: '0 4px 8px rgba(0, 0, 0, 0.1), 0 -4px 8px rgba(0, 0, 0, 0.1), 4px 0 8px rgba(0, 0, 0, 0.1), -4px 0 8px rgba(0, 0, 0, 0.1)',
+				all: '0 4px 12px rgba(0, 0, 0, 0.04), 0 -4px 12px rgba(0, 0, 0, 0.04), 4px 0 12px rgba(0, 0, 0, 0.04), -4px 0 12px rgba(0, 0, 0, 0.04)',
 				'inset-custom': 'inset 0 2px 4px 0 rgba(0, 0, 0, 0.1)',
 				footer: "0 0 10px rgba(0,0,0,0.1)"
 			},

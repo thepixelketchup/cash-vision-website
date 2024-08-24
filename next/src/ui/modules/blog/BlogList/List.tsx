@@ -38,7 +38,7 @@ export default function List({
 	}
 
 	return (
-		<Container className="px-mobileSides my-10">
+		<Container className="my-10">
 			<div className="grid gap-10 md:grid-cols-2 lg:gap-10 xl:grid-cols-3">
 				{filtered.map((post, index) => (
 					<PostPreview key={index} post={post} />
