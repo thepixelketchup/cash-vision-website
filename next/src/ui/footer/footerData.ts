@@ -59,6 +59,14 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
         {
             link: "Cookie Policy",
             href: "cookie-policy"
+        },
+        {
+            link: "Governance",
+            href: "/governance"
+        },
+        {
+            link: "Downloads",
+            href: "/downloads"
         }
     ]
 }

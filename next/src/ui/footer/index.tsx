@@ -26,9 +26,9 @@ export default async function Footer() {
 			</div>
 
 			{/* Footer */}
-			<footer className="shadow-footer relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black md:max-h-[50vh]">
-				<div className="flex h-full w-full items-center justify-center">
-					<div className="flex h-full w-full flex-col items-center justify-evenly gap-5 sm:flex-row sm:items-start sm:gap-0">
+			<footer className="relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
+				<div className="flex h-full w-full items-center justify-center pb-16 pt-10">
+					<div className="flex h-full w-full flex-col items-center justify-between gap-5 px-mobileSides sm:flex-row sm:items-start sm:gap-0 lg:px-sides">
 						<div className="flex flex-col gap-3">
 							<Link href="/">
 								{logoImage ? (
@@ -49,12 +49,15 @@ export default async function Footer() {
 						<Navigation />
 					</div>
 				</div>
-				<div className="flex w-full flex-col p-4 text-base text-lightGray md:flex-row md:justify-around">
-					<div className="flex items-center justify-center gap-1">
-						&copy;{copyright ? <PortableText value={copyright} /> : title}
-						{new Date().getFullYear()}. All rights reserved.
+				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray lg:px-sides">
+					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
+					<div className="flex w-full items-center justify-between py-8 text-sm">
+						<div className="flex items-center justify-center gap-1">
+							&copy;{copyright ? <PortableText value={copyright} /> : title}
+							{new Date().getFullYear()}. All rights reserved.
+						</div>
+						<p>Designed and Built by The Curious Bunny</p>
 					</div>
-					<p>Designed and Built by The Curious Bunny</p>
 				</div>
 			</footer>
 		</div>

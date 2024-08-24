@@ -14,7 +14,7 @@ export default function FooterLinks({ links, title }: FooterLinksProps) {
 	const headerRef = useRef<HTMLHeadingElement>(null)
 
 	useEffect(() => {
-		const mediaQuery = window.matchMedia('(min-width: 768px)')
+		const mediaQuery = window.matchMedia('(min-width: 900px)')
 
 		const handleChange = (e: MediaQueryListEvent) => {
 			setIsMobile(!e.matches)
@@ -62,7 +62,7 @@ export default function FooterLinks({ links, title }: FooterLinksProps) {
 					isMobile && isOpen ? 'flex' : 'hidden',
 					!isMobile
 						? 'flex'
-						: 'shadow-footer absolute right-0 z-20 min-w-[160px] rounded-lg bg-white p-3',
+						: 'absolute right-0 z-20 min-w-[160px] rounded-lg bg-white p-3 shadow-footer',
 					dropUp ? 'bottom-full mb-2' : 'top-6',
 				)}
 			>
