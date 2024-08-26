@@ -21,7 +21,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			href: '/mortgage/maximum-mortgage-calculator',
 		},
 		{
-			link: 'Mortgage Interest Rates',
+			link: 'Interest Rates',
 			href: '/mortgage/mortgage-interest-rates',
 		},
 		{

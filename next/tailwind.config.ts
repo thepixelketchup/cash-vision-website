@@ -33,7 +33,7 @@ const config: Config = {
 				beige550: 'rgba(241, 214, 177, 1)'
 			},
 			padding: {
-				sides: "138px",
+				sides: "125px",
 				mobileSides: "40px"
 			},
 			fontFamily: {
