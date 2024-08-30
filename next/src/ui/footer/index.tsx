@@ -43,8 +43,9 @@ export default async function Footer({ className }: { className?: string }) {
 									title
 								)}
 							</Link>
-							<p className="xl:text-md text-[12px] font-bold lg:text-sm">
-								Tax & Mortgage Advisors
+							<p className="xl:text-md text-left text-[12px] font-bold lg:text-sm">
+								Tax & Mortgage
+								<br /> Advisors
 							</p>
 							<div className="flex items-center">
 								<Social />
