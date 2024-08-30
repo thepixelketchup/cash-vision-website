@@ -39,7 +39,10 @@ function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
 				<h3 className="line-clamp-3 text-[14px] leading-relaxed text-darkBlue">
 					{blog.metadata.title}
 				</h3>
-				<Categories asideBlogs categories={blog.categories} />
+				<Categories
+					className="rounded-sm bg-beige550 px-2 py-[3px] text-[12px] text-black"
+					categories={blog.categories}
+				/>
 			</div>
 		</Link>
 	)
