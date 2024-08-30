@@ -6,14 +6,19 @@ import { footerLinks } from './footerData'
 import { FooterLinksProps } from '@/types/CustomComponentTypes'
 import Link from 'next/link'
 
-const AccordionItem = ({ title, links }: FooterLinksProps) => {
-	const [isOpen, setIsOpen] = useState(false)
+const AccordionItem = ({
+	title,
+	links,
+	isOpen,
+	onToggle,
+	onClose,
+}: FooterLinksProps & {
+	isOpen: boolean
+	onToggle: () => void
+	onClose: () => void
+}) => {
 	const [height, setHeight] = useState('0px')
 	const contentRef = useRef<HTMLUListElement>(null)
-
-	const toggleAccordion = () => {
-		setIsOpen(!isOpen)
-	}
 
 	useEffect(() => {
 		if (contentRef.current) {
@@ -25,13 +30,13 @@ const AccordionItem = ({ title, links }: FooterLinksProps) => {
 		<div className="w-full">
 			<h3
 				className="flex cursor-pointer items-center justify-between font-medium"
-				onClick={toggleAccordion}
+				onClick={onToggle}
 			>
 				{title}
 				<span>{isOpen ? <CgChevronUp /> : <CgChevronDown />}</span>
 			</h3>
 			<div
-				className="overflow-hidden transition-all duration-300 ease-in-out"
+				className="overflow-hidden pb-3 transition-all duration-300 ease-in-out"
 				style={{ height: height }}
 			>
 				<ul
@@ -41,7 +46,12 @@ const AccordionItem = ({ title, links }: FooterLinksProps) => {
 					}`}
 				>
 					{links.map((link, index) => (
-						<Link key={index} href={link.href} className="text-sm">
+						<Link
+							key={index}
+							href={link.href}
+							className="text-sm"
+							onClick={onClose}
+						>
 							{link.link}
 						</Link>
 					))}
@@ -53,11 +63,28 @@ const AccordionItem = ({ title, links }: FooterLinksProps) => {
 }
 
 const FooterAccordion = () => {
+	const [openIndex, setOpenIndex] = useState<number | null>(null)
+
+	const handleToggle = (index: number) => {
+		setOpenIndex(openIndex === index ? null : index)
+	}
+
+	const handleClose = () => {
+		setOpenIndex(null)
+	}
+
 	return (
 		<div className="w-full pt-5 md:hidden">
 			<div className="flex w-full flex-col gap-4">
 				{Object.keys(footerLinks).map((key, index) => (
-					<AccordionItem key={index} title={key} links={footerLinks[key]} />
+					<AccordionItem
+						key={index}
+						title={key}
+						links={footerLinks[key]}
+						isOpen={openIndex === index}
+						onToggle={() => handleToggle(index)}
+						onClose={handleClose}
+					/>
 				))}
 			</div>
 		</div>
