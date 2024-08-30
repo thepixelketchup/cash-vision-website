@@ -1,29 +1,40 @@
 import { staticPagesContent } from '@/data'
+import Banner from '@/ui/Banner'
 import Link from 'next/link'
+import staticBannerImg from '@/assets/blog_bottom_banner.png'
 
 const page = () => {
 	return (
-		<div className="flex min-h-screen w-full justify-center gap-4 px-5 py-16">
-			<div className="container max-w-6xl">
-				<h2 className="text-5xl">
-					{staticPagesContent.governance.content.heading}
-				</h2>
-				<br />
-				<div className="flex items-center justify-center">
-					<ul className="grid grid-cols-1 justify-center gap-8 md:grid-cols-2 lg:grid-cols-3">
-						{staticPagesContent.governance.content.files.map((file, index) => (
-							<li key={index} className="flex flex-col justify-start">
-								<InfoCard
-									name={file.name}
-									description={file.description}
-									url={file.url}
-								/>
-							</li>
-						))}
-					</ul>
+		<>
+			<Banner
+				imgUrl={staticBannerImg}
+				heading="Privacy Statement Cash Vision"
+				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+			/>
+			<div className="flex min-h-screen w-full justify-center py-16">
+				<div className="w-full px-mobileSides lg:px-sides">
+					<h2 className="text-5xl">
+						{staticPagesContent.governance.content.heading}
+					</h2>
+					<br />
+					<div className="flex w-full items-center justify-center">
+						<ul className="grid w-full grid-cols-1 justify-between md:grid-cols-2 lg:grid-cols-3">
+							{staticPagesContent.governance.content.files.map(
+								(file, index) => (
+									<li key={index} className="flex flex-col justify-start">
+										<InfoCard
+											name={file.name}
+											description={file.description}
+											url={file.url}
+										/>
+									</li>
+								),
+							)}
+						</ul>
+					</div>
 				</div>
 			</div>
-		</div>
+		</>
 	)
 }
 
