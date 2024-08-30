@@ -25,13 +25,13 @@ export default async function Post({
 		<article className="w-full pb-10">
 			<ProgressBar />
 			<BlogBanner post={post} crumbs={crumbs} />
-			<div className="section px-mobileSides grid gap-8 lg:grid-cols-[1fr,auto]">
-				<aside className="lg:sticky-below-header mx-auto hidden w-[410px] max-w-lg self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
+			<div className="section grid gap-8 px-mobileSides lg:grid-cols-[auto,1fr] lg:px-7">
+				<aside className="lg:sticky-below-header mx-auto hidden self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
 					<TableOfContents blogs={allBlogs} />
 				</aside>
 				<Content
 					value={post.body}
-					className={cn(css.body, 'mx-auto min-h-screen w-full lg:w-[90%]')}
+					className={cn(css.body, 'min-h-screen w-full')}
 				>
 					<hr />
 				</Content>

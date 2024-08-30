@@ -11,26 +11,10 @@ export default function Image({
 	return (
 		<figure className="max-lg:full-bleed !mb-4 !mt-8 flex items-center justify-center space-y-2 text-center md:![grid-column:bleed]">
 			<Img
-				className="px-mobileSides max-h-svh bg-neutral-50 md:w-full md:px-0"
+				className="max-h-svh bg-neutral-50 px-mobileSides md:w-full md:px-0"
 				image={value}
 				imageWidth={1500}
 			/>
-
-			{value.caption && (
-				<figcaption className="text-balance px-4 text-sm italic text-neutral-500">
-					{value.caption}
-
-					{value.source && (
-						<>
-							{' ('}
-							<a href={value.source} className="image-source link">
-								Source
-							</a>
-							{')'}
-						</>
-					)}
-				</figcaption>
-			)}
 		</figure>
 	)
 }
