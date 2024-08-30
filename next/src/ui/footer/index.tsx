@@ -17,7 +17,7 @@ export default async function Footer({ className }: { className?: string }) {
 	return (
 		<div className="w-full">
 			{/* Image with partial overlap above footer */}
-			<div className="relative z-10 -mb-12 flex justify-center overflow-hidden">
+			<div className="relative z-10 -mb-5 flex justify-center overflow-hidden md:-mb-12">
 				<div className={cn('flex h-[80%] w-full justify-center', className)}>
 					<Image
 						src={footerImg}
