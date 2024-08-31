@@ -29,3 +29,11 @@ export const formatSubcategoryName = (name: string) => {
 			.join(' ')
 		: name.charAt(0).toUpperCase() + name.slice(1)
 }
+
+export const importAllImages = (r: any): Record<string, string> => {
+	let images: Record<string, string> = {};
+	r.keys().forEach((item: string) => {
+		images[item.replace('./', '')] = r(item).default;
+	});
+	return images;
+}
