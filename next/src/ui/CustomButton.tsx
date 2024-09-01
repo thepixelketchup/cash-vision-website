@@ -12,6 +12,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 	variants,
 	Icon,
 	href,
+	iconPos,
 }) => {
 	let variantStyles
 	switch (variants) {
@@ -24,14 +25,12 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 		case 'outline':
 			variantStyles =
 				'border border-[rgba(0,0,0,0.5)] hover:bg-[rgba(0,0,0,0.5)]'
-
 			break
 		case 'ghost':
 			variantStyles = 'hover:bg-[rgba(0,0,0,0.5)]'
 			break
 		case 'icon':
-			variantStyles =
-				'flex items-center justify-center p-3 border border-gray-300 hover:bg-gray-300'
+			variantStyles = `flex ${iconPos === 'right' && 'flex-row-reverse'} bg-blue300 text-black items-center justify-between p-3 border border-blue700`
 			break
 		case 'withIcon':
 			variantStyles =

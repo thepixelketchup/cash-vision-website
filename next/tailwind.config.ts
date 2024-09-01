@@ -25,13 +25,20 @@ const config: Config = {
 				blue: '#C4D9E6',
 				darkBlue: '#2C3F5D',
 				footerBlue: "#1E0E62",
+				darkBlue900: "#121925",
+				blue300: "#C4D9E6",
+				blue700: "#5691B8",
 
 				lightGray: 'rgba(21, 20, 57, 0.4)',
 				beige: 'rgba(253, 250, 246, 1)',
 				"beige-light": 'rgba(252, 246, 237, 1)',
 				"beige-dark": 'rgba(212, 140, 39, 1)',
-				beige550: 'rgba(241, 214, 177, 1)'
+				beige500: "rgba(247, 232, 211, 1)",
+				beige550: 'rgba(241, 214, 177, 1)',
+				beige600: "rgba(228, 177, 106, 1)",
+				brown500: "rgba(177, 77, 41, 1)"
 			},
+			clipPath: { 'wavy-corner': 'polygon(0 0, 250px 0, 290px 20px, 250px 40px, 290px 60px, 250px 80px, 290px 100px, 300px 200px, 0 200px)', },
 			padding: {
 				sides: "125px",
 				mobileSides: "40px"
@@ -65,6 +72,13 @@ const config: Config = {
 		plugin(function ({ addVariant }) {
 			addVariant('header-open', 'body:has(#header-open:checked) &')
 			addVariant('header-closed', 'body:has(#header-open:not(:checked)) &')
+		}),
+		plugin(function ({ addUtilities }) {
+			addUtilities({
+				'.clip-wavy-corner': {
+					clipPath: 'polygon(0 0, 250px 0, 290px 20px, 250px 40px, 290px 60px, 250px 80px, 290px 100px, 300px 200px, 0 200px)',
+				},
+			});
 		}),
 	],
 	safelist: [{ pattern: /action.*/ }, 'ghost'],
