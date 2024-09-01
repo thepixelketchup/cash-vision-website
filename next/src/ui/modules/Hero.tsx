@@ -1,81 +1,38 @@
-import Img, { Source } from '@/ui/Img'
-import { cn } from '@/lib/utils'
-import css from './Hero.module.css'
-import heroImg from '../../assets/hero.avif'
-import Image from 'next/image'
-import Link from 'next/link'
 import CustomButton from '../CustomButton'
-import { FaSackDollar } from 'react-icons/fa6'
 
-export default function Hero({
-	content,
-	bgImage,
-}: Partial<{
-	content: any
-	bgImage: Sanity.Image
-}>) {
-	const btnInfo = [
-		{
-			text: 'Tax',
-			href: '/tax',
-		},
-		{
-			text: 'Mortgage',
-			href: '/mortgage',
-		},
-	]
+const Hero = () => {
 	return (
-		<section
-			className={cn(
-				'grid h-screen w-full overflow-hidden bg-ink text-canvas *:col-span-full *:row-span-full',
-			)}
-		>
-			{bgImage?.asset && (
-				<Image
-					className="size-full max-h-fold object-cover"
-					src={heroImg}
-					alt="hero-img"
-					draggable={false}
-				/>
-			)}
-
-			{content && (
-				<div className="section flex w-full flex-col">
-					<div
-						className={cn(
-							'richtext relative isolate flex h-full w-full flex-col items-center justify-center',
-							bgImage?.asset && 'text-shadow',
-							css.txt,
-						)}
-					>
-						<p className="text-9xl font-medium uppercase">Cash Vision</p>
-						<p className="text-center text-2xl text-canvas/80">
-							It's not just about the numbers
-							<br /> We know what your money needs
-						</p>
-						<CTAButtons btnInfo={btnInfo} />
-					</div>
+		<section className="flex min-h-screen w-full flex-col items-center justify-center">
+			<div className="flex max-h-screen w-full justify-between">
+				<div className="h-[90vh] w-2/5 bg-gray-300"></div>
+				<div className="flex h-[90vh] w-1/2 flex-col justify-center gap-4 text-darkBlue">
+					<h1 className="text-[42px] font-bold leading-[43px]">
+						Navigating Dutch{' '}
+						<span className="text-brown500">
+							Taxes <br /> and Mortgages?
+						</span>
+					</h1>
+					<h2 className="relative text-[42px] font-bold">
+						"We're Your India Guide"
+						<span className="bg-beige600 absolute bottom-2.5 left-[235px] -z-10 h-6 w-[250px] rounded-lg"></span>
+					</h2>
+					<p className="text-[20px] font-medium">
+						Seamless Tax Filling and Mortgage Solutions <br />
+						by Indian Experts
+					</p>
+					<CustomButton
+						text="Get Started Now!"
+						type="button"
+						className="w-[250px]"
+					/>
 				</div>
-			)}
+			</div>
+			<div className="bg-beige500 text-brown500 flex h-48 w-full flex-col items-center justify-center text-[36px]">
+				<p>Reliable | Personal | Friendly</p>
+				<p>Mortgage Related | Tax Related</p>
+			</div>
 		</section>
 	)
 }
 
-function CTAButtons({
-	btnInfo,
-}: {
-	btnInfo: { text: string; href: string }[]
-}) {
-	return (
-		<div className="flex gap-5 py-5">
-			{btnInfo.map((btn, index) => (
-				<CustomButton
-					key={index}
-					variants="loading"
-					type="button"
-					text={btn.text}
-				/>
-			))}
-		</div>
-	)
-}
+export default Hero

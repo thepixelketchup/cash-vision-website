@@ -5,7 +5,7 @@ import Callout from './Callout'
 import CreativeModule from './CreativeModule'
 import CustomHTML from './CustomHTML'
 import FlagList from './FlagList'
-import Hero from './Hero'
+import Home from './Home'
 import HeroSplit from './HeroSplit'
 import HeroSaaS from './HeroSaaS'
 import LogoList from './LogoList'
@@ -14,7 +14,6 @@ import RichtextModule from './RichtextModule'
 import StatList from './StatList'
 import StepList from './StepList'
 import TestimonialList from './TestimonialList'
-import TestimonialFeatured from './TestimonialFeatured'
 
 export default function Modules({
 	modules,
@@ -44,7 +43,7 @@ export default function Modules({
 					case 'flag-list':
 						return <FlagList {...module} key={module._key} />
 					case 'hero':
-						return <Hero {...module} key={module._key} />
+						return <Home {...module} key={module._key} />
 					case 'hero.split':
 						return <HeroSplit {...module} key={module._key} />
 					case 'hero.saas':
@@ -61,9 +60,6 @@ export default function Modules({
 						return <StepList {...module} key={module._key} />
 					case 'testimonial-list':
 						return <TestimonialList {...module} key={module._key} />
-					case 'testimonial.featured':
-						return <TestimonialFeatured {...module} key={module._key} />
-
 					default:
 						return <div data-type={module._type} key={module._key} />
 				}

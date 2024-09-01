@@ -29,6 +29,7 @@ export type CustomButtonProps = {
 	| 'loading'
 	Icon?: IconType
 	href?: string
+	iconPos?: 'left' | 'right'
 }
 
 // Banner Component
