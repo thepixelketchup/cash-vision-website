@@ -1,10 +1,11 @@
 'use client'
 
-import { useState } from 'react'
 import Link from 'next/link'
-import CustomButton from '../CustomButton'
-import { IoClose } from 'react-icons/io5'
+import { useEffect, useState } from 'react'
 import { AiOutlineMenu } from 'react-icons/ai'
+import { IoClose } from 'react-icons/io5'
+import CustomButton from '../CustomButton'
+import LanguageSwitcher from '../LanguageSwitcher'
 
 const headerMenu = [
 	{
@@ -40,18 +41,21 @@ export default function Menu() {
 
 function DesktopNavigation() {
 	return (
-		<ul className="hidden list-none items-center justify-center gap-5 lg:flex">
-			{headerMenu.map((link, index) => (
-				<li key={index}>
-					<Link href={link.href}>{link.text}</Link>
-				</li>
-			))}
-			<CustomButton
-				type="button"
-				text="Book an Appointment"
-				href="/book-appointment"
-			/>
-		</ul>
+		<>
+			<ul className="hidden list-none items-center justify-center gap-5 lg:flex">
+				{headerMenu.map((link, index) => (
+					<li key={index}>
+						<Link href={link.href}>{link.text}</Link>
+					</li>
+				))}
+				<CustomButton
+					type="button"
+					text="Book an Appointment"
+					href="/book-appointment"
+				/>
+				<LanguageSwitcher />
+			</ul>
+		</>
 	)
 }
 
@@ -60,48 +64,58 @@ function MobileNavigation() {
 	const [clicked, setClicked] = useState<boolean>(false)
 
 	return (
-		<div className="text-right lg:hidden">
-			{showLinks ? (
-				<>
+		<div className="flex items-center gap-4 text-right lg:hidden">
+			<div>
+				{showLinks ? (
+					<>
+						<button
+							className="rounded-full p-1"
+							onClick={() => {
+								setShowLinks(false)
+								setClicked(false)
+							}}
+						>
+							<MenuIcon clicked={clicked} />
+						</button>
+						<ul className="absolute left-0 right-0 top-20 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
+							{headerMenu.map((link, index) => (
+								<li
+									key={index}
+									className="w-full rounded-lg py-2 text-center uppercase text-black transition-all duration-100 ease-in-out hover:bg-[rgba(0,0,0,0.05)] active:bg-[rgba(0,0,0,0.1)]"
+								>
+									<Link
+										href={link.href}
+										onClick={() => {
+											setShowLinks(false)
+											setClicked(false)
+										}}
+									>
+										{link.text}
+									</Link>
+								</li>
+							))}
+							<CustomButton
+								type="button"
+								text="Book an Appointment"
+								className="w-full"
+								href="/book-appointment"
+								onClick={() => setClicked(false)}
+							/>
+						</ul>
+					</>
+				) : (
 					<button
-						className="rounded-full p-1 hover:bg-[rgba(0,0,0,0.05)] active:bg-[rgba(0,0,0,0.1)]"
+						className="rounded-full p-1"
 						onClick={() => {
-							setClicked(!clicked)
-							setShowLinks(!showLinks)
+							setShowLinks(true)
+							setClicked(true)
 						}}
 					>
 						<MenuIcon clicked={clicked} />
 					</button>
-					<ul className="absolute left-0 right-0 top-20 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 p-3 shadow-xl backdrop-blur-sm">
-						{headerMenu.map((link, index) => (
-							<li
-								key={index}
-								className="w-full rounded-lg py-2 text-center uppercase text-white transition-all duration-100 ease-in-out hover:bg-[rgba(0,0,0,0.05)] active:bg-[rgba(0,0,0,0.1)]"
-							>
-								<Link href={link.href} onClick={() => setShowLinks(false)}>
-									{link.text}
-								</Link>
-							</li>
-						))}
-						<CustomButton
-							type="button"
-							text="Book an Appointment"
-							className="w-full"
-							href="/book-appointment"
-						/>
-					</ul>
-				</>
-			) : (
-				<button
-					className="rounded-full p-1 hover:bg-[rgba(0,0,0,0.05)] active:bg-[rgba(0,0,0,0.1)]"
-					onClick={() => {
-						setClicked(!clicked)
-						setShowLinks(!showLinks)
-					}}
-				>
-					<MenuIcon clicked={clicked} />
-				</button>
-			)}
+				)}
+			</div>
+			<LanguageSwitcher />
 		</div>
 	)
 }

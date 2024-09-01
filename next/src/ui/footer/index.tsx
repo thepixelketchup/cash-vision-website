@@ -6,8 +6,9 @@ import { PortableText } from '@portabletext/react'
 import Image from 'next/image'
 import Link from 'next/link'
 import Img from '../Img'
-import Navigation from './Navigation'
+import LanguageSwitcher from '../LanguageSwitcher'
 import FooterAccordion from './FooterAccordion'
+import Navigation from './Navigation'
 
 export default async function Footer({ className }: { className?: string }) {
 	const { title, logo, copyright } = await getSite()
@@ -50,6 +51,7 @@ export default async function Footer({ className }: { className?: string }) {
 							<div className="flex items-center">
 								<Social />
 							</div>
+							<LanguageSwitcher />
 						</div>
 						<Navigation />
 						<FooterAccordion />
