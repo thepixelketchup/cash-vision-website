@@ -36,7 +36,8 @@ const config: Config = {
 				beige500: "rgba(247, 232, 211, 1)",
 				beige550: 'rgba(241, 214, 177, 1)',
 				beige600: "rgba(228, 177, 106, 1)",
-				brown500: "rgba(177, 77, 41, 1)"
+				brown200: "rgba(230, 170, 148, 1)",
+				brown500: "rgba(177, 77, 41, 1)",
 			},
 			clipPath: { 'wavy-corner': 'polygon(0 0, 250px 0, 290px 20px, 250px 40px, 290px 60px, 250px 80px, 290px 100px, 300px 200px, 0 200px)', },
 			padding: {

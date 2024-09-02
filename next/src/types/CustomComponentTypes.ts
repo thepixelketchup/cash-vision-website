@@ -11,6 +11,23 @@ export type FooterLinksProps = {
 	links: FooterLinkType[]
 }
 
+// ServicesCard Component
+
+
+export type ServicesCardProps = {
+	title: string
+	description: string
+	image: StaticImageData
+	imagePos: "right" | "left"
+	buttons: {
+		text: string
+		href: string
+	}[]
+}
+
+export type ServicesDataType = Omit<ServicesCardProps, 'imagePos'>
+
+
 // CustomButton Component
 
 export type CustomButtonProps = {

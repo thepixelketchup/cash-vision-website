@@ -1,7 +1,112 @@
+import services1 from '@/assets/services1.png'
+import services2 from '@/assets/services2.png'
+import { cn } from '@/lib/utils'
+import {
+	ServicesCardProps,
+	ServicesDataType,
+} from '@/types/CustomComponentTypes'
+import Image from 'next/image'
+import CustomButton from '../CustomButton'
+import { CgChevronRight } from 'react-icons/cg'
+
+const servicesData: Record<string, ServicesDataType> = {
+	one: {
+		title: 'Hassle-Free Mortgages',
+		description:
+			'We guide you through the entire mortgage process, from finding the best rates to securing the right loan for your needs.',
+		image: services1,
+		buttons: [
+			{
+				text: 'Buy your first house',
+				href: '#',
+			},
+			{
+				text: 'Buy-to-let',
+				href: '#',
+			},
+			{
+				text: 'Increase Mortgage',
+				href: '#',
+			},
+		],
+	},
+	two: {
+		title: 'Tax Filling and Optimization',
+		description:
+			'We handle all aspects of tax filing, ensuring you meet all deadlines and claim all eligible deductions.',
+		image: services2,
+		buttons: [
+			{
+				text: 'Information on Tax',
+				href: '#',
+			},
+			{
+				text: 'Tax Advice',
+				href: '#',
+			},
+		],
+	},
+}
+
 const Services = () => {
-	return <div className="min-h-screen w-full">Services</div>
+	return (
+		<div className="flex w-full flex-col items-center justify-center bg-beige500">
+			<div className="flex min-h-screen w-full flex-col items-center justify-center gap-10 px-mobileSides py-24 lg:px-sides">
+				<h1 className="text-4xl font-bold text-darkBlue">
+					How can we <span className="text-brown500">Help?</span>
+				</h1>
+				<div className="flex h-full w-full flex-col items-center justify-center gap-14">
+					{Object.keys(servicesData).map((key, index) => (
+						<ServicesCard
+							key={index}
+							imagePos={index % 2 === 0 ? 'right' : 'left'}
+							title={servicesData[key].title}
+							description={servicesData[key].description}
+							image={servicesData[key].image}
+							buttons={servicesData[key].buttons}
+						/>
+					))}
+				</div>
+			</div>
+		</div>
+	)
 }
 
 export default Services
 
-function ServicesCard() {}
+function ServicesCard({
+	title,
+	description,
+	image,
+	imagePos,
+	buttons,
+}: ServicesCardProps) {
+	return (
+		<div
+			className={cn(
+				'flex w-full items-center justify-between rounded-lg bg-white px-32 py-16 shadow-lg',
+				imagePos === 'left' && 'flex-row-reverse',
+			)}
+		>
+			<div className="flex h-full w-1/2 flex-col gap-5">
+				<h1 className="text-[32px] font-bold text-darkBlue">{title}</h1>
+				<p className="text-base text-darkBlue900">{description}</p>
+				<div className="flex h-full w-full flex-col items-center justify-center gap-3">
+					{buttons.map((button, index) => (
+						<CustomButton
+							key={index}
+							href={button.href}
+							type="button"
+							text={button.text}
+							variants="icon"
+							iconPos="right"
+							Icon={CgChevronRight}
+							className="bg-brown200 w-full rounded-xl border-none text-black"
+						/>
+					))}
+				</div>
+			</div>
+			<Image src={image} alt="title" className="aspect-auto w-[30%]" />
+		</div>
+	)
+}

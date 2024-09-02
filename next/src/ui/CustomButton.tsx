@@ -49,8 +49,8 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 				<button
 					className={cn(
 						'flex items-center justify-center rounded px-8 py-2.5 text-white transition-all duration-150 ease-in-out hover:shadow-xl active:shadow-inset-custom',
-						className,
 						variantStyles,
+						className,
 					)}
 					onClick={onClick}
 					type={type}
@@ -64,8 +64,8 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 					href={href}
 					className={cn(
 						'flex items-center justify-center rounded px-8 py-2.5 text-white transition-all duration-150 ease-in-out hover:shadow-xl active:shadow-inset-custom',
-						className,
 						variantStyles,
+						className,
 					)}
 					onClick={onClick}
 					type={type}
