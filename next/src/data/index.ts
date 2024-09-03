@@ -255,39 +255,72 @@ export const staticPagesContent = {
 		],
 	},
 	copyright: {
-		title: 'Copyright',
+		title: 'Copyright Statement for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
-				heading: 'Introduction',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+				heading:
+					'© 2024 Cash Vision Tax and Mortgage Advisors. All Rights Reserved.',
+				text: 'All content, including but not limited to text, graphics, images, logos, icons, and software, available on this website (www.cashvisionadvisors.com) is the property of Cash Vision Tax and Mortgage Advisors, or its content suppliers, and is protected by international copyright laws.',
 			},
 			{
-				heading: 'Intellectual Property',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+				heading: 'Copyright Ownership',
+				text: 'The content on this website is the exclusive property of Cash Vision Tax and Mortgage Advisors, unless otherwise stated. Unauthorized use, reproduction, distribution, or modification of any materials from this website is strictly prohibited without prior written consent from us.',
 			},
 			{
-				heading: 'Use of Content',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+				heading: 'Limited License',
+				text: 'You are granted a limited, non-exclusive, revocable license to access and use the content on this website for personal, non-commercial purposes only. This license does not permit you to:',
+				subsections: [
+					{
+						subheading: '',
+						text: 'Republish, distribute, or commercially exploit the content;',
+					},
+					{
+						subheading: '',
+						text: 'Create derivative works based on the content;',
+					},
+					{
+						subheading: '',
+						text: 'Use any data mining, robots, or similar data gathering and extraction tools;',
+					},
+					{
+						subheading: '',
+						text: 'Download or copy any content for the benefit of another individual or entity.',
+					},
+				],
 			},
 			{
-				heading: 'Permissions',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+				heading: '',
+				text: 'Any other use of the content is prohibited without prior written permission from Cash Vision Tax and Mortgage Advisors.',
 			},
 			{
-				heading: 'Reporting Copyright Infringements',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.',
+				heading: 'Trademarks',
+				text: 'All trademarks, service marks, logos, and trade names displayed on this website are the property of Cash Vision Tax and Mortgage Advisors or their respective owners. Use of these marks without the express written permission of the trademark owner is strictly prohibited.',
 			},
 			{
-				heading: 'DMCA Compliance',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lacinia arcu et nulla. Nulla vitae mauris non felis mollis faucibus.',
+				heading: 'User Contributions',
+				text: 'If you submit any content, such as comments, feedback, or other information to our website, you grant Cash Vision Tax and Mortgage Advisors a non-exclusive, royalty-free, perpetual, and worldwide license to use, reproduce, modify, and distribute such content for any purpose related to our business.',
 			},
 			{
-				heading: 'Contact Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sed felis eget velit aliquet sagittis id consectetur purus.',
+				heading: 'Violations',
+				text: 'Unauthorized use of any content on this website may violate copyright, trademark, and other laws. We reserve the right to pursue any legal remedies available to us for violations of our intellectual property rights.',
 			},
 			{
-				heading: 'Changes to This Copyright Policy',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+				heading: 'Contact Us',
+				text: 'If you believe that any content on this website infringes on your copyright or other intellectual property rights, please contact us immediately at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0639406777`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
 			},
 		],
 	},
