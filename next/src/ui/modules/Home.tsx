@@ -3,6 +3,7 @@ import Features from './Features'
 import Hero from './Hero'
 import Services from './Services'
 import Stats from './Stats'
+import Testimonials from './Testimonials'
 
 export default function Home() {
 	return (
@@ -11,6 +12,7 @@ export default function Home() {
 			<Stats />
 			<Services />
 			<Features />
+			<Testimonials />
 			<BottomBanner />
 		</>
 	)
