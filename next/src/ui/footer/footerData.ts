@@ -10,6 +10,10 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Contact Us',
 			href: '/contact-us',
 		},
+		{
+			link: 'FAQs',
+			href: '/faq',
+		},
 	],
 	Mortgage: [
 		{
@@ -28,6 +32,10 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Client Login',
 			href: '#',
 		},
+		{
+			link: 'Mortgage FAQs',
+			href: '/faq/mortgage',
+		},
 	],
 	Tax: [
 		{
@@ -37,6 +45,10 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		{
 			link: 'Interest Providers',
 			href: '#',
+		},
+		{
+			link: 'Tax FAQs',
+			href: '/faq/tax',
 		},
 	],
 	Legalities: [

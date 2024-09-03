@@ -1,9 +1,14 @@
-const page = () => {
+import React from 'react'
+import { staticPagesContent } from '../../../data'
+import StaticPage from '../../../ui/StaticPage'
+
+const Governance: React.FC = () => {
 	return (
-		<div className="flex min-h-screen w-full items-center justify-center">
-			page
-		</div>
+		<StaticPage
+			title={staticPagesContent.governance.title}
+			content={staticPagesContent.governance.content}
+		/>
 	)
 }
 
-export default page
+export default Governance
