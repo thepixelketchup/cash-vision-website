@@ -351,6 +351,115 @@ export const staticPagesContent = {
 			},
 		],
 	},
+	governance: {
+		title: 'Governance Statement for www.cash-vision.nl',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we are committed to maintaining high standards of governance, transparency, and accountability in the management of our website, www.cash-vision.nl. This Governance Statement outlines the principles and guidelines that govern our online presence, ensuring that our website operates in a manner consistent with our values and legal obligations.',
+			},
+			{
+				heading: 'Purpose of the Website',
+				text: 'The primary purpose of www.cash-vision.nl is to provide information about our tax and mortgage advisory services, share insights, and serve as a point of contact for potential and existing clients. We aim to ensure that the information presented on our website is accurate, relevant, and up-to-date.',
+			},
+			{
+				heading: 'Content Management',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Accuracy and Reliability',
+						text: 'We strive to provide accurate and reliable content on our website. All information related to our services, including tax and mortgage advice, is reviewed and approved by qualified professionals within our organization.',
+					},
+					{
+						subheading: 'Content Updates',
+						text: 'We regularly update our website content to reflect the latest information, industry developments, and changes in our services. If you notice any outdated or inaccurate information, please contact us so we can address it promptly.',
+					},
+					{
+						subheading: 'External Links',
+						text: 'Our website may contain links to third-party websites for informational purposes. These links do not signify our endorsement of the content or services provided by these external sites, and we are not responsible for their content or privacy practices.',
+					},
+				],
+			},
+			{
+				heading: 'Compliance and Legal Standards',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Data Protection and Privacy',
+						text: 'We are committed to protecting the privacy of our website users. Our data collection and processing practices comply with applicable data protection laws, including the General Data Protection Regulation (GDPR). For more information, please refer to our Privacy Policy.',
+					},
+					{
+						subheading: 'Accessibility',
+						text: 'We are dedicated to ensuring that our website is accessible to all users, including those with disabilities. We continuously work to improve the accessibility of our site in line with recognized standards and guidelines.',
+					},
+					{
+						subheading: 'Copyright and Intellectual Property',
+						text: 'All content on our website, including text, graphics, logos, and images, is protected by copyright and intellectual property laws. Unauthorized use or reproduction of this content is prohibited.',
+					},
+				],
+			},
+			{
+				heading: 'Website Security',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Data Security',
+						text: "We implement robust security measures to protect our website and users' data from unauthorized access, cyberattacks, and other security threats. This includes using encryption, firewalls, and regular security audits.",
+					},
+					{
+						subheading: 'User Responsibilities',
+						text: 'Users are responsible for ensuring that they do not introduce viruses or other harmful components to the website. We recommend that users take appropriate precautions, such as using up-to-date antivirus software, when browsing the internet.',
+					},
+				],
+			},
+			{
+				heading: 'User Engagement and Feedback',
+				text: '',
+				subsections: [
+					{
+						subheading: 'User Feedback',
+						text: 'We value feedback from our website visitors and clients. If you have any comments, suggestions, or concerns regarding our website or services, please contact us through the provided channels.',
+					},
+					{
+						subheading: 'Comments and Contributions',
+						text: 'If our website includes any interactive features, such as comment sections or blogs, we expect users to engage respectfully and in line with our content guidelines. We reserve the right to moderate or remove any content that violates these guidelines.',
+					},
+				],
+			},
+			{
+				heading: 'Continuous Improvement',
+				text: 'We are committed to the continuous improvement of our website. We regularly review and update our website governance practices to ensure they align with industry best practices, legal requirements, and the needs of our users. Feedback from stakeholders plays a crucial role in this ongoing process.',
+			},
+			{
+				heading: 'Contact Information',
+				text: 'For any questions or concerns related to the governance of www.cash-vision.nl, or if you need further information, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0639406777`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
 	downloads: {
 		title: 'Downloads',
 		content: {
