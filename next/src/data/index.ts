@@ -56,75 +56,147 @@ export const staticPagesContent = {
 		],
 	},
 	privacyPolicy: {
-		title: 'Privacy Policy',
+		title: 'Privacy Policy for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
-				heading: 'Introduction',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website and interact with our services.',
 			},
 			{
 				heading: 'Information We Collect',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+				text: 'We may collect the following types of information when you visit our website or use our services:',
 				subsections: [
 					{
 						subheading: 'Personal Information',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+						text: 'This includes information such as your name, email address, phone number, mailing address, and other details you provide when filling out forms, subscribing to our newsletter, or contacting us.',
 					},
 					{
-						subheading: 'Usage Data',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+						subheading: 'Financial Information',
+						text: 'When you engage our tax and mortgage advisory services, we may collect sensitive financial information, such as tax records, income details, and mortgage data.',
+					},
+					{
+						subheading: 'Technical Information',
+						text: 'We collect information about your device and how you interact with our website. This may include your IP address, browser type, operating system, and browsing behavior. We may use cookies and similar tracking technologies to collect this information (see our Cookie Policy for more details).',
 					},
 				],
 			},
 			{
 				heading: 'How We Use Your Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.',
-			},
-			{
-				heading: 'Sharing Your Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lacinia arcu et nulla. Nulla vitae mauris non felis mollis faucibus.',
-			},
-			{
-				heading: 'Security of Your Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sed felis eget velit aliquet sagittis id consectetur purus.',
-			},
-			{
-				heading: 'Your Data Protection Rights',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+				text: 'We use the information we collect for the following purposes:',
 				subsections: [
 					{
-						subheading: 'Right to Access',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla aliquet, metus id luctus aliquet, tortor velit posuere nunc, at venenatis felis orci in risus.',
+						subheading: 'To Provide Services',
+						text: 'We use your personal and financial information to provide tax and mortgage advisory services, prepare and file tax returns, and assist with mortgage applications.',
 					},
 					{
-						subheading: 'Right to Rectification',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare lacinia nulla, eget tincidunt nunc posuere ut.',
+						subheading: 'To Improve Our Website',
+						text: 'We use technical information to analyze website performance, enhance user experience, and ensure the security of our website.',
 					},
 					{
-						subheading: 'Right to Erasure',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Phasellus imperdiet, nulla et dictum interdum, nisi lorem egestas odio.',
+						subheading: 'To Communicate with You',
+						text: 'We may use your contact information to respond to your inquiries, send you updates, newsletters, or other information related to our services.',
 					},
 					{
-						subheading: 'Right to Restrict Processing',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed id justo ultricies sapien fermentum fringilla.',
-					},
-					{
-						subheading: 'Right to Data Portability',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
-					},
-					{
-						subheading: 'Right to Object',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla aliquet, metus id luctus aliquet, tortor velit posuere nunc, at venenatis felis orci in risus.',
+						subheading: 'To Comply with Legal Obligations',
+						text: 'We may need to process your information to comply with legal and regulatory requirements.',
 					},
 				],
 			},
 			{
+				heading: 'How We Share Your Information',
+				text: 'We do not sell, rent, or trade your personal information to third parties. However, we may share your information in the following circumstances:',
+				subsections: [
+					{
+						subheading: 'Service Providers',
+						text: 'We may share your information with third-party service providers who assist us in providing our services, such as IT support, payment processors, and financial institutions. These service providers are bound by confidentiality agreements and are only permitted to use your information for the purposes specified by us.',
+					},
+					{
+						subheading: 'Legal Requirements',
+						text: 'We may disclose your information if required by law or in response to a legal process, such as a court order, subpoena, or government investigation.',
+					},
+					{
+						subheading: 'Business Transfers',
+						text: 'In the event of a merger, acquisition, or sale of all or a portion of our business, your information may be transferred as part of that transaction. We will notify you of any such transfer and ensure that the new entity adheres to this Privacy Policy.',
+					},
+				],
+			},
+			{
+				heading: 'Your Rights and Choices',
+				text: 'You have the following rights regarding your personal information:',
+				subsections: [
+					{
+						subheading: 'Access and Correction',
+						text: 'You have the right to access and correct any personal information we hold about you. If you need to update or correct your information, please contact us.',
+					},
+					{
+						subheading: 'Data Portability',
+						text: 'You have the right to request a copy of your personal information in a structured, commonly used, and machine-readable format.',
+					},
+					{
+						subheading: 'Deletion',
+						text: 'You may request that we delete your personal information, subject to certain legal or contractual obligations.',
+					},
+					{
+						subheading: 'Objection to Processing',
+						text: 'You have the right to object to the processing of your personal information for direct marketing purposes or when processing is based on legitimate interests.',
+					},
+					{
+						subheading: 'Withdrawal of Consent',
+						text: 'If you have provided consent for the processing of your personal information, you have the right to withdraw your consent at any time.',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'To exercise any of these rights, please contact us using the contact information provided below.',
+			},
+			{
+				heading: 'Data Security',
+				text: 'We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, loss, or misuse. However, no method of transmission over the internet or electronic storage is completely secure, so we cannot guarantee absolute security.',
+			},
+			{
+				heading: 'Retention of Information',
+				text: 'We will retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, comply with legal obligations, resolve disputes, and enforce our agreements.',
+			},
+			{
+				heading: 'Third-Party Links',
+				text: 'Our website may contain links to third-party websites. This Privacy Policy does not apply to those websites, and we are not responsible for their privacy practices. We encourage you to review the privacy policies of any third-party sites you visit.',
+			},
+			{
+				heading: "Children's Privacy",
+				text: 'Our website and services are not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information.',
+			},
+			{
 				heading: 'Changes to This Privacy Policy',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+				text: 'We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
 			},
 			{
 				heading: 'Contact Us',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+				text: 'If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0639406777`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
 			},
 		],
 	},
@@ -278,7 +350,6 @@ export const staticPagesContent = {
 			},
 		],
 	},
-
 	copyright: {
 		title: 'Copyright Statement for Cash Vision Tax and Mortgage Advisors',
 		content: [
