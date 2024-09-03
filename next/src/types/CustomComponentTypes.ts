@@ -11,8 +11,16 @@ export type FooterLinksProps = {
 	links: FooterLinkType[]
 }
 
-// ServicesCard Component
+// Features Component
 
+export type FeaturesCardData = FeaturesCardProps[]
+
+export type FeaturesCardProps = {
+	title: string
+	description: string
+}
+
+// ServicesCard Component
 
 export type ServicesCardProps = {
 	title: string
