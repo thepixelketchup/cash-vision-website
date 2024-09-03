@@ -64,7 +64,7 @@ export default async function Footer({ className }: { className?: string }) {
 							&copy;{copyright ? <PortableText value={copyright} /> : title}
 							{new Date().getFullYear()}. All rights reserved.
 						</div>
-						<p>Designed and Built by The Curious Bunny</p>
+						<p>Designed and Built by The Curious Bunny Studios</p>
 					</div>
 				</div>
 			</footer>
