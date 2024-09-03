@@ -18,6 +18,7 @@ export type FeaturesCardData = FeaturesCardProps[]
 export type FeaturesCardProps = {
 	title: string
 	description: string
+	Icon: IconType
 }
 
 // ServicesCard Component

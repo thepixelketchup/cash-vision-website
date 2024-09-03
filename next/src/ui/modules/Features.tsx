@@ -6,27 +6,35 @@ import {
 	FeaturesCardProps,
 } from '@/types/CustomComponentTypes'
 import CustomButton from '../CustomButton'
+import { IoShieldCheckmark } from 'react-icons/io5'
+import { FaBriefcase } from 'react-icons/fa6'
+import { TfiTarget } from 'react-icons/tfi'
+import { LuMessageSquare } from 'react-icons/lu'
 
 const featureData: FeaturesCardData = [
 	{
 		title: 'Experienced Indian Professional',
 		description:
 			'We understand the unique needs of Indian expats in the Netherlands.',
+		Icon: IoShieldCheckmark,
 	},
 	{
 		title: 'Deep Knowledge of Dutch Regulations',
 		description:
 			'We stay up-to-date on the latest Dutch tax and mortgage laws to ensure you receive the most accurate advice.',
+		Icon: FaBriefcase,
 	},
 	{
 		title: 'Focus on What Matters',
 		description:
 			'Let us handle your finances so you can focus on building your life in the Netherlands.',
+		Icon: TfiTarget,
 	},
 	{
 		title: 'Transparent Communication',
 		description:
 			'We keep you informed and discuss details in every step. Our team is fluent in both Hindi and Dutch',
+		Icon: LuMessageSquare,
 	},
 ]
 
@@ -66,6 +74,7 @@ const Features = () => {
 							key={index}
 							title={feature.title}
 							description={feature.description}
+							Icon={feature.Icon}
 						/>
 					))}
 				</div>
@@ -89,9 +98,12 @@ function FeatureBanner() {
 	)
 }
 
-function FeatureCard({ title, description }: FeaturesCardProps) {
+function FeatureCard({ title, description, Icon }: FeaturesCardProps) {
 	return (
-		<div className="flex h-[328px] w-[264px] flex-col items-center justify-center rounded-lg bg-beige500 p-8">
+		<div className="flex h-[328px] w-[264px] flex-col items-center gap-4 rounded-lg bg-beige500 px-8 py-10">
+			<div className="flex h-10 w-10 items-center justify-center rounded-full bg-darkBlue">
+				<Icon className="h-full w-full p-2.5 text-white" />
+			</div>
 			<h2 className="text-center text-xl font-extrabold text-darkBlue">
 				{title}
 			</h2>
