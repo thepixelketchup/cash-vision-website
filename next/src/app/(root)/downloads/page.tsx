@@ -1,7 +1,7 @@
+import staticBannerImg from '@/assets/blog_bottom_banner.png'
 import { staticPagesContent } from '@/data'
 import Banner from '@/ui/Banner'
 import Link from 'next/link'
-import staticBannerImg from '@/assets/blog_bottom_banner.png'
 
 const page = () => {
 	return (
@@ -14,22 +14,20 @@ const page = () => {
 			<div className="flex min-h-screen w-full justify-center py-16">
 				<div className="w-full px-mobileSides lg:px-sides">
 					<h2 className="text-5xl">
-						{staticPagesContent.governance.content.heading}
+						{staticPagesContent.downloads.content.heading}
 					</h2>
 					<br />
 					<div className="flex w-full items-center justify-center">
 						<ul className="grid w-full grid-cols-1 justify-between md:grid-cols-2 lg:grid-cols-3">
-							{staticPagesContent.governance.content.files.map(
-								(file, index) => (
-									<li key={index} className="flex flex-col justify-start">
-										<InfoCard
-											name={file.name}
-											description={file.description}
-											url={file.url}
-										/>
-									</li>
-								),
-							)}
+							{staticPagesContent.downloads.content.files.map((file, index) => (
+								<li key={index} className="flex flex-col justify-start">
+									<InfoCard
+										name={file.name}
+										description={file.description}
+										url={file.url}
+									/>
+								</li>
+							))}
 						</ul>
 					</div>
 				</div>

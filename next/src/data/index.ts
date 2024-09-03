@@ -351,8 +351,8 @@ export const staticPagesContent = {
 			},
 		],
 	},
-	governance: {
-		title: 'Governance',
+	downloads: {
+		title: 'Downloads',
 		content: {
 			heading: 'Downloads',
 			files: [
