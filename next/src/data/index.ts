@@ -1,3 +1,5 @@
+import { headers } from 'next/headers'
+
 export const staticPagesContent = {
 	faq: {
 		title: 'FAQs',
@@ -218,42 +220,67 @@ export const staticPagesContent = {
 		],
 	},
 	disclaimer: {
-		title: 'Disclaimer',
+		title: 'Disclaimer for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
-				heading: 'Introduction',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'The information provided by Cash Vision Tax and Mortgage Advisors ("we," "us," or "our") on this website (www.cash-vision.com) is for general informational purposes only. While we strive to provide accurate, up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose.',
 			},
 			{
 				heading: 'No Professional Advice',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+				text: 'The content on this website is intended for general information only and should not be considered as professional tax, financial, or legal advice. Users are advised to consult with a qualified professional before making any decisions based on the information provided on this website. Your use of the information on this website is at your own risk.',
 			},
 			{
-				heading: 'Accuracy of Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
-			},
-			{
-				heading: 'External Links Disclaimer',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
-			},
-			{
-				heading: 'Errors and Omissions Disclaimer',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.',
+				heading: 'No Guarantees or Warranties',
+				text: 'While we endeavor to keep the information on our website accurate and up-to-date, we do not guarantee that the content will be free from errors, omissions, or inaccuracies. We also do not guarantee that our website will be available at all times or free of viruses or other harmful components.',
 			},
 			{
 				heading: 'Limitation of Liability',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lacinia arcu et nulla. Nulla vitae mauris non felis mollis faucibus.',
+				text: 'In no event will Cash Vision Tax and Mortgage Advisors, its owners, employees, or affiliates be liable for any loss or damage, including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from the use of this website or reliance on the information provided. This includes, but is not limited to, financial losses, business interruptions, or any other damages resulting from the use or inability to use the website.',
 			},
 			{
-				heading: 'Changes to This Disclaimer',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sed felis eget velit aliquet sagittis id consectetur purus.',
+				heading: 'External Links',
+				text: 'This website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify that we endorse the content, products, services, or views expressed on those websites. We have no control over the nature, content, and availability of those sites, and we are not responsible for any loss or damage that may arise from your use of them.',
+			},
+			{
+				heading: 'Testimonials and Endorsements',
+				text: 'Any testimonials, endorsements, or reviews featured on this website are the personal opinions of the individuals providing them. They do not represent a guarantee, warranty, or prediction of the outcome of any specific services we provide. Results may vary, and your experience may differ from those mentioned in the testimonials.',
+			},
+			{
+				heading: 'Changes to the Disclaimer',
+				text: 'We reserve the right to modify or update this Disclaimer at any time without prior notice. When we make changes, we will update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Disclaimer.',
 			},
 			{
 				heading: 'Contact Us',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+				text: 'If you have any questions or concerns about this Disclaimer or the content on our website, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0639406777`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
 			},
 		],
 	},
+
 	copyright: {
 		title: 'Copyright Statement for Cash Vision Tax and Mortgage Advisors',
 		content: [
