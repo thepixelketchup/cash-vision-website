@@ -42,16 +42,106 @@ export const staticPagesContent = {
 		title: 'Terms and Conditions',
 		content: [
 			{
-				heading: 'Introduction',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'Welcome to the website of Cash Vision Tax and Mortgage Advisors ("we," "us," or "our"). These Terms and Conditions ("Terms") govern your access to and use of our website (www.cash-vision.nl) and any related services. By using our website, you agree to comply with and be bound by these Terms. If you do not agree with these Terms, please do not use our website.',
+			},
+			{
+				heading: 'Acceptance of Terms',
+				text: 'By accessing or using our website, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy and Cookie Policy. These Terms apply to all visitors, users, and others who access or use the website.',
+			},
+			{
+				heading: 'Use of the Website',
+				text: 'You agree to use our website for lawful purposes only. You may not use our website in any way that:',
+				subsections: [
+					{
+						subheading: '',
+						text: 'In any way that violates any applicable local, national, or international law or regulation;',
+					},
+					{
+						subheading: '',
+						text: 'To send, knowingly receive, upload, download, use, or re-use any material that does not comply with our content standards;',
+					},
+					{
+						subheading: '',
+						text: 'To impersonate or attempt to impersonate Cash Vision Tax and Mortgage Advisors, our employees, another user, or any other person or entity;',
+					},
+					{
+						subheading: '',
+						text: "To engage in any conduct that restricts or inhibits anyone's use or enjoyment of the website, or which may harm us or users of the website.",
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'We reserve the right to terminate or restrict your access to the website at any time for any reason, without notice.',
 			},
 			{
 				heading: 'Intellectual Property Rights',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
+				text: 'All content, features, and functionality (including but not limited to text, graphics, logos, icons, images, and software) on the website are owned by Cash Vision Tax and Mortgage Advisors or its licensors and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the content on our website without our prior written consent.',
 			},
 			{
-				heading: 'Restrictions',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
+				heading: 'User Accounts',
+				text: 'To access certain features of the website, you may be required to create an account. You agree to provide accurate and complete information when creating an account and to update your information as necessary. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.',
+			},
+			{
+				heading: '',
+				text: 'You agree to notify us immediately of any unauthorized use of your account or any other breach of security. We are not liable for any loss or damage arising from your failure to protect your account credentials.',
+			},
+			{
+				heading: 'Third-Party Links',
+				text: 'Our website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify our endorsement of the content, products, services, or views expressed on those websites. We have no control over the content of third-party sites and are not responsible for any loss or damage that may arise from your use of them.',
+			},
+			{
+				heading: 'Limitation of Liability',
+				text: 'To the fullest extent permitted by law, Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective employees, agents, and licensors will not be liable for any indirect, incidental, consequential, special, or punitive damages arising out of or in connection with your use of, or inability to use, the website or services. This includes, but is not limited to, damages for loss of profits, goodwill, use, data, or other intangible losses.',
+			},
+			{
+				heading: '',
+				text: 'In no event shall our total liability to you for all claims arising from or related to your use of the website or services exceed the amount paid by you, if any, for accessing the website or services.',
+			},
+			{
+				heading: 'Indemnification',
+				text: "You agree to indemnify, defend, and hold harmless Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective officers, directors, employees, agents, and licensors from and against any claims, liabilities, damages, judgments, awards, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to your violation of these Terms or your use of the website, including, but not limited to, any use of the website’s content, services, or products other than as expressly authorized in these Terms.",
+			},
+			{
+				heading: 'Disclaimers',
+				text: 'The information provided on this website is for general informational purposes only. We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose. Your use of the website is at your own risk.',
+			},
+			{
+				heading: 'Governing Law',
+				text: 'These Terms and any disputes arising out of or relating to them, including their validity, interpretation, or enforceability, will be governed by and construed in accordance with the laws of the state or country in which Cash Vision Tax and Mortgage Advisors operates, without giving effect to any principles of conflicts of law.',
+			},
+			{
+				heading: 'Changes to Terms',
+				text: 'We may update these Terms from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we make changes, we will post the updated Terms on our website and update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Terms.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions or concerns about these Terms, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0639406777`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
 			},
 		],
 	},
