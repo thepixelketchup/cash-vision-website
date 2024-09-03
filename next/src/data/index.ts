@@ -2,38 +2,111 @@ export const staticPagesContent = {
 	faq: {
 		title: 'FAQs',
 		tax: {
-			general: [
+			'general-tax-questions': [
 				{
-					heading: 'FAQ 1',
-					content: 'Lorem Ipsum',
+					heading: 'What services do you offer for tax preparation?',
+					content:
+						'We offer comprehensive tax preparation services, including individual and business tax returns, tax planning, and advisory services to ensure compliance with the latest tax laws and regulations.',
 				},
 				{
-					heading: 'FAQ 2',
-					content: 'Lorem Ipsum',
+					heading: 'How do I know which tax forms I need to file?',
+					content:
+						"The forms you need depend on your income sources, filing status, and specific deductions or credits. During our consultation, we'll determine the appropriate forms for your situation and handle the filing process for you.",
+				},
+				{
+					heading: 'When are taxes due?',
+					content:
+						"The typical tax deadline for individuals and businesses is from the first of March till the first of June. We'll keep you informed about deadlines and ensure timely filing.",
+				},
+				{
+					heading:
+						'Can you help with past due taxes or tax problems with the IRS?',
+					content:
+						'Yes, we specialize in resolving tax issues, including past due taxes, IRS audits, and tax debt settlements. We can negotiate on your behalf to reach the best possible outcome.',
 				},
 			],
-			'income-tax': [
+			'tax-planning-and-strategy': [
 				{
-					heading: 'FAQ 3',
-					content: 'Lorem Ipsum',
+					heading: 'Do you offer tax planning for businesses?',
+					content:
+						'Yes, we provide tailored tax planning services for businesses, including small businesses and corporations. Our goal is to optimize your tax position and align it with your business objectives.',
+				},
+				{
+					heading: 'What are the benefits of tax planning?',
+					content:
+						'Effective tax planning can help you save money, avoid surprises at tax time, and ensure compliance with tax laws. It also allows you to make informed financial decisions throughout the year.',
+				},
+			],
+			'tax-deductions-and-credits': [
+				{
+					heading: 'What deductions can I claim on my tax return?',
+					content:
+						"Common deductions include those for mortgage interest, charitable contributions, medical expenses, and student loan interest. We'll review your financial situation to identify all eligible deductions.",
+				},
+				{
+					heading:
+						'What is the difference between a tax deduction and a tax credit?',
+					content:
+						'A tax deduction reduces your taxable income, while a tax credit directly reduces the amount of tax you owe. Both can lower your tax bill, but tax credits are generally more beneficial.',
+				},
+				{
+					heading: 'Can I claim deductions for home office expenses?',
+					content:
+						"Yes, if you use part of your home exclusively for business purposes, you may be eligible for home office deductions. We'll help you determine if you qualify and calculate the appropriate deduction.",
 				},
 			],
 		},
 		mortgage: {
-			general: [
+			'mortgage-basics': [
 				{
-					heading: 'FAQ 1',
-					content: 'Lorem Ipsum',
+					heading: 'What types of mortgages do you offer?',
+					content:
+						"We offer various mortgage options, including fixed-rate mortgages, adjustable-rate mortgages (ARMs), FHA loans, VA loans, and more. We'll help you choose the right mortgage based on your financial situation and goals.",
 				},
 				{
-					heading: 'FAQ 2',
-					content: 'Lorem Ipsum',
+					heading: 'How do I qualify for a mortgage?',
+					content:
+						"Qualification depends on factors such as your credit score, income, debt-to-income ratio, and employment history. We'll guide you through the process, helping you understand the requirements and improve your chances of approval.",
+				},
+				{
+					heading:
+						'What is the difference between a fixed-rate and adjustable-rate mortgage?',
+					content:
+						'A fixed-rate mortgage has a consistent interest rate and monthly payment throughout the loan term, while an adjustable-rate mortgage (ARM) has an interest rate that can change periodically based on market conditions.',
 				},
 			],
-			expat: [
+			'mortgage-application-process': [
 				{
-					heading: 'FAQ 3',
-					content: 'Lorem Ipsum',
+					heading: 'What documents do I need to apply for a mortgage?',
+					content:
+						"Common documents include proof of income (e.g., pay stubs, tax returns), proof of assets (e.g., bank statements), credit reports, and identification. We'll provide a detailed checklist during the application process.",
+				},
+				{
+					heading: 'How long does it take to get approved for a mortgage?',
+					content:
+						"The approval process can take anywhere from a few days to a few weeks, depending on the complexity of your financial situation. We'll keep you informed every step of the way.",
+				},
+				{
+					heading: 'Can I get pre-approved for a mortgage?',
+					content:
+						'Yes, we offer mortgage pre-approval services, which can give you a clearer idea of how much you can borrow and make you a more competitive buyer in the housing market.',
+				},
+			],
+			'mortgage-refinancing': [
+				{
+					heading: 'What is mortgage refinancing?',
+					content:
+						'Refinancing involves replacing your current mortgage with a new one, often to secure a lower interest rate, reduce monthly payments, or change the loan term. We can help you determine if refinancing is a good option for you.',
+				},
+				{
+					heading: 'When should I consider refinancing my mortgage?',
+					content:
+						"Consider refinancing if interest rates have dropped, your credit score has improved, or you need to access equity in your home. We'll evaluate your situation to see if refinancing makes financial sense.",
+				},
+				{
+					heading: 'What are the costs associated with refinancing?',
+					content:
+						"Refinancing typically involves costs such as application fees, appraisal fees, and closing costs. We'll provide a breakdown of the expenses and help you weigh the benefits against the costs.",
 				},
 			],
 		},
