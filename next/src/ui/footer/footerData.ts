@@ -4,7 +4,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 	'About Us': [
 		{
 			link: 'Team',
-			href: '#',
+			href: '/about-us',
 		},
 		{
 			link: 'Contact Us',
@@ -44,7 +44,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		},
 		{
 			link: 'Interest Providers',
-			href: '#',
+			href: '/tax/interest-providers',
 		},
 		{
 			link: 'Tax FAQs',
