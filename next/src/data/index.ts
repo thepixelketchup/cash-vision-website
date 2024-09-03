@@ -203,15 +203,15 @@ export const staticPagesContent = {
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `[Insert Address]`,
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
 					},
 					{
 						subheading: '',
-						text: `[Insert Phone Number]`,
+						text: `0639406777`,
 					},
 					{
 						subheading: '',
-						text: `[Insert Email Address]`,
+						text: `info@cash-vision.nl`,
 					},
 				],
 			},
