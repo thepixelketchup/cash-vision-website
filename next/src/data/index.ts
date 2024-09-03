@@ -132,46 +132,88 @@ export const staticPagesContent = {
 		title: 'Cookie Policy',
 		content: [
 			{
-				heading: 'Introduction',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.',
-			},
-			{
-				heading: 'What Are Cookies',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.',
-			},
-			{
-				heading: 'How We Use Cookies',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.',
-			},
-			{
-				heading: 'Types of Cookies We Use',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.',
+				heading: '',
+				text: '',
 				subsections: [
 					{
-						subheading: 'Essential Cookies',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio.',
-					},
-					{
-						subheading: 'Performance Cookies',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce lacinia arcu et nulla. Nulla vitae mauris non felis mollis faucibus.',
-					},
-					{
-						subheading: 'Functionality Cookies',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sed felis eget velit aliquet sagittis id consectetur purus.',
-					},
-					{
-						subheading: 'Advertising Cookies',
-						text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
 					},
 				],
 			},
 			{
-				heading: 'Managing Cookies',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla aliquet, metus id luctus aliquet, tortor velit posuere nunc, at venenatis felis orci in risus.',
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we respect your privacy and are committed to being transparent about how we use cookies on our website. This Cookie Statement explains what cookies are, how we use them, and your options for managing them.',
 			},
 			{
-				heading: 'More Information',
-				text: 'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare lacinia nulla, eget tincidunt nunc posuere ut.',
+				heading: 'What Are Cookies',
+				text: 'Cookies are small text files that are stored on your device (computer, tablet, or mobile) when you visit websites. They are widely used to make websites work more efficiently, as well as to provide information to the site owners.',
+			},
+			{
+				heading: 'How We Use Cookies',
+				text: 'We use cookies for the following purposes:',
+				subsections: [
+					{
+						subheading: 'Essential Cookies',
+						text: 'These cookies are necessary for the website to function correctly. They help with tasks such as page navigation, secure login, and enabling basic features. Without these cookies, some parts of the website may not function properly.',
+					},
+					{
+						subheading: 'Performance and Analytics Cookies',
+						text: "We use these cookies to gather information about how visitors interact with our website. This helps us understand how users engage with our content, improve our website's performance, and enhance user experience. We use tools like Google Analytics to collect this information in an anonymous and aggregated form.",
+					},
+					{
+						subheading: 'Functional Cookies',
+						text: "These cookies allow our website to remember your preferences (such as your preferred language or region) and provide enhanced, personalized features. They may also be used to remember changes you've made to text size, fonts, and other customizable parts of the website.",
+					},
+					{
+						subheading: 'Advertising and Targeting Cookies',
+						text: 'We may use these cookies to deliver relevant advertisements to you based on your interests. They can also be used to limit the number of times you see an ad and measure the effectiveness of advertising campaigns. These cookies may track your browsing activities across different websites.',
+					},
+				],
+			},
+			{
+				heading: 'Third-Party Cookies',
+				text: 'In some cases, we may use third-party cookies provided by trusted partners. For example, we may embed videos from platforms like YouTube or share content on social media platforms. These third-party services may place cookies on your device, and we encourage you to review their cookie policies.',
+			},
+			{
+				heading: 'Managing Cookies',
+				text: 'You have the right to decide whether to accept or reject cookies. You can manage your cookie preferences through your browser settings:',
+				subsections: [
+					{
+						subheading: 'Accepting Cookies',
+						text: 'Most web browsers automatically accept cookies, but you can modify your browser settings to decline cookies if you prefer. Please note that disabling cookies may impact your experience on our website.',
+					},
+					{
+						subheading: 'Deleting Cookies',
+						text: "You can delete cookies that are already on your device by clearing your browser's cache and cookies.",
+					},
+				],
+			},
+			{
+				heading: '',
+				text: "For more information on how to manage cookies in your browser, please refer to your browser's help documentation.",
+			},
+			{
+				heading: 'Changes to This Cookie Statement',
+				text: 'We may update this Cookie Statement from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions about our use of cookies or this Cookie Statement, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `[Insert Address]`,
+					},
+					{
+						subheading: '',
+						text: `[Insert Phone Number]`,
+					},
+					{
+						subheading: '',
+						text: `[Insert Email Address]`,
+					},
+				],
 			},
 		],
 	},
