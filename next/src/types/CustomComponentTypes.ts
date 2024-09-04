@@ -64,6 +64,10 @@ export type BannerProps = {
 	imgUrl?: string | StaticImageData
 	heading: string
 	subheading: string
+	className?: string
+	button?: boolean
+	buttonText?: string
+	buttonLink?: string
 }
 
 // TabNavigation Component
