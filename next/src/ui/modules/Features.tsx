@@ -10,6 +10,7 @@ import { IoShieldCheckmark } from 'react-icons/io5'
 import { FaBriefcase } from 'react-icons/fa6'
 import { TfiTarget } from 'react-icons/tfi'
 import { LuMessageSquare } from 'react-icons/lu'
+import FeatureCard from '../FeatureCard'
 
 const featureData: FeaturesCardData = [
 	{
@@ -94,20 +95,6 @@ function FeatureBanner() {
 				alt="features banner"
 				className="h-full w-full"
 			/>
-		</div>
-	)
-}
-
-function FeatureCard({ title, description, Icon }: FeaturesCardProps) {
-	return (
-		<div className="flex h-[328px] w-[264px] flex-col items-center gap-4 rounded-lg bg-beige500 px-8 py-10">
-			<div className="flex h-10 w-10 items-center justify-center rounded-full bg-darkBlue">
-				<Icon className="h-full w-full p-2.5 text-white" />
-			</div>
-			<h2 className="text-center text-xl font-extrabold text-darkBlue">
-				{title}
-			</h2>
-			<p className="text-center text-base text-darkBlue900">{description}</p>
 		</div>
 	)
 }

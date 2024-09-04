@@ -1,0 +1,54 @@
+import { FeaturesCardData, FeaturesProps } from '@/types/CustomComponentTypes'
+import { FaBriefcase } from 'react-icons/fa6'
+import { IoShieldCheckmark } from 'react-icons/io5'
+import { LuMessageSquare } from 'react-icons/lu'
+import { TfiTarget } from 'react-icons/tfi'
+import FeatureCard from '../FeatureCard'
+
+const featureData: FeaturesCardData = [
+	{
+		title: 'Experienced Indian Professional',
+		description:
+			'We understand the unique needs of Indian expats in the Netherlands.',
+		Icon: IoShieldCheckmark,
+	},
+	{
+		title: 'Deep Knowledge of Dutch Regulations',
+		description:
+			'We stay up-to-date on the latest Dutch tax and mortgage laws to ensure you receive the most accurate advice.',
+		Icon: FaBriefcase,
+	},
+	{
+		title: 'Focus on What Matters',
+		description:
+			'Let us handle your finances so you can focus on building your life in the Netherlands.',
+		Icon: TfiTarget,
+	},
+	{
+		title: 'Transparent Communication',
+		description:
+			'We keep you informed and discuss details in every step. Our team is fluent in both Hindi and Dutch',
+		Icon: LuMessageSquare,
+	},
+]
+
+const Features = ({ title }: FeaturesProps) => {
+	return (
+		<div className="flex min-h-[60vh] w-full px-mobileSides py-20 lg:px-sides">
+			<h1>{title}</h1>
+			<div className="flex w-full items-center justify-between">
+				{featureData.map((feature, index) => (
+					<FeatureCard
+						key={index}
+						title={feature.title}
+						description={feature.description}
+						Icon={feature.Icon}
+						className="rounded-none bg-transparent"
+					/>
+				))}
+			</div>
+		</div>
+	)
+}
+
+export default Features

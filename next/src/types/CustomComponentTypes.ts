@@ -19,6 +19,7 @@ export type FeaturesCardProps = {
 	title: string
 	description: string
 	Icon: IconType
+	className?: string
 }
 
 // ServicesCard Component
@@ -68,6 +69,11 @@ export type BannerProps = {
 	button?: boolean
 	buttonText?: string
 	buttonLink?: string
+}
+
+// Tax-Mortgage Features Component
+export type FeaturesProps = {
+	title?: string
 }
 
 // TabNavigation Component
