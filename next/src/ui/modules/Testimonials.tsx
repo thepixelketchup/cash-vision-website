@@ -4,10 +4,12 @@ import user from '@/assets/user.png'
 import Image from 'next/image'
 import { FaQuoteLeft } from 'react-icons/fa6'
 import { useState } from 'react'
+import { cn } from '@/lib/utils'
+import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 
 const Testimonials = () => {
 	return (
-		<div className="bg-beige200 mb-20 mt-10 flex w-full items-center justify-center px-mobileSides lg:px-sides">
+		<div className="mb-20 mt-10 flex w-full items-center justify-center bg-beige200 px-mobileSides lg:px-sides">
 			<div className="flex w-full justify-between py-28">
 				<div className="flex h-1/2 w-1/3 flex-col justify-center text-darkBlue">
 					<h1 className="text-[42px] font-bold">
@@ -42,7 +44,15 @@ const testimonials = [
 
 export default Testimonials
 
-function TestimonialSlider() {
+export function TestimonialSlider({
+	className,
+	type = 'quote',
+	testImage,
+}: {
+	className?: string
+	type?: 'quote' | 'no-quote'
+	testImage?: string | StaticImport
+}) {
 	const [currentIndex, setCurrentIndex] = useState(0)
 
 	const nextSlide = () => {
@@ -58,8 +68,17 @@ function TestimonialSlider() {
 	}
 
 	return (
-		<div className="flex h-[60vh] w-1/2 flex-col items-center justify-center gap-5">
-			<div className="border-beige700 relative h-full w-full overflow-hidden border border-x-0 border-y-2">
+		<div
+			className={cn(
+				'flex h-[60vh] w-1/2 flex-col items-center justify-center gap-5',
+			)}
+		>
+			<div
+				className={cn(
+					'relative h-full w-full overflow-hidden border border-x-0 border-y-2 border-beige700',
+					className,
+				)}
+			>
 				<div
 					className="flex h-full w-full transition-transform duration-500 ease-in-out"
 					style={{ transform: `translateX(-${currentIndex * 100}%)` }}
@@ -67,19 +86,31 @@ function TestimonialSlider() {
 					{testimonials.map((testimonial, _) => (
 						<div
 							key={testimonial.id}
-							className="flex w-full flex-shrink-0 items-center gap-10"
+							className="flex w-full flex-shrink-0 items-center justify-center gap-10"
 						>
-							<FaQuoteLeft className="relative -top-28 h-28 w-28 text-darkBlue900 opacity-25" />
-							<div className="flex min-h-[40vh] w-[55%] flex-col justify-center gap-8 py-14">
+							{type === 'quote' && (
+								<FaQuoteLeft className="relative -top-28 h-28 w-28 text-darkBlue900 opacity-25" />
+							)}
+							<div className="flex min-h-[40vh] min-w-[55%] flex-col justify-center gap-8 px-10 py-14">
 								<div className="relative flex w-full gap-2">
 									<Image
-										src={testimonial.image}
+										src={testImage ? testImage : testimonial.image}
 										alt="testimonial-image"
-										className="h-20 w-20"
+										className={cn(
+											'h-20 w-20',
+											type === 'no-quote' && 'h-40 w-40 rounded-xl',
+										)}
 										width={80}
 										height={80}
 									/>
-									<h2 className="absolute bottom-4 left-24 font-bold uppercase text-darkBlue900 opacity-25">
+									<h2
+										className={cn(
+											'absolute font-bold uppercase text-darkBlue900 opacity-25',
+											type === 'quote'
+												? 'bottom-4 left-24'
+												: 'bottom-2 left-44 text-xl capitalize opacity-100',
+										)}
+									>
 										{testimonial.name}
 									</h2>
 								</div>
