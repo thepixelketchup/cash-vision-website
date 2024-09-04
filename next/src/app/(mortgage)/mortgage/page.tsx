@@ -1,6 +1,7 @@
 import Banner from '@/ui/Banner'
 import mortgageImage from '@/assets/blog_bottom_banner.png'
 import Features from '@/ui/tax-mortgage/Features'
+import BottomBanner from '@/ui/modules/blog/BottomBanner'
 
 const page = () => {
 	return (
@@ -15,6 +16,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features />
+			<BottomBanner />
 		</>
 	)
 }
