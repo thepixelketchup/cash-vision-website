@@ -3,6 +3,7 @@ import mortgageImage from '@/assets/blog_bottom_banner.png'
 import Features from '@/ui/tax-mortgage/Features'
 import BottomBanner from '@/ui/modules/blog/BottomBanner'
 import Testimonials from '@/ui/tax-mortgage/Testimonials'
+import Resources from '@/ui/tax-mortgage/Resources'
 
 const page = () => {
 	return (
@@ -18,6 +19,7 @@ const page = () => {
 			/>
 			<Features />
 			<Testimonials />
+			<Resources />
 			<BottomBanner />
 		</>
 	)
