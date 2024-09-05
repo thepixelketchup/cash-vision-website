@@ -64,6 +64,8 @@ const Services = () => {
 							description={servicesData[key].description}
 							image={servicesData[key].image}
 							buttons={servicesData[key].buttons}
+							buttonClassName="w-full rounded-xl border-none bg-brown200 text-black"
+							icon
 						/>
 					))}
 				</div>
@@ -74,12 +76,14 @@ const Services = () => {
 
 export default Services
 
-function ServicesCard({
+export function ServicesCard({
 	title,
 	description,
 	image,
 	imagePos,
 	buttons,
+	icon,
+	buttonClassName,
 }: ServicesCardProps) {
 	return (
 		<div
@@ -89,7 +93,10 @@ function ServicesCard({
 			)}
 		>
 			<div className="flex h-full w-1/2 flex-col gap-5">
-				<h1 className="text-[32px] font-bold text-darkBlue">{title}</h1>
+				<h1
+					className="text-[32px] font-bold text-darkBlue"
+					dangerouslySetInnerHTML={{ __html: title }}
+				/>
 				<p className="text-base text-darkBlue900">{description}</p>
 				<div className="flex h-full w-full flex-col items-center justify-center gap-3">
 					{buttons.map((button, index) => (
@@ -98,10 +105,10 @@ function ServicesCard({
 							href={button.href}
 							type="button"
 							text={button.text}
-							variants="icon"
+							variants={icon ? 'icon' : 'primary'}
 							iconPos="right"
-							Icon={CgChevronRight}
-							className="bg-brown200 w-full rounded-xl border-none text-black"
+							Icon={icon ? CgChevronRight : undefined}
+							className={cn(buttonClassName)}
 						/>
 					))}
 				</div>

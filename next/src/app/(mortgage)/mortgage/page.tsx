@@ -6,6 +6,7 @@ import Testimonials from '@/ui/tax-mortgage/Testimonials'
 import Resources from '@/ui/tax-mortgage/Resources'
 import FaqSection from '@/ui/tax-mortgage/FaqSection'
 import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection'
+import Services from '@/ui/tax-mortgage/Services'
 
 const page = () => {
 	return (
@@ -20,6 +21,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features />
+			<Services />
 			<MortgageProvidersSection />
 			<Testimonials />
 			<Resources />

@@ -4,7 +4,7 @@ import Image from 'next/image'
 
 const MortgageProvidersSection = () => {
 	return (
-		<div className="flex w-full justify-between px-mobileSides pb-20 lg:px-sides">
+		<div className="flex w-full justify-between px-mobileSides py-20 lg:px-sides">
 			<div className="flex w-[45%] flex-col">
 				<h1 className="text-[42px] font-bold leading-snug text-darkBlue">
 					Tailored Mortgage

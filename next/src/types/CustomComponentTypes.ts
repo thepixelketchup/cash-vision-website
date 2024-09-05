@@ -35,11 +35,13 @@ export type ServicesCardProps = {
 	title: string
 	description: string
 	image: StaticImageData
+	icon?: boolean
 	imagePos: "right" | "left"
 	buttons: {
 		text: string
 		href: string
 	}[]
+	buttonClassName?: string
 }
 
 export type ServicesDataType = Omit<ServicesCardProps, 'imagePos'>
