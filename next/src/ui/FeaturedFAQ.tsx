@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import clsx from 'clsx'
 import { CgChevronDown } from 'react-icons/cg'
+import CustomButton from './CustomButton'
 
 export type FeaturedFaqType = {
 	heading: string
@@ -17,9 +18,9 @@ const FeaturedFAQ = ({ faqs }: { faqs: FeaturedFaqType[] }) => {
 	}
 
 	return (
-		<div className="w-3/5">
+		<div className="flex w-3/5 flex-col items-center">
 			{faqs.map((faq, index) => (
-				<div key={index} className="mb-4 border-b border-brown500">
+				<div key={index} className="mb-4 w-full border-b border-brown500">
 					<button
 						className="flex w-full items-center justify-between py-2 text-left text-lg font-medium text-darkBlue"
 						onClick={() => handleFaqClick(index)}
@@ -47,6 +48,7 @@ const FeaturedFAQ = ({ faqs }: { faqs: FeaturedFaqType[] }) => {
 					</div>
 				</div>
 			))}
+			<CustomButton type="button" text="View All" className="w-[200px]" />
 		</div>
 	)
 }
