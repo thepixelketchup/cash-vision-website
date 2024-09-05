@@ -1,7 +1,34 @@
-import React from 'react'
+import Banner from '@/ui/Banner'
+import taxImage from '@/assets/taxImage.png'
+import Features from '@/ui/tax-mortgage/Features'
+import BottomBanner from '@/ui/modules/blog/BottomBanner'
+import Testimonials from '@/ui/tax-mortgage/Testimonials'
+import Resources from '@/ui/tax-mortgage/Resources'
+import FaqSection from '@/ui/tax-mortgage/FaqSection'
+import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection'
+import Services from '@/ui/tax-mortgage/Services'
 
 const page = () => {
-	return <div>Tax</div>
+	return (
+		<>
+			<Banner
+				heading="Maximize Your Tax Returns, Minimize Your Worries"
+				subheading="Let your Indian Expats handle the complexities, while you focus on your life in Netherlands."
+				imgUrl={taxImage}
+				button
+				buttonText="Get Started Now!"
+				buttonLink="#"
+				className="min-h-[90vh]"
+			/>
+			<Features title="Navigating Dutch Taxes: A Complex Landscape" />
+			<Services />
+			<MortgageProvidersSection />
+			<Testimonials />
+			<Resources />
+			<FaqSection category="mortgage" />
+			<BottomBanner />
+		</>
+	)
 }
 
 export default page
