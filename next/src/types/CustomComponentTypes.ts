@@ -19,6 +19,14 @@ export type FeaturesCardProps = {
 	title: string
 	description: string
 	Icon: IconType
+	className?: string
+}
+
+
+// Featured FAQ Component
+export type FeaturedFaqType = {
+	heading: string
+	desc: string
 }
 
 // ServicesCard Component
@@ -27,11 +35,13 @@ export type ServicesCardProps = {
 	title: string
 	description: string
 	image: StaticImageData
+	icon?: boolean
 	imagePos: "right" | "left"
 	buttons: {
 		text: string
 		href: string
 	}[]
+	buttonClassName?: string
 }
 
 export type ServicesDataType = Omit<ServicesCardProps, 'imagePos'>
@@ -64,6 +74,15 @@ export type BannerProps = {
 	imgUrl?: string | StaticImageData
 	heading: string
 	subheading: string
+	className?: string
+	button?: boolean
+	buttonText?: string
+	buttonLink?: string
+}
+
+// Tax-Mortgage Features Component
+export type FeaturesProps = {
+	title?: string
 }
 
 // TabNavigation Component

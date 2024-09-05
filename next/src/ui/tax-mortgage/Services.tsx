@@ -1,0 +1,62 @@
+import { cn } from '@/lib/utils'
+import CustomButton from '../CustomButton'
+import { ServicesCard } from '../modules/Services'
+import mortgageService from '@/assets/mortgage-services.png'
+import { CgChevronRight } from 'react-icons/cg'
+
+const servicesData = [
+	{ text: 'Calculate maximum Mortgage', href: '#' },
+	{ text: 'Current Interest Rate', href: '#' },
+	{ text: 'Buy your first house', href: '#' },
+	{ text: 'Mortgage for Expats', href: '#' },
+	{ text: 'Buy your second house', href: '#' },
+	{ text: 'Buy house as an entrepreneur', href: '#' },
+	{ text: 'Make home sustainable', href: '#' },
+	{ text: 'Buy a house together', href: '#' },
+	{ text: 'Renovate your house', href: '#' },
+	{ text: 'Re-finance your house', href: '#' },
+]
+
+const Services = () => {
+	return (
+		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 lg:px-sides">
+			<div className="flex justify-between text-darkBlue">
+				<div className="w-[20%]">
+					<h1 className="text-[42px] font-bold">How can we help you?</h1>
+					<p className="text-xl font-medium">
+						Just tell us what your situation is and leave the rest to Cash
+						Vision
+					</p>
+				</div>
+				<div className="grid w-[70%] grid-cols-2 gap-x-10 gap-y-5">
+					{servicesData.map((service, index) => (
+						<CustomButton
+							key={index}
+							type="button"
+							variants="icon"
+							iconPos="right"
+							Icon={CgChevronRight}
+							text={service.text}
+							href={service.href}
+							className={cn(
+								'rounded-lg border-none px-4 py-4 capitalize text-black',
+								index < 2 ? 'bg-brown200' : 'bg-white',
+							)}
+						/>
+					))}
+				</div>
+			</div>
+			<ServicesCard
+				title={`Are you still lost?<br/>
+Let us help you`}
+				imagePos="left"
+				image={mortgageService}
+				buttons={[{ text: 'Book Appointment', href: '/book-appointment' }]}
+				description="We handle all aspects of tax filing, ensuring you meet all deadlines and claim all eligible deductions."
+				buttonClassName="w-[250px] bg-primary-gradient border-none rounded-lg text-white"
+			/>
+		</div>
+	)
+}
+
+export default Services
