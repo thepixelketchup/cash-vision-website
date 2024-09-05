@@ -5,6 +5,7 @@ import BottomBanner from '@/ui/modules/blog/BottomBanner'
 import Testimonials from '@/ui/tax-mortgage/Testimonials'
 import Resources from '@/ui/tax-mortgage/Resources'
 import FaqSection from '@/ui/tax-mortgage/FaqSection'
+import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection'
 
 const page = () => {
 	return (
@@ -19,6 +20,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features />
+			<MortgageProvidersSection />
 			<Testimonials />
 			<Resources />
 			<FaqSection category="mortgage" />
