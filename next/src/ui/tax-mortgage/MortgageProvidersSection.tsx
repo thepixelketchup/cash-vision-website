@@ -1,20 +1,20 @@
 import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 import CustomButton from '../CustomButton'
-import Image from 'next/image'
 
-const MortgageProvidersSection = () => {
+const MortgageProvidersSection = ({
+	title,
+	desc,
+}: {
+	title: string
+	desc: string
+}) => {
 	return (
 		<div className="flex w-full justify-between px-mobileSides py-20 lg:px-sides">
 			<div className="flex w-[45%] flex-col">
 				<h1 className="text-[42px] font-bold leading-snug text-darkBlue">
-					Tailored Mortgage
-					<br /> Solutions <span className="text-brown500">for Your Needs</span>
+					{title}
 				</h1>
-				<p className="text-xl font-medium">
-					We compare more than <span className="font-bold">40 banks</span>,
-					including your bank, and find the best deal for you. Now and in the
-					future.
-				</p>
+				<p className="text-xl font-medium">{desc}</p>
 				<CustomButton
 					type="button"
 					text="All mortgage providers"
@@ -52,7 +52,7 @@ function StarPatternDivs() {
 
 function Block({ image }: { image?: string | StaticImport }) {
 	return (
-		<div className="bg-brown300 h-40 w-40 rounded-lg">
+		<div className="h-40 w-40 rounded-lg bg-brown300">
 			{/* <Image
 				src={image}
 				alt="bank-images"
