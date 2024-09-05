@@ -21,7 +21,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features title="Navigating Dutch Taxes: A Complex Landscape" />
-			<Services />
+			<Services category="tax" />
 			<MortgageProvidersSection
 				title="Comprehensive Tax Solutions Tailored for You"
 				desc="Tools and providers"

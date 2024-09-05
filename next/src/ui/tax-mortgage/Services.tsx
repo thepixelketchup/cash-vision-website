@@ -4,20 +4,32 @@ import { ServicesCard } from '../modules/Services'
 import mortgageService from '@/assets/mortgage-services.png'
 import { CgChevronRight } from 'react-icons/cg'
 
-const servicesData = [
-	{ text: 'Calculate maximum Mortgage', href: '#' },
-	{ text: 'Current Interest Rate', href: '#' },
-	{ text: 'Buy your first house', href: '#' },
-	{ text: 'Mortgage for Expats', href: '#' },
-	{ text: 'Buy your second house', href: '#' },
-	{ text: 'Buy house as an entrepreneur', href: '#' },
-	{ text: 'Make home sustainable', href: '#' },
-	{ text: 'Buy a house together', href: '#' },
-	{ text: 'Renovate your house', href: '#' },
-	{ text: 'Re-finance your house', href: '#' },
-]
+const servicesData = {
+	mortgage: [
+		{ text: 'Calculate maximum Mortgage', href: '#' },
+		{ text: 'Current Interest Rate', href: '#' },
+		{ text: 'Buy your first house', href: '#' },
+		{ text: 'Mortgage for Expats', href: '#' },
+		{ text: 'Buy your second house', href: '#' },
+		{ text: 'Buy house as an entrepreneur', href: '#' },
+		{ text: 'Make home sustainable', href: '#' },
+		{ text: 'Buy a house together', href: '#' },
+		{ text: 'Renovate your house', href: '#' },
+		{ text: 'Re-finance your house', href: '#' },
+	],
+	tax: [
+		{ text: 'New Tax Regime', href: '#' },
+		{ text: 'Corporate tax', href: '#' },
+		{ text: 'Income Tax Filling', href: '#' },
+		{ text: 'Tax planning & Advisory', href: '#' },
+		{ text: 'Tax Return Optimization', href: '#' },
+		{ text: 'Expatriate Tax Regulations', href: '#' },
+		{ text: 'Dutch Payroll Services', href: '#' },
+		{ text: 'Filler Copy', href: '#' },
+	],
+}
 
-const Services = () => {
+const Services = ({ category }: { category: 'tax' | 'mortgage' }) => {
 	return (
 		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 lg:px-sides">
 			<div className="flex justify-between text-darkBlue">
@@ -29,7 +41,7 @@ const Services = () => {
 					</p>
 				</div>
 				<div className="grid w-[70%] grid-cols-2 gap-x-10 gap-y-5">
-					{servicesData.map((service, index) => (
+					{servicesData[category].map((service, index) => (
 						<CustomButton
 							key={index}
 							type="button"
@@ -40,7 +52,9 @@ const Services = () => {
 							href={service.href}
 							className={cn(
 								'rounded-lg border-none px-4 py-4 capitalize text-black',
-								index < 2 ? 'bg-brown200' : 'bg-white',
+								category === 'mortgage' && index < 2
+									? 'bg-brown200'
+									: 'bg-white',
 							)}
 						/>
 					))}
