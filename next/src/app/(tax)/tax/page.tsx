@@ -22,7 +22,10 @@ const page = () => {
 			/>
 			<Features title="Navigating Dutch Taxes: A Complex Landscape" />
 			<Services />
-			<MortgageProvidersSection />
+			<MortgageProvidersSection
+				title="Comprehensive Tax Solutions Tailored for You"
+				desc="Tools and providers"
+			/>
 			<Testimonials />
 			<Resources />
 			<FaqSection category="mortgage" />
