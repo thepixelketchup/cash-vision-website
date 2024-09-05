@@ -31,7 +31,7 @@ const Resources = () => {
 			<CustomButton
 				type="button"
 				text="View All"
-				href="/blog"
+				href="/knowledge-hub"
 				className="w-[200px]"
 			/>
 		</div>
