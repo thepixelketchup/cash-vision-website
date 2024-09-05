@@ -22,6 +22,13 @@ export type FeaturesCardProps = {
 	className?: string
 }
 
+
+// Featured FAQ Component
+export type FeaturedFaqType = {
+	heading: string
+	desc: string
+}
+
 // ServicesCard Component
 
 export type ServicesCardProps = {
