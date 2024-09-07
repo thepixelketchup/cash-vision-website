@@ -3,6 +3,7 @@ import statsImage from '@/assets/stats.png'
 import Image from 'next/image'
 import CustomButton from '../CustomButton'
 import { CgArrowRight } from 'react-icons/cg'
+import waveImg from '@/assets/wave.png'
 
 const stats: Record<string, string> = {
 	Clients: '72',
@@ -13,19 +14,24 @@ const stats: Record<string, string> = {
 const Stats = () => {
 	return (
 		<section className="min-h-screen w-full">
-			<div className="flex h-full w-full flex-col">
-				<div className="bg-brown500 flex w-full items-center justify-around px-mobileSides py-10 lg:px-sides">
+			<div className="relative flex h-full w-full flex-col">
+				<div className="flex w-full items-center justify-around bg-brown500 px-mobileSides py-10 lg:px-sides">
 					{Object.keys(stats).map((key, index) => (
 						<StatInfo key={index} title={key} number={stats[key]} />
 					))}
 				</div>
+				<Image
+					src={waveImg}
+					alt="wave-img"
+					className="absolute bottom-0 right-0 aspect-auto w-[50.5vw]"
+				/>
 				<div className="flex min-h-[80vh] w-full items-center justify-between px-mobileSides lg:px-sides">
 					<div className="flex w-[40%] flex-col gap-5 text-darkBlue">
 						<h2 className="text-[42px] font-bold">
 							Your Financial Journey, <br />
 							<span className="text-brown500">Our Expertise</span>
 						</h2>
-						<p className="text-darkBlue900 text-[20px]">
+						<p className="text-[20px] text-darkBlue900">
 							<strong>You're not alone.</strong> At <strong>CashVision</strong>,
 							we understand your unique challenges. As fellow Indians, we speak
 							your language, both literally and culturally. Our deep
@@ -51,7 +57,11 @@ const Stats = () => {
 							))}
 						</div>
 					</div>
-					<Image src={statsImage} alt="bottom-banner" className="w-[300px]" />
+					<Image
+						src={statsImage}
+						alt="bottom-banner"
+						className="z-20 w-[300px]"
+					/>
 				</div>
 			</div>
 		</section>

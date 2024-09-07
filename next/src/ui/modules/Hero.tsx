@@ -14,7 +14,7 @@ const Hero = () => {
 					</h1>
 					<h2 className="relative text-[42px] font-bold">
 						"We're Your India Guide"
-						<span className="bg-beige600 absolute bottom-2.5 left-[235px] -z-10 h-6 w-[250px] rounded-lg"></span>
+						<span className="absolute bottom-2.5 left-[235px] -z-10 h-6 w-[250px] rounded-lg bg-beige600"></span>
 					</h2>
 					<p className="text-[20px] font-medium">
 						Seamless Tax Filling and Mortgage Solutions <br />
@@ -27,9 +27,8 @@ const Hero = () => {
 					/>
 				</div>
 			</div>
-			<div className="bg-beige500 text-brown500 flex h-48 w-full flex-col items-center justify-center text-[36px]">
+			<div className="flex h-40 w-full flex-col items-center justify-center bg-beige500 text-[36px] text-brown500">
 				<p>Reliable | Personal | Friendly</p>
-				<p>Mortgage Related | Tax Related</p>
 			</div>
 		</section>
 	)
