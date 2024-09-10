@@ -24,6 +24,28 @@ const faqData: Record<string, FeaturedFaqType[]> = {
 			desc: 'lorem ipsum',
 		},
 	],
+	tax: [
+		{
+			heading: 'How do I buy a house as a starter?',
+			desc: 'lorem ipsum',
+		},
+		{
+			heading: 'How much does it cost to buy a house?',
+			desc: 'lorem ipsum',
+		},
+		{
+			heading: 'What are the conditions for buying a house as a starter?',
+			desc: 'lorem ipsum',
+		},
+		{
+			heading: 'How much does it cost to buy a house?',
+			desc: 'lorem ipsum',
+		},
+		{
+			heading: 'How much does it cost to buy a house?',
+			desc: 'lorem ipsum',
+		},
+	],
 }
 
 const FaqSection = ({ category }: { category: 'tax' | 'mortgage' }) => {
