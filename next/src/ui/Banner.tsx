@@ -16,7 +16,7 @@ const Banner: React.FC<BannerProps> = ({
 	return (
 		<div
 			className={cn(
-				'flex min-h-[60vh] w-full items-center justify-center border border-gray-200 bg-banner-gradient px-mobileSides lg:px-sides',
+				'flex min-h-[60vh] w-full items-center justify-center border border-gray-200 bg-banner-gradient px-mobileSides xl:px-sides',
 				className,
 			)}
 		>

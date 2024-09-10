@@ -12,7 +12,7 @@ const page = () => {
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
 			<div className="flex min-h-screen w-full justify-center py-16">
-				<div className="w-full px-mobileSides lg:px-sides">
+				<div className="w-full px-mobileSides xl:px-sides">
 					<h2 className="text-5xl">
 						{staticPagesContent.downloads.content.heading}
 					</h2>

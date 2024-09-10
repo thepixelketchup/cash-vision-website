@@ -34,7 +34,7 @@ export default async function BlogList({
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
 			<Filtering predefinedFilters={tabNavigationFilters} />
-			<div className="h-full w-full px-mobileSides lg:px-sides">
+			<div className="h-full w-full px-mobileSides xl:px-sides">
 				<List posts={posts} predefinedFilters={predefinedFilters} />
 			</div>
 		</div>

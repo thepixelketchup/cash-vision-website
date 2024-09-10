@@ -34,7 +34,7 @@ const featureData: FeaturesCardData = [
 
 const Features = ({ title }: FeaturesProps) => {
 	return (
-		<div className="flex min-h-[60vh] w-full flex-col items-center px-mobileSides py-20 lg:px-sides">
+		<div className="flex min-h-[60vh] w-full flex-col items-center px-mobileSides py-20 xl:px-sides">
 			<h1 className="text-center text-[42px] font-bold text-darkBlue">
 				{title?.split(':')[0]}:<br />
 				<span className="text-center text-brown500">

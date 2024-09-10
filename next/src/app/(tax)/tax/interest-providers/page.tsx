@@ -17,7 +17,7 @@ const page = () => {
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<div className="flex w-full items-center justify-center px-mobileSides py-10 lg:px-sides">
+			<div className="flex w-full items-center justify-center px-mobileSides py-10 xl:px-sides">
 				<div className="flex w-full flex-wrap justify-center gap-5">
 					{Object.keys(images).map((image, index) => (
 						<InterestProviderCard

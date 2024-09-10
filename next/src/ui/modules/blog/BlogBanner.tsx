@@ -41,7 +41,7 @@ const BlogBanner = ({
 
 			{/* Banner background image for medium screens and above */}
 			<div
-				className="hidden h-[60vh] w-full items-center justify-between px-mobileSides md:flex md:py-10 lg:px-sides"
+				className="hidden h-[60vh] w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
 				style={{
 					background: imageProps?.src
 						? `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 32.55%, transparent), url(${imageProps.src})`

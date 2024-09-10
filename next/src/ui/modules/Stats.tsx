@@ -15,7 +15,7 @@ const Stats = () => {
 	return (
 		<section className="min-h-screen w-full">
 			<div className="relative flex h-full w-full flex-col">
-				<div className="flex w-full items-center justify-around bg-brown500 px-mobileSides py-10 lg:px-sides">
+				<div className="flex w-full items-center justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
 					{Object.keys(stats).map((key, index) => (
 						<StatInfo key={index} title={key} number={stats[key]} />
 					))}
@@ -25,7 +25,7 @@ const Stats = () => {
 					alt="wave-img"
 					className="absolute bottom-0 right-0 aspect-auto w-[50.5vw]"
 				/>
-				<div className="flex min-h-[80vh] w-full items-center justify-between px-mobileSides lg:px-sides">
+				<div className="flex min-h-[80vh] w-full items-center justify-between px-mobileSides xl:px-sides">
 					<div className="flex w-[40%] flex-col gap-5 text-darkBlue">
 						<h2 className="text-[42px] font-bold">
 							Your Financial Journey, <br />

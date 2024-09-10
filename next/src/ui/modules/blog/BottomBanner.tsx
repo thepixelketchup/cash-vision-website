@@ -4,7 +4,7 @@ import CustomButton from '@/ui/CustomButton'
 
 const BottomBanner = () => {
 	return (
-		<div className="mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center px-mobileSides md:min-h-[30vh] lg:px-sides">
+		<div className="mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center px-mobileSides md:min-h-[30vh] xl:px-sides">
 			<div className="relative flex h-full w-full flex-col items-center justify-around rounded-lg bg-opacity-70 bg-banner-gradient-reversed p-6 shadow-all md:flex-row md:py-10 lg:px-16">
 				<div className="flex w-full flex-col items-center justify-center gap-5 text-center md:text-left lg:items-start">
 					<h1 className="text-center text-2xl font-bold md:text-3xl lg:text-left">

@@ -9,7 +9,7 @@ const MortgageProvidersSection = ({
 	desc: string
 }) => {
 	return (
-		<div className="flex w-full justify-between px-mobileSides py-20 lg:px-sides">
+		<div className="flex w-full justify-between px-mobileSides py-20 xl:px-sides">
 			<div className="flex w-[45%] flex-col">
 				<h1 className="text-[42px] font-bold leading-snug text-darkBlue">
 					{title}
@@ -52,7 +52,7 @@ function StarPatternDivs() {
 
 function Block({ image }: { image?: string | StaticImport }) {
 	return (
-		<div className="h-40 w-40 rounded-lg bg-brown300">
+		<div className="bg-brown300 h-40 w-40 rounded-lg">
 			{/* <Image
 				src={image}
 				alt="bank-images"
