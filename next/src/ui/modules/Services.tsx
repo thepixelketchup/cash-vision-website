@@ -51,7 +51,7 @@ const servicesData: Record<string, ServicesDataType> = {
 const Services = () => {
 	return (
 		<div className="flex w-full flex-col items-center justify-center bg-beige500">
-			<div className="flex min-h-screen w-full flex-col items-center justify-center gap-10 px-mobileSides py-24 lg:px-sides">
+			<div className="flex min-h-screen w-full flex-col items-center justify-center gap-10 px-mobileSides py-24 xl:px-sides">
 				<h1 className="text-4xl font-bold text-darkBlue">
 					How can we <span className="text-brown500">Help?</span>
 				</h1>

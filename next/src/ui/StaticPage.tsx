@@ -21,7 +21,7 @@ const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<div className="mx-auto mt-8 px-mobileSides py-4 lg:px-sides">
+			<div className="mx-auto mt-8 px-mobileSides py-4 xl:px-sides">
 				<h1 className="mb-6 text-3xl font-bold">{title}</h1>
 				{content.map((section, index) => (
 					<div key={index} className="mb-6">

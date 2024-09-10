@@ -21,7 +21,7 @@ const blogData = [
 
 const Resources = () => {
 	return (
-		<div className="flex min-h-[60vh] w-full flex-col items-center justify-center gap-20 px-mobileSides pb-14 lg:px-sides">
+		<div className="flex min-h-[60vh] w-full flex-col items-center justify-center gap-20 px-mobileSides pb-14 xl:px-sides">
 			<h1 className="text-[42px] font-bold text-darkBlue900">Resources</h1>
 			<div className="flex w-full items-center justify-between">
 				{blogData.map((blog, index) => (

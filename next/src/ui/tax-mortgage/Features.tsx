@@ -34,13 +34,15 @@ const featureData: FeaturesCardData = [
 
 const Features = ({ title }: FeaturesProps) => {
 	return (
-		<div className="flex min-h-[60vh] w-full flex-col items-center px-mobileSides py-20 lg:px-sides">
-			<h1 className="text-center text-[42px] font-bold text-darkBlue">
-				{title?.split(':')[0]}:<br />
-				<span className="text-center text-brown500">
-					{title?.split(':')[1]}
-				</span>
-			</h1>
+		<div className="flex min-h-[60vh] w-full flex-col items-center gap-8 px-mobileSides py-20 xl:px-sides">
+			{title && (
+				<h1 className="text-center text-[42px] font-bold text-darkBlue">
+					{title?.split(':')[0]}:<br />
+					<span className="text-center text-brown500">
+						{title?.split(':')[1]}
+					</span>
+				</h1>
+			)}
 			<div className="flex w-full items-center justify-between">
 				{featureData.map((feature, index) => (
 					<FeatureCard
@@ -48,7 +50,6 @@ const Features = ({ title }: FeaturesProps) => {
 						title={feature.title}
 						description={feature.description}
 						Icon={feature.Icon}
-						className="rounded-none bg-transparent"
 					/>
 				))}
 			</div>

@@ -43,7 +43,7 @@ const Features = () => {
 	return (
 		<>
 			<FeatureBanner />
-			<div className="relative flex min-h-screen w-full flex-col items-center justify-center px-mobileSides lg:px-sides">
+			<div className="relative flex min-h-screen w-full flex-col items-center justify-center px-mobileSides xl:px-sides">
 				<h1 className="absolute -top-28 text-[145px] font-bold text-brown200">
 					Bridging the Gap
 				</h1>
@@ -79,7 +79,12 @@ const Features = () => {
 						/>
 					))}
 				</div>
-				<CustomButton type="button" text="Talk to us!" className="w-1/5" />
+				<CustomButton
+					type="button"
+					text="Talk to us!"
+					className="w-1/5"
+					href="/book-appointment"
+				/>
 			</div>
 		</>
 	)

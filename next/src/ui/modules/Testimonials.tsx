@@ -9,7 +9,7 @@ import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 
 const Testimonials = () => {
 	return (
-		<div className="mb-20 mt-10 flex w-full items-center justify-center bg-beige200 px-mobileSides lg:px-sides">
+		<div className="mb-20 mt-10 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
 			<div className="flex w-full justify-between py-28">
 				<div className="flex h-1/2 w-1/3 flex-col justify-center text-darkBlue">
 					<h1 className="text-[42px] font-bold">
@@ -96,7 +96,7 @@ export function TestimonialSlider({
 								<FaQuoteLeft className="relative -top-28 h-28 w-28 text-darkBlue900 opacity-25" />
 							)}
 							<div className="flex min-h-[40vh] min-w-[55%] flex-col justify-center gap-8 px-10 py-14">
-								<div className="relative flex w-full gap-2">
+								<div className="flex w-full flex-col items-center gap-2">
 									<Image
 										src={testImage ? testImage : testimonial.image}
 										alt="testimonial-image"
@@ -109,10 +109,7 @@ export function TestimonialSlider({
 									/>
 									<h2
 										className={cn(
-											'absolute font-bold uppercase text-darkBlue900 opacity-25',
-											type === 'quote'
-												? 'bottom-4 left-24'
-												: 'bottom-2 left-44 text-xl capitalize opacity-100',
+											'font-bold uppercase text-darkBlue900 opacity-25',
 										)}
 									>
 										{testimonial.name}

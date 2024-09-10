@@ -5,8 +5,8 @@ import React from 'react'
 
 export default function BookAppointment() {
 	return (
-		<div className="bg-beige-light flex min-h-screen w-full items-center justify-center pb-12 pt-16">
-			<div className="px-mobileSides lg:px-sides flex h-full w-full flex-col items-center justify-between lg:flex-row lg:items-start">
+		<div className="flex min-h-screen w-full items-center justify-center bg-beige-light pb-12 pt-16">
+			<div className="flex h-full w-full flex-col items-center justify-between px-mobileSides lg:flex-row lg:items-start xl:px-sides">
 				<div className="flex w-[380px] flex-col items-center justify-center text-center lg:items-start lg:text-left">
 					<Image src={book_appointment} alt="Book Appointment" width={300} />
 					<h1 className="pb-3 pt-3 text-3xl font-bold text-darkBlue lg:text-4xl">

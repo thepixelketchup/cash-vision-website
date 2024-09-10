@@ -31,7 +31,7 @@ const servicesData = {
 
 const Services = ({ category }: { category: 'tax' | 'mortgage' }) => {
 	return (
-		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 lg:px-sides">
+		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 xl:px-sides">
 			<div className="flex justify-between text-darkBlue">
 				<div className="w-[20%]">
 					<h1 className="text-[42px] font-bold">How can we help you?</h1>
