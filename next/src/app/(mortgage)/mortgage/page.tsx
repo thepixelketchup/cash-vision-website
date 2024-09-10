@@ -17,7 +17,7 @@ const page = () => {
 				imgUrl={mortgageImage}
 				button
 				buttonText="Book an Appointment"
-				buttonLink="#"
+				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
 			<Features />

@@ -17,7 +17,7 @@ const page = () => {
 				imgUrl={taxImage}
 				button
 				buttonText="Get Started Now!"
-				buttonLink="#"
+				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
 			<Features title="Navigating Dutch Taxes: A Complex Landscape" />
@@ -28,7 +28,7 @@ const page = () => {
 			/>
 			<Testimonials />
 			<Resources />
-			<FaqSection category="mortgage" />
+			<FaqSection category="tax" />
 			<BottomBanner />
 		</>
 	)

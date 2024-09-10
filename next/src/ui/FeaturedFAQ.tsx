@@ -10,7 +10,13 @@ export type FeaturedFaqType = {
 	desc: string
 }
 
-const FeaturedFAQ = ({ faqs }: { faqs: FeaturedFaqType[] }) => {
+const FeaturedFAQ = ({
+	faqs,
+	category,
+}: {
+	category: string
+	faqs: FeaturedFaqType[]
+}) => {
 	const [activeIndex, setActiveIndex] = useState<number | null>(null)
 
 	const handleFaqClick = (index: number) => {
@@ -48,7 +54,12 @@ const FeaturedFAQ = ({ faqs }: { faqs: FeaturedFaqType[] }) => {
 					</div>
 				</div>
 			))}
-			<CustomButton type="button" text="View All" className="w-[200px]" />
+			<CustomButton
+				type="button"
+				text="View All"
+				className="w-[200px]"
+				href={`/faq/${category}`}
+			/>
 		</div>
 	)
 }

@@ -79,7 +79,12 @@ const Features = () => {
 						/>
 					))}
 				</div>
-				<CustomButton type="button" text="Talk to us!" className="w-1/5" />
+				<CustomButton
+					type="button"
+					text="Talk to us!"
+					className="w-1/5"
+					href="/book-appointment"
+				/>
 			</div>
 		</>
 	)

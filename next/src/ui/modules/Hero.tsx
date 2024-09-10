@@ -24,6 +24,7 @@ const Hero = () => {
 						text="Get Started Now!"
 						type="button"
 						className="w-[250px]"
+						href="/book-appointment"
 					/>
 				</div>
 			</div>

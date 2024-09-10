@@ -33,7 +33,7 @@ const FaqSection = ({ category }: { category: 'tax' | 'mortgage' }) => {
 				Your questions <br />
 				<span className="text-brown500">answered</span>
 			</h1>
-			<FeaturedFAQ faqs={faqData[category]} />
+			<FeaturedFAQ category={category} faqs={faqData[category]} />
 		</div>
 	)
 }
