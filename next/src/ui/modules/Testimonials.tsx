@@ -21,7 +21,11 @@ const Testimonials = () => {
 						experience with Cash Vision
 					</p>
 				</div>
-				<TestimonialSlider />
+				<TestimonialSlider
+					className="rounded-xl border-transparent bg-white"
+					type="no-quote"
+					testImage={user}
+				/>
 			</div>
 		</div>
 	)
