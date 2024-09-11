@@ -58,22 +58,26 @@ export default async function Footer({ className }: { className?: string }) {
 						<FooterAccordion />
 					</div>
 				</div>
-				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray xl:px-sides">
-					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
-					<div className="flex w-full items-center justify-between pt-8 text-sm text-darkBlue lg:text-base">
-						{footerLinks['Legalities'].map((link, index) => (
-							<Link href={link.href}>{link.link}</Link>
-						))}
-					</div>
-				</div>
+
 				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray xl:px-sides">
 					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
 					<div className="flex w-full flex-col items-center justify-between py-8 text-[12px] sm:flex-row md:text-sm">
-						<div className="flex items-center justify-center gap-1">
-							&copy;{copyright ? <PortableText value={copyright} /> : title}
-							{new Date().getFullYear()}. All rights reserved.
+						<div className="flex flex-col items-center justify-center">
+							<div className="flex gap-2">
+								&copy;{copyright ? <PortableText value={copyright} /> : title}
+								{new Date().getFullYear()}.
+							</div>{' '}
+							All rights reserved.
 						</div>
-						<p>Designed and Built by The Curious Bunny Studios</p>
+						<div className="flex items-center justify-center gap-5 text-sm text-darkBlue xl:text-base">
+							{footerLinks['Legalities'].map((link, index) => (
+								<Link href={link.href}>{link.link}</Link>
+							))}
+						</div>
+						<p className="flex flex-col items-center justify-center text-center">
+							Designed and Built by <br />
+							The Curious Bunny Studios
+						</p>
 					</div>
 				</div>
 			</footer>
