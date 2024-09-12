@@ -20,8 +20,8 @@ const Banner: React.FC<BannerProps> = ({
 				className,
 			)}
 		>
-			<div className="container flex h-full flex-col-reverse items-center px-0 py-8 md:flex-row md:justify-between md:py-0">
-				<div className="flex h-full w-full flex-col justify-center gap-3 text-left text-[#1E0E62] md:w-2/5">
+			<div className="container flex h-full flex-col-reverse items-center px-0 py-8 gap-8 md:flex-row md:justify-between md:py-0">
+				<div className="flex h-full w-full flex-col justify-center gap-3 text-left text-[#1E0E62] md:w-1/2 lg:w-2/5">
 					<h1 className="text-2xl font-bold sm:text-3xl md:text-4xl">
 						{heading}
 					</h1>
@@ -31,14 +31,14 @@ const Banner: React.FC<BannerProps> = ({
 							type="button"
 							text={buttonText}
 							href={buttonLink}
-							className="w-3/5"
+							className="min-w-3/5"
 						/>
 					)}
 				</div>
 				<Image
 					src={imgUrl as StaticImport}
 					alt="banner-img"
-					className="mt-4 aspect-auto w-[80%] sm:mt-0 sm:w-[50%] md:w-[30%]"
+					className="mt-4 aspect-auto w-[70%] sm:mt-0 sm:w-[50%] md:w-[30%]"
 				/>
 			</div>
 		</div>
