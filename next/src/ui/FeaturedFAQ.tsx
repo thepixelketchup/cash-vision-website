@@ -24,11 +24,11 @@ const FeaturedFAQ = ({
 	}
 
 	return (
-		<div className="flex w-3/5 flex-col items-center">
+		<div className="flex w-full lg:w-3/5 flex-col items-center">
 			{faqs.map((faq, index) => (
 				<div key={index} className="mb-4 w-full border-b border-brown500">
 					<button
-						className="flex w-full items-center justify-between py-2 text-left text-lg font-medium text-darkBlue"
+						className="flex w-full items-center justify-between py-2 text-left text-base md:text-lg font-medium text-darkBlue"
 						onClick={() => handleFaqClick(index)}
 					>
 						{faq.heading}
