@@ -9,20 +9,26 @@ const MortgageProvidersSection = ({
 	desc: string
 }) => {
 	return (
-		<div className="flex w-full justify-between px-mobileSides py-20 xl:px-sides">
-			<div className="flex w-[45%] flex-col">
-				<h1 className="text-[42px] font-bold leading-snug text-darkBlue">
+		<div className="relative flex flex-col sm:flex-row items-center w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides">
+			<div className="flex sm:items-start items-center w-full md:w-[45%] flex-col">
+				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
 					{title}
 				</h1>
-				<p className="text-xl font-medium">{desc}</p>
+				<p className="text-base sm:text-xl font-medium">{desc}</p>
 				<CustomButton
 					type="button"
 					text="All mortgage providers"
 					href="/tax/interest-providers"
-					className="mt-8 w-[250px]"
+					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:block"
 				/>
 			</div>
 			<StarPatternDivs />
+			<CustomButton
+				type="button"
+				text="All mortgage providers"
+				href="/tax/interest-providers"
+				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] block sm:hidden"
+			/>
 		</div>
 	)
 }
@@ -31,17 +37,17 @@ export default MortgageProvidersSection
 
 function StarPatternDivs() {
 	return (
-		<div className="flex flex-col items-end justify-center gap-5">
-			<div className="flex gap-5">
+		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] sm:rotate-0">
+			<div className="gap-2 sm:gap-5 inline-flex">
 				<Block />
 			</div>
 
-			<div className="flex gap-5">
+			<div className="inline-flex gap-2 sm:gap-5">
 				<Block />
 				<Block />
 			</div>
 
-			<div className="flex gap-5">
+			<div className="inline-flex gap-2 sm:gap-5">
 				<Block />
 				<Block />
 				<Block />
@@ -52,7 +58,7 @@ function StarPatternDivs() {
 
 function Block({ image }: { image?: string | StaticImport }) {
 	return (
-		<div className="bg-brown300 h-40 w-40 rounded-lg">
+		<div className="bg-brown300 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg">
 			{/* <Image
 				src={image}
 				alt="bank-images"

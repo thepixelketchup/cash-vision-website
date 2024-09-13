@@ -88,15 +88,16 @@ export function ServicesCard({
 	return (
 		<div
 			className={cn(
-				'flex w-full items-center justify-between rounded-lg bg-white px-32 py-16 shadow-lg',
+				'flex w-full items-center justify-between rounded-lg bg-white px-10 sm:px-16 py-10 lg:px-32 lg:py-16 shadow-lg',
 				imagePos === 'left' && 'flex-row-reverse',
 			)}
 		>
-			<div className="flex h-full w-1/2 flex-col gap-5">
+			<div className="flex h-full w-full lg:w-1/2 flex-col gap-5">
 				<h1
-					className="text-[32px] font-bold text-darkBlue"
+					className="text-[32px] font-bold text-darkBlue hidden lg:block"
 					dangerouslySetInnerHTML={{ __html: title }}
 				/>
+				<h1 className="text-center text-[24px] sm:text-[32px] font-bold text-darkBlue block lg:hidden">{title.split("<br/>").join(" ")}</h1>
 				<p className="text-base text-darkBlue900">{description}</p>
 				<div className="flex h-full w-full flex-col items-center justify-center gap-3">
 					{buttons.map((button, index) => (
@@ -113,7 +114,7 @@ export function ServicesCard({
 					))}
 				</div>
 			</div>
-			<Image src={image} alt="title" className="aspect-auto w-[30%]" />
+			<Image src={image} alt="title" className="hidden lg:block aspect-auto w-[30%]" />
 		</div>
 	)
 }
