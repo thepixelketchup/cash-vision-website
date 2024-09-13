@@ -1,5 +1,6 @@
 'use client'
 
+import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
 import { useEffect, useState } from 'react'
 import { AiOutlineMenu } from 'react-icons/ai'
@@ -40,10 +41,11 @@ export default function Menu() {
 }
 
 function DesktopNavigation() {
+	const { translations } = useLanguage()
 	return (
 		<>
 			<ul className="hidden list-none items-center justify-center gap-5 lg:flex">
-				{headerMenu.map((link, index) => (
+				{translations.headerMenu.map((link, index) => (
 					<li key={index}>
 						<Link href={link.href}>{link.text}</Link>
 					</li>
@@ -60,6 +62,8 @@ function DesktopNavigation() {
 }
 
 function MobileNavigation() {
+	const { translations } = useLanguage()
+
 	const [showLinks, setShowLinks] = useState<boolean>(false)
 	const [clicked, setClicked] = useState<boolean>(false)
 
@@ -78,7 +82,7 @@ function MobileNavigation() {
 							<MenuIcon clicked={clicked} />
 						</button>
 						<ul className="absolute left-0 right-0 top-20 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
-							{headerMenu.map((link, index) => (
+							{translations.headerMenu.map((link, index) => (
 								<li
 									key={index}
 									className="w-full rounded-lg py-2 text-center uppercase text-black transition-all duration-100 ease-in-out hover:bg-[rgba(0,0,0,0.05)] active:bg-[rgba(0,0,0,0.1)]"
