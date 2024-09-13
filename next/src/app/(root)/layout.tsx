@@ -1,3 +1,4 @@
+import { LanguageProvider } from '@/context/LanguageContext'
 import '@/styles/app.css'
 import CookieConsent from '@/ui/CookieConsent'
 import Footer from '@/ui/footer'
@@ -7,9 +8,9 @@ import { Analytics } from '@vercel/analytics/react'
 import { SpeedInsights } from '@vercel/speed-insights/next'
 import type { Metadata } from 'next'
 import { VisualEditing } from 'next-sanity'
+import { DM_Sans, Poppins } from 'next/font/google'
 import { draftMode } from 'next/headers'
 import Script from 'next/script'
-import { Poppins, DM_Sans } from 'next/font/google'
 
 const poppins = Poppins({
 	subsets: ['latin', 'latin-ext'],
@@ -38,14 +39,16 @@ export default async function RootLayout({
 	return (
 		<html lang="en">
 			<body className={`${dm_sans.className} ${poppins.className}`}>
-				<SkipToContent />
-				<Header />
-				<CookieConsent />
+				<LanguageProvider>
+					<SkipToContent />
+					<Header />
+					<CookieConsent />
 
-				<main id="main-content" tabIndex={-1}>
-					{children}
-				</main>
-				<Footer />
+					<main id="main-content" tabIndex={-1}>
+						{children}
+					</main>
+					<Footer />
+				</LanguageProvider>
 
 				<Analytics />
 				<SpeedInsights />

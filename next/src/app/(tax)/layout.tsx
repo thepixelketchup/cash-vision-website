@@ -1,3 +1,4 @@
+import { LanguageProvider } from '@/context/LanguageContext'
 import '@/styles/app.css'
 import CookieConsent from '@/ui/CookieConsent'
 import Footer from '@/ui/footer'
@@ -38,14 +39,16 @@ export default async function RootLayout({
 	return (
 		<html lang="en">
 			<body className={`${dm_sans.className} ${poppins.className}`}>
-				<SkipToContent />
-				<Header />
-				<CookieConsent />
+				<LanguageProvider>
+					<SkipToContent />
+					<Header />
+					<CookieConsent />
 
-				<main id="main-content" tabIndex={-1}>
-					{children}
-				</main>
-				<Footer />
+					<main id="main-content" tabIndex={-1}>
+						{children}
+					</main>
+					<Footer />
+				</LanguageProvider>
 
 				<Analytics />
 				<SpeedInsights />
