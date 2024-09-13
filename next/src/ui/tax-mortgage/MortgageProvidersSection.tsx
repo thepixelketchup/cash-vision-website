@@ -9,7 +9,7 @@ const MortgageProvidersSection = ({
 	desc: string
 }) => {
 	return (
-		<div className="relative flex flex-col sm:flex-row items-center w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides">
+		<div className="relative flex flex-col sm:flex-row items-center sm:items-start w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides">
 			<div className="flex sm:items-start items-center w-full md:w-[45%] flex-col">
 				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
 					{title}
@@ -19,7 +19,7 @@ const MortgageProvidersSection = ({
 					type="button"
 					text="All mortgage providers"
 					href="/tax/interest-providers"
-					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:block"
+					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:flex"
 				/>
 			</div>
 			<StarPatternDivs />
@@ -27,7 +27,7 @@ const MortgageProvidersSection = ({
 				type="button"
 				text="All mortgage providers"
 				href="/tax/interest-providers"
-				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] block sm:hidden"
+				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex sm:hidden"
 			/>
 		</div>
 	)
