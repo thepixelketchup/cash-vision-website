@@ -3,14 +3,15 @@
 import dutchFlag from '@/assets/dutch-flag.svg'
 import englishFlag from '@/assets/english-flag.svg'
 import Image from 'next/image'
-import React, { useState } from 'react'
-import { CgChevronDown } from 'react-icons/cg'
+import React, { useEffect, useRef, useState } from 'react'
+import { CgChevronDown, CgChevronUp } from 'react-icons/cg'
 
 type Language = 'en' | 'nl'
 
 const LanguageSwitcher: React.FC = () => {
 	const [selectedLanguage, setSelectedLanguage] = useState<Language>('en')
 	const [isOpen, setIsOpen] = useState<boolean>(false)
+	const dropdownRef = useRef<HTMLDivElement>(null)
 
 	const handleLanguageChange = (language: Language) => {
 		setSelectedLanguage(language)
@@ -18,8 +19,26 @@ const LanguageSwitcher: React.FC = () => {
 		// Add logic to handle language switch (e.g., update URL, call API, etc.)
 	}
 
+	// Close the dropdown if clicked outside
+	useEffect(() => {
+		const handleClickOutside = (event: MouseEvent) => {
+			if (
+				dropdownRef.current &&
+				!dropdownRef.current.contains(event.target as Node)
+			) {
+				setIsOpen(false)
+			}
+		}
+
+		document.addEventListener('mousedown', handleClickOutside)
+
+		return () => {
+			document.removeEventListener('mousedown', handleClickOutside)
+		}
+	}, [])
+
 	return (
-		<div className="relative z-20 inline-block w-[118px]">
+		<div className="relative z-20 inline-block w-[118px]" ref={dropdownRef}>
 			<button
 				onClick={() => setIsOpen(!isOpen)}
 				className="flex items-center space-x-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
@@ -32,7 +51,7 @@ const LanguageSwitcher: React.FC = () => {
 					className="mr-2"
 				/>
 				<span>{selectedLanguage.toUpperCase()}</span>
-				<CgChevronDown />
+				{isOpen ? <CgChevronUp /> : <CgChevronDown />}
 			</button>
 			{isOpen && (
 				<div className="absolute right-0 mt-2 w-full rounded-lg border border-gray-300 bg-white shadow-lg">
