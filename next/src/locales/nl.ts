@@ -21,6 +21,7 @@ const nl = {
 			href: '/news',
 		},
 	],
+	headerCTA: 'Maak Een Afspraak',
 }
 
 export default nl

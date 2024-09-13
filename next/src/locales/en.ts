@@ -21,6 +21,7 @@ const en = {
 			href: '/news',
 		},
 	],
+	headerCTA: 'Book An Appointment',
 }
 
 export default en

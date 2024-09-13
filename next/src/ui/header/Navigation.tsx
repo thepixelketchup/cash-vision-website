@@ -8,29 +8,6 @@ import { IoClose } from 'react-icons/io5'
 import CustomButton from '../CustomButton'
 import LanguageSwitcher from '../LanguageSwitcher'
 
-const headerMenu = [
-	{
-		text: 'Tax',
-		href: '/tax',
-	},
-	{
-		text: 'Mortgage',
-		href: '/mortgage',
-	},
-	{
-		text: 'About Us',
-		href: '/about-us',
-	},
-	{
-		text: 'Knowledge Hub',
-		href: '/knowledge-hub',
-	},
-	{
-		text: 'News',
-		href: '/news',
-	},
-]
-
 export default function Menu() {
 	return (
 		<>
@@ -52,7 +29,7 @@ function DesktopNavigation() {
 				))}
 				<CustomButton
 					type="button"
-					text="Book an Appointment"
+					text={translations.headerCTA}
 					href="/book-appointment"
 				/>
 				<LanguageSwitcher />
@@ -100,7 +77,7 @@ function MobileNavigation() {
 							))}
 							<CustomButton
 								type="button"
-								text="Book an Appointment"
+								text={translations.headerCTA}
 								className="w-full"
 								href="/book-appointment"
 								onClick={() => setClicked(false)}
