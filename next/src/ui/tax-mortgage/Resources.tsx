@@ -21,11 +21,16 @@ const blogData = [
 
 const Resources = () => {
 	return (
-		<div className="flex min-h-[60vh] w-full flex-col items-center justify-center gap-20 px-mobileSides pb-14 xl:px-sides">
+		<div className="flex min-h-[60vh] w-full flex-col items-center justify-center gap-10 px-mobileSides pb-14 xl:px-sides">
 			<h1 className="text-[42px] font-bold text-darkBlue900">Resources</h1>
-			<div className="flex w-full items-center justify-between">
+			<div className="flex flex-wrap w-full items-center gap-8 justify-center xl:justify-between">
 				{blogData.map((blog, index) => (
-					<BlogCards key={index} image={blog.image} text={blog.text} />
+					<BlogCards
+						key={index}
+						image={blog.image}
+						text={blog.text}
+						className="w-full sm:w-[370px] sm:min-h-[350px] lg:min-h-[310px]"
+					/>
 				))}
 			</div>
 			<CustomButton
