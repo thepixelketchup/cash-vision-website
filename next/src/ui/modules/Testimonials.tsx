@@ -74,7 +74,7 @@ export function TestimonialSlider({
 	return (
 		<div
 			className={cn(
-				'flex h-[60vh] w-1/2 flex-col items-center justify-center gap-5',
+				'flex min-h-[60vh] w-full lg:w-1/2 flex-col items-center justify-center gap-5',
 			)}
 		>
 			<div
