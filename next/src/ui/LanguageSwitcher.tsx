@@ -2,6 +2,7 @@
 
 import dutchFlag from '@/assets/dutch-flag.svg'
 import englishFlag from '@/assets/english-flag.svg'
+import { useLanguage } from '@/context/LanguageContext'
 import Image from 'next/image'
 import React, { useEffect, useRef, useState } from 'react'
 import { CgChevronDown, CgChevronUp } from 'react-icons/cg'
@@ -9,13 +10,14 @@ import { CgChevronDown, CgChevronUp } from 'react-icons/cg'
 type Language = 'en' | 'nl'
 
 const LanguageSwitcher: React.FC = () => {
-	const [selectedLanguage, setSelectedLanguage] = useState<Language>('en')
+	const { language, switchLanguage } = useLanguage()
 	const [isOpen, setIsOpen] = useState<boolean>(false)
 	const dropdownRef = useRef<HTMLDivElement>(null)
 
 	const handleLanguageChange = (language: Language) => {
-		setSelectedLanguage(language)
+		switchLanguage(language)
 		setIsOpen(false)
+		console.log(language)
 		// Add logic to handle language switch (e.g., update URL, call API, etc.)
 	}
 
@@ -44,13 +46,13 @@ const LanguageSwitcher: React.FC = () => {
 				className="flex items-center space-x-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
 			>
 				<Image
-					src={selectedLanguage === 'en' ? englishFlag : dutchFlag}
-					alt={selectedLanguage === 'en' ? 'English' : 'Dutch'}
+					src={language === 'en' ? englishFlag : dutchFlag}
+					alt={language === 'en' ? 'English' : 'Dutch'}
 					width={24}
 					height={16}
 					className="mr-2"
 				/>
-				<span>{selectedLanguage.toUpperCase()}</span>
+				<span>{language.toUpperCase()}</span>
 				{isOpen ? <CgChevronUp /> : <CgChevronDown />}
 			</button>
 			{isOpen && (
