@@ -28,9 +28,9 @@ const Hero = () => {
 					/>
 				</div>
 			</div>
-			<div className="flex h-40 w-full flex-col items-center justify-center bg-beige500 text-[36px] text-brown500">
-				<p>Reliable | Personal | Friendly</p>
-			</div>
+			<p className="flex h-24 sm:h-40 w-full items-center justify-between bg-beige500 text-xl xs:text-[24px] sm:text-[36px] text-brown500 px-mobileSides xl:px-sides">
+				<span>Reliable</span> <span>|</span> <>Personal</> <span>|</span> <span>Friendly</span>
+			</p>
 		</section>
 	)
 }
