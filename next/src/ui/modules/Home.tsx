@@ -3,7 +3,7 @@ import Features from './Features'
 import Hero from './Hero'
 import Services from './Services'
 import Stats from './Stats'
-import Testimonials from './Testimonials'
+import Testimonials from '@/ui/tax-mortgage/Testimonials'
 
 export default function Home() {
 	return (
