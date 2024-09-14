@@ -60,10 +60,10 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Terms & Conditions',
 			href: '/tnc',
 		},
-		{
-			link: 'Copyright',
-			href: '/copyright',
-		},
+		// {
+		// 	link: 'Copyright',
+		// 	href: '/copyright',
+		// },
 		{
 			link: 'Disclaimer',
 			href: '/disclaimer',
@@ -76,9 +76,9 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Governance',
 			href: '/governance',
 		},
-		{
-			link: 'Downloads',
-			href: '/downloads',
-		},
+		// {
+		// 	link: 'Downloads',
+		// 	href: '/downloads',
+		// },
 	],
 }

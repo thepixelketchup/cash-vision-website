@@ -42,7 +42,7 @@ export default function Menu() {
 function DesktopNavigation() {
 	return (
 		<>
-			<ul className="hidden list-none items-center justify-center gap-5 lg:flex">
+			<ul className="hidden list-none items-center text-sm xl:text-base justify-center gap-5 lg:flex">
 				{headerMenu.map((link, index) => (
 					<li key={index}>
 						<Link href={link.href}>{link.text}</Link>
@@ -64,7 +64,7 @@ function MobileNavigation() {
 	const [clicked, setClicked] = useState<boolean>(false)
 
 	return (
-		<div className="flex items-center gap-4 text-right lg:hidden">
+		<div className="flex items-center text-sm xl:text-base gap-4 text-right lg:hidden">
 			<div>
 				{showLinks ? (
 					<>

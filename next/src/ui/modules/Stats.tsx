@@ -15,7 +15,7 @@ const Stats = () => {
 	return (
 		<section className="min-h-screen w-full">
 			<div className="relative flex h-full w-full flex-col">
-				<div className="flex w-full items-center justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
+				<div className="flex w-full items-center justify-between sm:justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
 					{Object.keys(stats).map((key, index) => (
 						<StatInfo key={index} title={key} number={stats[key]} />
 					))}
@@ -23,15 +23,15 @@ const Stats = () => {
 				<Image
 					src={waveImg}
 					alt="wave-img"
-					className="absolute bottom-0 right-0 aspect-auto w-[50.5vw]"
+					className="absolute top-32 sm:top-40 md:top-44 xl:top-48 -z-10 right-0 aspect-auto w-[45em]"
 				/>
-				<div className="flex min-h-[80vh] w-full items-center justify-between px-mobileSides xl:px-sides">
-					<div className="flex w-[40%] flex-col gap-5 text-darkBlue">
-						<h2 className="text-[42px] font-bold">
-							Your Financial Journey, <br />
+				<div className="flex flex-col-reverse md:flex-row min-h-[80vh] lg:bg-transparent w-full items-center justify-between px-mobileSides xl:px-sides py-10 md:py-0">
+					<div className="flex w-full md:w-1/2 lg:w-3/5 xl:w-[45%] flex-col items-center lg:items-start gap-5 text-darkBlue">
+						<h2 className="text-[24px] sm:text-[28px] lg:text-[36px] xl:text-[42px] font-bold self-start">
+							Your Financial Journey, <br className="md:block hidden" />
 							<span className="text-brown500">Our Expertise</span>
 						</h2>
-						<p className="text-[20px] text-darkBlue900">
+						<p className="text-[18px] lg:text-[20px] text-darkBlue900">
 							<strong>You're not alone.</strong> At <strong>CashVision</strong>,
 							we understand your unique challenges. As fellow Indians, we speak
 							your language, both literally and culturally. Our deep
@@ -39,6 +39,7 @@ const Stats = () => {
 							expertise in the Dutch system ensures you get the best possible
 							advice.
 						</p>
+
 						<div className="flex w-full flex-col gap-5">
 							{[
 								{ title: 'Mortgage Advice', href: '/mortgage' },
@@ -52,7 +53,7 @@ const Stats = () => {
 									Icon={CgArrowRight}
 									href={button.href}
 									iconPos="right"
-									className="h-16 rounded-lg text-[20px] font-medium"
+									className="h-16 rounded-lg text-[16px] md:text-[20px] font-medium"
 								/>
 							))}
 						</div>
@@ -60,7 +61,7 @@ const Stats = () => {
 					<Image
 						src={statsImage}
 						alt="bottom-banner"
-						className="z-20 w-[300px]"
+						className="z-20 w-[400px] md:w-[280px] lg:w-[320px] md:mb-0 mb-10"
 					/>
 				</div>
 			</div>
@@ -73,12 +74,12 @@ export default Stats
 function StatInfo({ title, number }: { title: string; number: string }) {
 	return (
 		<div className="relative flex flex-col justify-center text-white">
-			<p className="mb-[10px] text-[24px] leading-none">{title}</p>
-			<h4 className="text-[96px] font-bold leading-none">{number}</h4>
+			<p className="mb-[10px] text-[16px] xs:text-[20px] sm:text-[24px] leading-none">{title}</p>
+			<h4 className="text-[40px] sm:text-[56px] md:text-[72px] xl:text-[96px] font-bold leading-none">{number}</h4>
 			<div
 				className={cn(
-					'absolute bottom-0 left-[60px] right-0 h-2 rounded-full bg-[#E18F71]',
-					parseInt(number) === 72 && 'left-[50px]',
+					'absolute bottom-0 left-[25px] sm:left-[35px] md:left-[50px] xl:left-[60px] right-0 h-1 sm:h-1.5 md:h-2 rounded-full bg-[#E18F71]',
+					parseInt(number) === 72 && 'left-[20px] right-[5px] sm:left-[30px] md:left-[40px] xl:left-[50px] xl:right-0 sm:right-[10px]',
 				)}
 			></div>
 		</div>
