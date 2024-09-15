@@ -19,7 +19,7 @@ export default async function Footer({ className }: { className?: string }) {
 
 	return (
 		<div className="w-full">
-			<div className="relative z-10 -mb-5 flex justify-center overflow-hidden md:-mb-12">
+			<div className="relative z-10 -mb-5 flex justify-center overflow-hidden md:-mb-5">
 				<div className={cn('flex h-[80%] w-full justify-center', className)}>
 					<Image
 						src={footerImg}
