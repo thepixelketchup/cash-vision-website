@@ -7,7 +7,7 @@ const page = () => {
 				data-hypotheekbond-tool="maxmortgage-iframe"
 				data-auto-scrolling="enabled"
 				// src=""
-				src="http://translate.google.com/translate?hl=bg&ie=UTF-8&u=https://07c0bc1c-0d9b-45ea-9278-6a3927522b4d.tools.hypotheekbond.nl/maxmortgage&sl=de&tl=bg"
+				src="https://07c0bc1c-0d9b-45ea-9278-6a3927522b4d.tools.hypotheekbond.nl/maxmortgage"
 				style={{ width: '100%', height: '800px' }}
 				frameBorder="0"
 				scrolling="no"
