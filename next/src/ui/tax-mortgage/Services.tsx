@@ -6,8 +6,8 @@ import { CgChevronRight } from 'react-icons/cg'
 
 const servicesData = {
 	mortgage: [
-		{ text: 'Calculate maximum Mortgage', href: '#' },
-		{ text: 'Current Interest Rate', href: '#' },
+		{ text: 'Calculate maximum Mortgage', href: '/mortgage/maximum-mortgage-calculator' },
+		{ text: 'Current Interest Rate', href: '/mortgage/mortgage-interest-rates' },
 		{ text: 'Buy your first house', href: '#' },
 		{ text: 'Mortgage for Expats', href: '#' },
 		{ text: 'Buy your second house', href: '#' },

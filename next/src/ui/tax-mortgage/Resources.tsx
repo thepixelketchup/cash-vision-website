@@ -37,7 +37,7 @@ const Resources = () => {
 				type="button"
 				text="View All"
 				href="/knowledge-hub"
-				className="w-[200px]"
+				className="w-[200px] rounded-lg"
 			/>
 		</div>
 	)

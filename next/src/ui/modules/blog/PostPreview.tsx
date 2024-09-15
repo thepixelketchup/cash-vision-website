@@ -19,7 +19,7 @@ export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
 				/>
 			</figure>
 			<PreviewCategories categories={post.categories} />
-			<div className="h3 group-hover:underline">{post.metadata.title}</div>
+			<div className="font-semibold group-hover:underline">{post.metadata.title}</div>
 			<div className="flex flex-wrap gap-x-4">
 				<Date value={post.publishDate} />
 			</div>

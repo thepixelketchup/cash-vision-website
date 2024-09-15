@@ -57,7 +57,7 @@ const FeaturedFAQ = ({
 			<CustomButton
 				type="button"
 				text="View All"
-				className="w-[200px]"
+				className="w-[200px] rounded-lg"
 				href={`/faq/${category}`}
 			/>
 		</div>
