@@ -31,7 +31,7 @@ export default async function Footer({ className }: { className?: string }) {
 			<footer className="relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
 				<div className="flex h-full w-full items-center justify-center pb-16 pt-10">
 					<div className="flex h-full w-full flex-col items-start justify-between gap-5 px-mobileSides sm:gap-0 md:flex-row xl:px-sides">
-						<div className="w-full md:w-auto flex justify-between">
+						<div className="w-full md:w-auto flex flex-col gap-5 justify-between">
 							<div className="flex flex-col gap-3">
 								<Link href="/">
 									{logoImage ? (
@@ -66,7 +66,7 @@ export default async function Footer({ className }: { className?: string }) {
 						className="flex w-full flex-col items-center justify-between py-8 text-[12px] md:text-[10px] lg:text-sm sm:flex-row md:text-sm">
 						<div className="flex flex-col items-center justify-center">
 							<div className="flex gap-2 md:gap-0 lg:gap-2">
-								&copy;&nbsp;{copyright ? <PortableText value={copyright} /> : title}&nbsp;
+								&copy;{copyright ? <PortableText value={copyright} /> : title}
 								{new Date().getFullYear()}.
 							</div>
 							All rights reserved.
