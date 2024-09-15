@@ -17,7 +17,7 @@ const BottomBanner = () => {
 					<CustomButton
 						type="button"
 						text="Book an Appointment"
-						className="w-full lg:w-[300px]"
+						className="w-full lg:w-[300px] rounded-lg"
 						href="book-appointment"
 					/>
 				</div>

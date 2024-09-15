@@ -52,8 +52,9 @@ function DesktopNavigation() {
 					type="button"
 					text="Book an Appointment"
 					href="/book-appointment"
+					className="rounded-lg"
 				/>
-				<LanguageSwitcher />
+				{/*<LanguageSwitcher />*/}
 			</ul>
 		</>
 	)
@@ -97,7 +98,7 @@ function MobileNavigation() {
 							<CustomButton
 								type="button"
 								text="Book an Appointment"
-								className="w-full"
+								className="w-full rounded-lg"
 								href="/book-appointment"
 								onClick={() => setClicked(false)}
 							/>

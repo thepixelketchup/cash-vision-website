@@ -31,7 +31,7 @@ const Banner: React.FC<BannerProps> = ({
 							type="button"
 							text={buttonText}
 							href={buttonLink}
-							className="sm:w-3/5"
+							className="sm:w-3/5 rounded-lg"
 						/>
 					)}
 				</div>
