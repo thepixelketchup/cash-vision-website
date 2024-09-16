@@ -25,6 +25,7 @@ const page = () => {
 			<MortgageProvidersSection
 				title="Tailored Mortgage Solutions for Your Needs"
 				desc="We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."
+				category="mortgage"
 			/>
 			<Testimonials />
 			<Resources />
