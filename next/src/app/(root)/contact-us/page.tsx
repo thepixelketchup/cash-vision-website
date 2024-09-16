@@ -8,6 +8,7 @@ import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
+import Link from "next/link"
 
 const contactInfoData = [
 	{
@@ -94,14 +95,14 @@ function ContactUsInfo() {
 						Follow us on Socials
 					</h2>
 					<div className="flex items-center gap-5 pl-1 pt-4">
-						<div className="flex gap-1">
+						<Link href="https://www.facebook.com/Cashvisiontaxmortgage/" target="_blank" className="flex gap-1">
 							<IoLogoFacebook className="h-[21px] w-[21px]" />
 							<p className="text-sm">Facebook</p>
-						</div>
-						<div className="flex gap-1">
+						</Link>
+						<Link href="https://www.instagram.com/cash_visionnl/" target="_blank" className="flex gap-1">
 							<FaSquareInstagram className="h-[21px] w-[21px]" />
 							<p className="text-sm">Instagram</p>
-						</div>
+						</Link>
 					</div>
 				</div>
 				<div className="pt-3">

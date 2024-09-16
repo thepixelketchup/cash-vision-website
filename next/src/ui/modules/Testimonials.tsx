@@ -109,7 +109,7 @@ export function TestimonialSlider({
 									/>
 									<h2
 										className={cn(
-											'font-bold uppercase text-darkBlue900 opacity-25',
+											'font-bold uppercase text-darkBlue900',
 										)}
 									>
 										{testimonial.name}
