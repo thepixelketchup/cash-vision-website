@@ -25,6 +25,7 @@ const page = () => {
 			<MortgageProvidersSection
 				title="Comprehensive Tax Solutions Tailored for You"
 				desc="Tools and providers"
+				category="tax"
 			/>
 			<Testimonials />
 			<Resources />

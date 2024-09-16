@@ -3,34 +3,34 @@ import CustomButton from '../CustomButton'
 const Hero = () => {
 	return (
 		<section className="flex min-h-screen w-full flex-col items-center justify-center">
-			<div className="flex max-h-screen w-full justify-between">
-				<div className="h-[90vh] w-2/5 bg-gray-300"></div>
-				<div className="flex h-[90vh] w-1/2 flex-col justify-center gap-4 text-darkBlue">
-					<h1 className="text-[42px] font-bold leading-[43px]">
+			<div className="flex flex-col md:flex-row max-h-screen w-full md:gap-14 lg:justify-between">
+				<div className="h-[70vh] md:h-[90vh] w-full md:w-2/5 bg-gray-300"></div>
+				<div className="flex h-[90vh] w-full md:w-1/2 flex-col justify-center gap-4 text-darkBlue px-mobileSides md:px-0">
+					<h1 className="text-[24px] xs:text-[28px] sm:text-[32px] xl:text-[42px] font-bold leading-[43px]">
 						Navigating Dutch{' '}
 						<span className="text-brown500">
-							Taxes <br /> and Mortgages?
+							Taxes <br className="md:block hidden" /> and Mortgages?
 						</span>
 					</h1>
-					<h2 className="relative text-[42px] font-bold">
+					<h2 className="relative text-[24px] xs:text-[28px] sm:text-[32px] xl:text-[42px] font-bold">
 						"We're Your India Guide"
-						<span className="absolute bottom-2.5 left-[235px] -z-10 h-6 w-[250px] rounded-lg bg-beige600"></span>
+						<span className="absolute bottom-1.5 sm:bottom-2.5 left-[135px] sm:left-[178px] xl:left-[235px] -z-10 h-2 sm:h-3.5 xl:h-6 w-[145px] sm:w-[190px] xl:w-[250px] rounded-md xl:rounded-lg bg-beige600"></span>
 					</h2>
-					<p className="text-[20px] font-medium">
-						Seamless Tax Filling and Mortgage Solutions <br />
+					<p className="text-[16px] sm:text-[18px] xl:text-[20px] font-medium">
+						Seamless Tax Filling and Mortgage Solutions <br className="md:block hidden" />
 						by Indian Experts
 					</p>
 					<CustomButton
 						text="Get Started Now!"
 						type="button"
-						className="w-[250px]"
+						className="w-full md:w-[250px] rounded-lg"
 						href="/book-appointment"
 					/>
 				</div>
 			</div>
-			<div className="flex h-40 w-full flex-col items-center justify-center bg-beige500 text-[36px] text-brown500">
-				<p>Reliable | Personal | Friendly</p>
-			</div>
+			<p className="flex h-24 sm:h-40 w-full items-center justify-between bg-beige500 text-xl xs:text-[24px] sm:text-[36px] text-brown500 px-mobileSides xl:px-sides">
+				<span>Reliable</span> <span>|</span> <>Personal</> <span>|</span> <span>Friendly</span>
+			</p>
 		</section>
 	)
 }

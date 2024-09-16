@@ -6,8 +6,8 @@ import { CgChevronRight } from 'react-icons/cg'
 
 const servicesData = {
 	mortgage: [
-		{ text: 'Calculate maximum Mortgage', href: '#' },
-		{ text: 'Current Interest Rate', href: '#' },
+		{ text: 'Calculate maximum Mortgage', href: '/mortgage/maximum-mortgage-calculator' },
+		{ text: 'Current Interest Rate', href: '/mortgage/mortgage-interest-rates' },
 		{ text: 'Buy your first house', href: '#' },
 		{ text: 'Mortgage for Expats', href: '#' },
 		{ text: 'Buy your second house', href: '#' },
@@ -32,15 +32,15 @@ const servicesData = {
 const Services = ({ category }: { category: 'tax' | 'mortgage' }) => {
 	return (
 		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 xl:px-sides">
-			<div className="flex justify-between text-darkBlue">
-				<div className="w-[20%]">
-					<h1 className="text-[42px] font-bold">How can we help you?</h1>
-					<p className="text-xl font-medium">
+			<div className="flex flex-col xl:flex-row items-center gap-8 justify-between text-darkBlue">
+				<div className="w-full flex flex-col items-center xl:w-[20%]">
+					<h1 className="text-[28px] sm:text-[42px] font-bold">How can we help you?</h1>
+					<p className="text-md sm:text-xl font-medium">
 						Just tell us what your situation is and leave the rest to Cash
 						Vision
 					</p>
 				</div>
-				<div className="grid w-[70%] grid-cols-2 gap-x-10 gap-y-5">
+				<div className="grid w-full xl:w-[70%] grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5">
 					{servicesData[category].map((service, index) => (
 						<CustomButton
 							key={index}

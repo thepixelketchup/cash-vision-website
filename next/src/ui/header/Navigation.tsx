@@ -21,7 +21,7 @@ function DesktopNavigation() {
 	const { translations } = useLanguage()
 	return (
 		<>
-			<ul className="hidden list-none items-center justify-center gap-5 lg:flex">
+			<ul className="hidden list-none items-center justify-center gap-5 text-sm lg:flex xl:text-base">
 				{translations.headerMenu.map((link, index) => (
 					<li key={index}>
 						<Link href={link.href}>{link.text}</Link>
@@ -31,8 +31,9 @@ function DesktopNavigation() {
 					type="button"
 					text={translations.headerCTA}
 					href="/book-appointment"
+					className="rounded-lg"
 				/>
-				<LanguageSwitcher />
+				{/*<LanguageSwitcher />*/}
 			</ul>
 		</>
 	)
@@ -45,7 +46,7 @@ function MobileNavigation() {
 	const [clicked, setClicked] = useState<boolean>(false)
 
 	return (
-		<div className="flex items-center gap-4 text-right lg:hidden">
+		<div className="flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
 			<div>
 				{showLinks ? (
 					<>
@@ -78,7 +79,7 @@ function MobileNavigation() {
 							<CustomButton
 								type="button"
 								text={translations.headerCTA}
-								className="w-full"
+								className="w-full rounded-lg"
 								href="/book-appointment"
 								onClick={() => setClicked(false)}
 							/>
@@ -96,7 +97,7 @@ function MobileNavigation() {
 					</button>
 				)}
 			</div>
-			<LanguageSwitcher />
+			{/*<LanguageSwitcher />*/}
 		</div>
 	)
 }

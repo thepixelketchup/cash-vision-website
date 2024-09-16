@@ -19,8 +19,7 @@ export default async function Footer({ className }: { className?: string }) {
 
 	return (
 		<div className="w-full">
-			{/* Image with partial overlap above footer */}
-			<div className="relative z-10 -mb-5 flex justify-center overflow-hidden md:-mb-12">
+			<div className="relative -z-10 -mb-5 flex justify-center overflow-hidden md:-mb-5">
 				<div className={cn('flex h-[80%] w-full justify-center', className)}>
 					<Image
 						src={footerImg}
@@ -29,49 +28,52 @@ export default async function Footer({ className }: { className?: string }) {
 					/>
 				</div>
 			</div>
-
-			{/* Footer */}
-			<footer className="relative z-20 flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
+			<footer className="relative flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
 				<div className="flex h-full w-full items-center justify-center pb-16 pt-10">
 					<div className="flex h-full w-full flex-col items-start justify-between gap-5 px-mobileSides sm:gap-0 md:flex-row xl:px-sides">
-						<div className="flex flex-col gap-3">
-							<Link href="/">
-								{logoImage ? (
-									<Img
-										className="h-[2.5em] w-auto invert lg:h-[3.5rem]"
-										image={logoImage}
-										alt={logo?.name || title}
-									/>
-								) : (
-									title
-								)}
-							</Link>
-							<p className="xl:text-md text-left text-[12px] font-bold lg:text-sm">
-								Tax & Mortgage
-								<br /> Advisors
-							</p>
-							<div className="flex items-center">
-								<Social />
+						<div className="w-full md:w-auto flex flex-col gap-5 justify-between">
+							<div className="flex flex-col gap-3">
+								<Link href="/">
+									{logoImage ? (
+										<Img
+											className="h-[2.5em] w-auto invert lg:h-[3.5rem]"
+											image={logoImage}
+											alt={logo?.name || title}
+										/>
+									) : (
+										title
+									)}
+								</Link>
+								<p className="xl:text-md text-left text-[12px] font-bold lg:text-sm">
+									Tax & Mortgage
+									<br/> Advisors
+								</p>
+								<div className="flex items-center">
+									<Social/>
+								</div>
 							</div>
+							<FooterRating className="flex md:hidden" />
 						</div>
-						<Navigation />
-						<FooterAccordion />
+						<Navigation/>
+						<FooterAccordion/>
 					</div>
 				</div>
 
-				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray xl:px-sides">
-					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
-					<div className="flex w-full flex-col items-center justify-between py-8 text-[12px] sm:flex-row md:text-sm">
+				<div
+					className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray xl:px-sides">
+					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50"/>
+					<div
+						className="flex w-full flex-col items-center justify-between py-8 text-[12px] md:text-[10px] lg:text-sm sm:flex-row md:text-sm">
 						<div className="flex flex-col items-center justify-center">
-							<div className="flex gap-2">
+							<div className="flex gap-2 md:gap-0 lg:gap-2">
 								&copy;{copyright ? <PortableText value={copyright} /> : title}
 								{new Date().getFullYear()}.
-							</div>{' '}
+							</div>
 							All rights reserved.
 						</div>
-						<div className="flex items-center justify-center gap-5 text-sm text-darkBlue xl:text-base">
+						<div className="hidden items-center justify-center md:flex gap-3 lg:gap-5 text-[12px] text-darkBlue xl:text-sm">
 							{footerLinks['Legalities'].map((link, index) => (
-								<Link href={link.href}>{link.link}</Link>
+								<Link key={index} href={link.href}>{link.link}</Link>
 							))}
 						</div>
 						<p className="flex flex-col items-center justify-center text-center">
@@ -85,9 +87,9 @@ export default async function Footer({ className }: { className?: string }) {
 	)
 }
 
-export function FooterRating() {
+export function FooterRating({className}:{className?:string}) {
 	return (
-		<div className="flex w-[200px] flex-col items-center gap-5 lg:w-[250px]">
+		<Link target="_blank" href="https://www.google.com/maps/place/Cash+Vision/@52.3082866,4.9273582,17z/data=!4m8!3m7!1s0x49230bab87cd50a1:0x90b042192fd63198!8m2!3d52.3082866!4d4.9299331!9m1!1b1!16s%2Fg%2F11t2t_1qb6?entry=ttu&g_ep=EgoyMDI0MDkxMS4wIKXMDSoASAFQAw%3D%3D" className={cn("flex w-[200px] flex-col items-center gap-5 lg:w-[250px]", className)}>
 			<div className="flex w-full flex-col items-start gap-2 rounded-lg bg-beige200 p-2 text-darkBlue900">
 				<p className="text-sm font-medium">Our rating</p>
 				<h2 className="text-3xl font-bold">8.6</h2>
@@ -96,8 +98,9 @@ export function FooterRating() {
 			<CustomButton
 				type="button"
 				text="Book Appointment"
+				href="/book-appointment"
 				className="w-full rounded-lg text-sm lg:text-base"
 			/>
-		</div>
+		</Link>
 	)
 }

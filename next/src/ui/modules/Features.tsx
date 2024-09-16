@@ -44,18 +44,18 @@ const Features = () => {
 		<>
 			<FeatureBanner />
 			<div className="relative flex min-h-screen w-full flex-col items-center justify-center px-mobileSides xl:px-sides">
-				<h1 className="absolute -top-28 text-[145px] font-bold text-brown200">
+				<h1 className="absolute -top-7 sm:-top-14 md:-top-16 lg:-top-24 xl:-top-28 text-[42px] xs:text-[54px] sm:text-[72px] md:text-[90px] lg:text-[120px] xl:text-[145px] font-bold text-brown200">
 					Bridging the Gap
 				</h1>
-				<div className="flex w-full items-center justify-between pb-20 pt-40">
-					<div className="h-[70vh] w-2/5">
+				<div className="flex flex-col lg:flex-row w-full items-center gap-8 justify-between pb-20 pt-20 lg:pt-40">
+					<div className="h-[50vh] md:h-[70vh] w-full lg:w-2/5">
 						<Image
 							src={couple}
 							alt="couple-image"
 							className="h-full w-full object-cover"
 						/>
 					</div>
-					<div className="relative right-28 flex w-2/5 flex-col justify-center gap-5 text-darkBlue900">
+					<div className="relative lg:right-28 flex w-full lg:w-2/5 flex-col justify-center gap-5 text-darkBlue900">
 						<p className="text-xl font-medium">
 							Simplify your financial life in the Netherlands with our expert
 							tax and mortgage services. Our team of Indian professionals is
@@ -69,7 +69,8 @@ const Features = () => {
 						</p>
 					</div>
 				</div>
-				<div className="flex w-full items-center justify-between pb-14">
+				<div
+					className="grid grid-cols-1 sm:grid-cols-2 gap-8 place-items-center xl:flex w-full xl:items-center xl:justify-between pb-8">
 					{featureData.map((feature, index) => (
 						<FeatureCard
 							key={index}
@@ -82,7 +83,7 @@ const Features = () => {
 				<CustomButton
 					type="button"
 					text="Talk to us!"
-					className="w-1/5"
+					className="md:w-1/5 rounded-lg"
 					href="/book-appointment"
 				/>
 			</div>
@@ -94,11 +95,11 @@ export default Features
 
 function FeatureBanner() {
 	return (
-		<div className="h-[60vh] w-full">
+		<div className="h-[30vh] sm:h-[40vh] md:h-[50vh] lg:h-[60vh] w-full">
 			<Image
 				src={featuresBanner}
 				alt="features banner"
-				className="h-full w-full"
+				className="h-full w-full object-cover"
 			/>
 		</div>
 	)

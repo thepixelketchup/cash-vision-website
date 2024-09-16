@@ -14,7 +14,7 @@ const MobileFiltering = ({ filtered }: { filtered: any }) => {
 	}
 
 	return (
-		<div className="relative bottom-5 w-[200px] md:hidden">
+		<div className="relative z-20 bottom-5 w-[200px] md:hidden">
 			<button
 				onClick={() => setIsOpen(!isOpen)}
 				className="flex w-full items-center justify-center rounded-lg bg-lightBrown px-4 py-2 text-black focus:outline-none"

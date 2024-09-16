@@ -3,19 +3,24 @@ import Banner from '@/ui/Banner'
 import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
 import { IconType } from 'react-icons'
-import { FaSquareInstagram } from 'react-icons/fa6'
+import { FaSquareInstagram,FaLinkedin } from 'react-icons/fa6'
 import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
+import Link from "next/link"
 
 const contactInfoData = [
 	{
 		icon: SlLocationPin,
 		content: [
 			{
-				heading: 'Headquarters',
-				subheading: `Burgemeester Stramanweg 101, <br /> 2.0.7 1101 AA Amsterdam`,
+				heading: 'Amsterdam',
+				subheading: `Burgemeester Stramanweg 101, 2.0.7, 1101<br/> AA Amsterdam`,
+			},
+			{
+				heading:'Eindhoven',
+				subheading:`Flight Forum 40 , 5657 Eindhoven`
 			},
 			{
 				heading: 'Opening Hours',
@@ -93,15 +98,19 @@ function ContactUsInfo() {
 					<h2 className="pt-4 text-lg font-semibold lg:text-2xl">
 						Follow us on Socials
 					</h2>
-					<div className="flex items-center gap-5 pl-1 pt-4">
-						<div className="flex gap-1">
-							<IoLogoFacebook className="h-[21px] w-[21px]" />
+					<div className="flex flex-wrap items-center gap-5 pl-1 pt-4">
+						<Link href="https://www.facebook.com/Cashvisiontaxmortgage/" target="_blank" className="flex gap-1">
+							<IoLogoFacebook className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
 							<p className="text-sm">Facebook</p>
-						</div>
-						<div className="flex gap-1">
-							<FaSquareInstagram className="h-[21px] w-[21px]" />
+						</Link>
+						<Link href="https://www.instagram.com/cash_visionnl/" target="_blank" className="flex gap-1">
+							<FaSquareInstagram className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
 							<p className="text-sm">Instagram</p>
-						</div>
+						</Link>
+						<Link href="https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl" target="_blank" className="flex gap-1">
+							<FaLinkedin className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
+							<p className="text-sm">Linkedin</p>
+						</Link>
 					</div>
 				</div>
 				<div className="pt-3">
@@ -117,6 +126,7 @@ function ContactUsInfo() {
 						variants="primary"
 						type="button"
 						text="Book an Appointment"
+						href="/book-appointment"
 					/>
 				</div>
 			</div>
@@ -144,10 +154,10 @@ function ContactCard({
 						>
 							{data.heading}
 						</h2>
-						<p
-							className={index == 0 ? 'mb-4' : ''}
-							dangerouslySetInnerHTML={{ __html: data.subheading }}
-						/>
+						{data.subheading.includes("@") ?<Link href={`mailto:${data.subheading}`} className='inline'>{data.subheading}</Link> :<p
+							className={index == 1 ? 'mb-4' : ''}
+							dangerouslySetInnerHTML={{__html: data.subheading}}
+						/>}
 					</div>
 				))}
 			</div>
