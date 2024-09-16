@@ -10,16 +10,8 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Contact Us',
 			href: '/contact-us',
 		},
-		{
-			link: 'FAQs',
-			href: '/faq',
-		},
 	],
 	Mortgage: [
-		{
-			link: 'Resources',
-			href: '#',
-		},
 		{
 			link: 'Calculator',
 			href: '/mortgage/maximum-mortgage-calculator',
@@ -29,8 +21,16 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			href: '/mortgage/mortgage-interest-rates',
 		},
 		{
+			link: 'Interest Providers',
+			href: '/mortgage/providers',
+		},
+		{
 			link: 'Client Login',
 			href: '#',
+		},
+		{
+			link: 'Knowledge Hub',
+			href: '/knowledge-hub',
 		},
 		{
 			link: 'Mortgage FAQs',
@@ -39,12 +39,8 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 	],
 	Tax: [
 		{
-			link: 'Resources',
-			href: '#',
-		},
-		{
-			link: 'Interest Providers',
-			href: '/tax/interest-providers',
+			link: 'Knowledge Hub',
+			href: '/knowledge-hub',
 		},
 		{
 			link: 'Tax FAQs',

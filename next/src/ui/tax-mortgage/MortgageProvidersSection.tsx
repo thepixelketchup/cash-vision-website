@@ -4,9 +4,11 @@ import CustomButton from '../CustomButton'
 const MortgageProvidersSection = ({
 	title,
 	desc,
+	category
 }: {
 	title: string
 	desc: string
+	category:"tax" | "mortgage"
 }) => {
 	return (
 		<div className="relative flex flex-col sm:flex-row items-center sm:items-start w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides">
@@ -15,20 +17,20 @@ const MortgageProvidersSection = ({
 					{title}
 				</h1>
 				<p className="text-base sm:text-xl font-medium">{desc}</p>
-				<CustomButton
+				{category==="mortgage" && <CustomButton
 					type="button"
 					text="All mortgage providers"
-					href="/tax/interest-providers"
+					href="/mortgage/providers"
 					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:flex rounded-lg"
-				/>
+				/>}
 			</div>
 			<StarPatternDivs />
-			<CustomButton
+			{category==="mortgage" && <CustomButton
 				type="button"
 				text="All mortgage providers"
-				href="/tax/interest-providers"
+				href="/mortgage/providers"
 				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex sm:hidden"
-			/>
+			/>}
 		</div>
 	)
 }
