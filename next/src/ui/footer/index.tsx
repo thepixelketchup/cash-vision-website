@@ -98,6 +98,7 @@ export function FooterRating({className}:{className?:string}) {
 			<CustomButton
 				type="button"
 				text="Book Appointment"
+				href="/book-appointment"
 				className="w-full rounded-lg text-sm lg:text-base"
 			/>
 		</div>
