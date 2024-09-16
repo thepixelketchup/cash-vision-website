@@ -10,10 +10,6 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 			link: 'Contact Us',
 			href: '/contact-us',
 		},
-		{
-			link: 'FAQs',
-			href: '/faq',
-		},
 	],
 	Mortgage: [
 		{
