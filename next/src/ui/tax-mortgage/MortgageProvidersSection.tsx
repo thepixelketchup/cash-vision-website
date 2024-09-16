@@ -23,12 +23,6 @@ const MortgageProvidersSection = ({
 				/>
 			</div>
 			<StarPatternDivs />
-			<CustomButton
-				type="button"
-				text="All mortgage providers"
-				href="/tax/interest-providers"
-				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex sm:hidden"
-			/>
 		</div>
 	)
 }
