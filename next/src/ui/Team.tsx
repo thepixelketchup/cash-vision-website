@@ -1,0 +1,38 @@
+import React from "react"
+import Image, {StaticImageData} from "next/image"
+
+const teamData = [
+    {
+        name:"Pankaj Kumar Dhand",
+        image:"#",
+        description:["I'm Pankaj, an MSc with a Bachelor's and Master's in Accountancy, educated in the University of Amsterdam. Born and brought up in this vibrant country, my academic journey has been rooted in the Dutch landscape.","Having spent five years at a Big Four firm, I've cultivated a deep understanding of financial intricacies. Today, I'm part of the Cash Vision team, contributing my skills to navigate diverse financial landscapes.","Fluent in Hindi, Punjabi, English, and Dutch, I bring a global perspective to my work."]
+    },
+    {
+        name:"Radhika Kumar Dhand",
+        image:"#",
+        description: ["I'm Radhika, born and brought up in the Nederlands and a law graduate (LL.B.) with a diverse professional background. I spent three years contributing to housing associations, followed by four years in a notary office, refining my legal expertise.","Currently, I'm immersed in the world of Cash Vision. My journey reflects a commitment to excellence, problem-solving, and a passion for making a meaningful impact.","Fluent in Hindi, Punjabi, English, and Dutch, I bring a global perspective to my work."]
+    }
+]
+
+export default function Team ()  {
+    return (<div className="w-full min-h-screen flex items-center justify-center py-10 px-mobileSides lg:px-sides text-darkBlue">
+        <div className="w-full flex flex-col items-center justify-between gap-8">
+            <h1 className="text-[42px] font-bold">Meet the Cash-Vision Crew</h1>
+            <div className="w-full flex items-center justify-around">{teamData.map((team, index)=><TeamCard key={index} name={team.name} image={team.name} description={team.description} />)}</div>
+        </div>
+    </div>)
+}
+
+function TeamCard({image, name, description}:{image?:string | StaticImageData, name:string, description:string[] }){
+    return <div className="w-[430px] min-h-[80vh] rounded-xl flex flex-col shadow-md bg-beige200">
+        <div className="w-full min-h-[250px] bg-gray-200 rounded-t-xl">
+            {/*<Image src={image} alt={name} className="w-full h-full object-cover" />*/}
+        </div>
+        <div className="w-full h-full flex flex-col pb-4 pt-2 px-4">
+            <h2 className="font-bold text-[32px]">{name}</h2>
+            <div className="w-full flex flex-col gap-1">
+                {description?.map((desc, index) => <p key={index} className="font-medium">{desc}</p>)}
+            </div>
+        </div>
+    </div>
+}
