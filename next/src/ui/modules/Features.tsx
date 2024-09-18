@@ -93,7 +93,7 @@ const Features = () => {
 
 export default Features
 
-function FeatureBanner() {
+export function FeatureBanner() {
 	return (
 		<div className="h-[30vh] sm:h-[40vh] md:h-[50vh] lg:h-[60vh] w-full">
 			<Image
