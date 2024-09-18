@@ -3,7 +3,7 @@ import testImage from '@/assets/user2.png'
 
 const Testimonials = () => {
 	return (
-		<div className="mb-20 mt-10 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
+		<div className="mb-20 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
 			<div className="flex flex-col items-center lg:items-start gap-8 lg:flex-row w-full justify-between py-28">
 				<div className="flex flex-col h-1/2 w-full lg:w-1/3 items-center justify-center text-darkBlue">
 					<h1 className="text-[32px] lg:text-[36px] xl:text-[42px] font-bold">
