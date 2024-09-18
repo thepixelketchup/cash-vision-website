@@ -8,7 +8,7 @@ import waveImg from '@/assets/wave.png'
 const stats: Record<string, string> = {
 	"Total Clients": '72',
 	"Mortgage Applications": '56',
-	Rated: '5.0',
+	Rated: '4.2%',
 }
 
 const Stats = () => {
