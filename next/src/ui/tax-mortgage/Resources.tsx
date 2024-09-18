@@ -29,7 +29,7 @@ const Resources = () => {
 						key={index}
 						image={blog.image}
 						text={blog.text}
-						className="w-full sm:w-[370px] sm:min-h-[350px] lg:min-h-[310px]"
+						className="w-full sm:w-[320px] sm:min-h-[280px]"
 					/>
 				))}
 			</div>
