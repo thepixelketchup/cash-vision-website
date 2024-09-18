@@ -6,9 +6,9 @@ import { CgArrowRight } from 'react-icons/cg'
 import waveImg from '@/assets/wave.png'
 
 const stats: Record<string, string> = {
-	Clients: '72',
-	Lorem: '56',
-	Rated: '4.2%',
+	"Total Clients": '150',
+	"Mortgage Applications": '100+',
+	Rated: '5.0',
 }
 
 const Stats = () => {
@@ -79,7 +79,7 @@ function StatInfo({ title, number }: { title: string; number: string }) {
 			<div
 				className={cn(
 					'absolute bottom-0 left-[25px] sm:left-[35px] md:left-[50px] xl:left-[60px] right-0 h-1 sm:h-1.5 md:h-2 rounded-full bg-[#E18F71]',
-					parseInt(number) === 72 && 'left-[20px] right-[5px] sm:left-[30px] md:left-[40px] xl:left-[50px] xl:right-0 sm:right-[10px]',
+					(number) === "100+" && 'left-[20px] right-[5px] sm:left-[30px] md:left-[40px] xl:left-[50px] xl:right-5 sm:right-[10px]',
 				)}
 			></div>
 		</div>
