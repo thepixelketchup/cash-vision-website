@@ -26,7 +26,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		},
 		{
 			link: 'Client Login',
-			href: '#',
+			href: 'https://clientportal.cash-vision.nl/login',
 		},
 		{
 			link: 'Knowledge Hub',
