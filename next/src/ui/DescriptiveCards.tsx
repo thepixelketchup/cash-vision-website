@@ -18,7 +18,7 @@ const DescriptiveCard: React.FC<DescriptiveCardProps> = ({ title, description })
     return (
         <div
             className={cn(
-                "min-w-[350px] p-4 bg-white rounded-lg shadow-md cursor-pointer transition-all duration-300",
+                "min-w-[250px] xl:min-w-[350px] p-4 bg-white rounded-lg shadow-md cursor-pointer transition-all duration-300",
             )}
             onClick={toggleCard}
             aria-expanded={isOpen}
