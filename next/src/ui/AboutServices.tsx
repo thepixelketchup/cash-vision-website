@@ -38,9 +38,9 @@ export default function AboutServices() {
                             solutions.
                         </p>
                     </div>
-                    <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-8">
+                    <div className="w-full grid grid-cols-1 sm:grid-cols-2 gap-8 items-start">
                         {servicesDesc.map((service, index) => (
-                            <DescriptiveCard key={index} title={service.title} description={service.description} />
+                            <DescriptiveCard key={index} title={service.title} description={service.description}/>
                         ))}
                     </div>
                 </div>
