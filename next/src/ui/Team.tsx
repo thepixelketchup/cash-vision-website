@@ -15,23 +15,23 @@ const teamData = [
 ]
 
 export default function Team ()  {
-    return (<div className="w-full min-h-screen flex items-center justify-center py-10 px-mobileSides lg:px-sides text-darkBlue">
+    return (<div className="w-full min-h-screen flex items-center justify-center py-10 px-mobileSides xl:px-sides text-darkBlue">
         <div className="w-full flex flex-col items-center justify-between gap-8">
-            <h1 className="text-[42px] font-bold">Meet the Cash-Vision Crew</h1>
-            <div className="w-full flex items-center justify-around">{teamData.map((team, index)=><TeamCard key={index} name={team.name} image={team.name} description={team.description} />)}</div>
+            <h1 className="text-[20px] xs:text-[24px] sm:text-[32px] md:text-[42px] font-bold">Meet the Cash-Vision Crew</h1>
+            <div className="w-full flex flex-col md:flex-row items-center gap-8 md:gap-0 justify-between md:justify-around">{teamData.map((team, index)=><TeamCard key={index} name={team.name} image={team.name} description={team.description} />)}</div>
         </div>
     </div>)
 }
 
 function TeamCard({image, name, description}:{image?:string | StaticImageData, name:string, description:string[] }){
-    return <div className="w-[430px] min-h-[80vh] rounded-xl flex flex-col shadow-md bg-beige200">
-        <div className="w-full min-h-[250px] bg-gray-200 rounded-t-xl">
+    return <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[330px] lg:w-[380px] xl:w-[430px] md:min-h-[85vh] lg:min-h-[80vh] rounded-xl flex flex-col shadow-md bg-beige200">
+        <div className="w-full min-h-[220px] xl:min-h-[250px] bg-gray-200 rounded-t-xl">
             {/*<Image src={image} alt={name} className="w-full h-full object-cover" />*/}
         </div>
         <div className="w-full h-full flex flex-col pb-4 pt-2 px-4">
-            <h2 className="font-bold text-[32px]">{name}</h2>
+            <h2 className="font-bold text-[20] sm:text-[24px] lg:text-[28px] xl:text-[32px]">{name}</h2>
             <div className="w-full flex flex-col gap-1">
-                {description?.map((desc, index) => <p key={index} className="font-medium">{desc}</p>)}
+                {description?.map((desc, index) => <p key={index} className="font-medium text-[12px] sm:text-sm xl:text-base">{desc}</p>)}
             </div>
         </div>
     </div>

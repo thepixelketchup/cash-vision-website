@@ -9,7 +9,7 @@ const page = () => {
 	return <>
 		<AboutBanner/>
 		<Team/>
-		<AboutServices/>
+		{/*<AboutServices/>*/}
 		<Testimonials/>
 		<BottomBanner/>
 	</>
