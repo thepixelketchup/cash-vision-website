@@ -1,11 +1,11 @@
 'use client'
-import { FiArrowRightCircle, FiArrowLeftCircle } from 'react-icons/fi'
 import user from '@/assets/user.png'
-import Image from 'next/image'
-import { FaQuoteLeft } from 'react-icons/fa6'
-import { useState } from 'react'
 import { cn } from '@/lib/utils'
 import { StaticImport } from 'next/dist/shared/lib/get-img-props'
+import Image from 'next/image'
+import { useState } from 'react'
+import { FaQuoteLeft } from 'react-icons/fa6'
+import { FiArrowLeftCircle, FiArrowRightCircle } from 'react-icons/fi'
 
 const Testimonials = () => {
 	return (
@@ -74,7 +74,7 @@ export function TestimonialSlider({
 	return (
 		<div
 			className={cn(
-				'flex min-h-[60vh] w-full lg:w-1/2 flex-col items-center justify-center gap-5',
+				'flex min-h-[60vh] w-full flex-col items-center justify-center gap-5 lg:w-1/2',
 			)}
 		>
 			<div
@@ -109,7 +109,7 @@ export function TestimonialSlider({
 									/>
 									<h2
 										className={cn(
-											'font-bold uppercase text-darkBlue900',
+											'text-center font-bold uppercase text-darkBlue900',
 										)}
 									>
 										{testimonial.name}
