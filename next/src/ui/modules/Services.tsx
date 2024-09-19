@@ -6,8 +6,8 @@ import {
 	ServicesDataType,
 } from '@/types/CustomComponentTypes'
 import Image from 'next/image'
-import CustomButton from '../CustomButton'
 import { CgChevronRight } from 'react-icons/cg'
+import CustomButton from '../CustomButton'
 
 const servicesData: Record<string, ServicesDataType> = {
 	one: {
@@ -52,7 +52,7 @@ const Services = () => {
 	return (
 		<div className="flex w-full flex-col items-center justify-center bg-beige500">
 			<div className="flex min-h-screen w-full flex-col items-center justify-center gap-10 px-mobileSides py-24 xl:px-sides">
-				<h1 className="text-3xl sm:text-4xl font-bold text-darkBlue">
+				<h1 className="text-3xl font-bold text-darkBlue sm:text-4xl">
 					How can we <span className="text-brown500">Help?</span>
 				</h1>
 				<div className="flex h-full w-full flex-col items-center justify-center gap-14">
@@ -88,18 +88,20 @@ export function ServicesCard({
 	return (
 		<div
 			className={cn(
-				'flex w-full items-center justify-between rounded-lg bg-white px-10 sm:px-16 py-10 lg:px-32 lg:py-16 shadow-lg',
+				'flex w-full items-center justify-between rounded-lg bg-white px-10 py-10 shadow-lg sm:px-16 lg:px-32 lg:py-16',
 				imagePos === 'left' && 'flex-row-reverse',
 			)}
 		>
-			<div className="flex h-full w-full lg:w-1/2 flex-col gap-5">
+			<div className="flex h-full w-full flex-col gap-5 lg:w-1/2">
 				<h1
-					className="text-[32px] font-bold text-darkBlue hidden lg:block"
+					className="hidden text-[32px] font-bold text-darkBlue lg:block"
 					dangerouslySetInnerHTML={{ __html: title }}
 				/>
-				<h1 className="text-center text-[24px] sm:text-[32px] font-bold text-darkBlue block lg:hidden">{title.split("<br/>").join(" ")}</h1>
+				<h1 className="block text-center text-[24px] font-bold text-darkBlue sm:text-[32px] lg:hidden">
+					{title.split('<br/>').join(' ')}
+				</h1>
 				<p className="text-base text-darkBlue900">{description}</p>
-				<div className="flex h-full w-full flex-col justify-center gap-3">
+				<div className="flex h-full w-full flex-col items-center justify-center gap-3 lg:items-start">
 					{buttons.map((button, index) => (
 						<CustomButton
 							key={index}
@@ -114,7 +116,11 @@ export function ServicesCard({
 					))}
 				</div>
 			</div>
-			<Image src={image} alt="title" className="hidden lg:block aspect-auto w-[30%]" />
+			<Image
+				src={image}
+				alt="title"
+				className="hidden aspect-auto w-[30%] lg:block"
+			/>
 		</div>
 	)
 }
