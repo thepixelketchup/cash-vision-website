@@ -6,9 +6,9 @@ import { CgArrowRight } from 'react-icons/cg'
 import waveImg from '@/assets/wave.png'
 
 const stats: Record<string, string> = {
-	"Total Clients": '72',
-	"Mortgage Applications": '56',
-	Rated: '4.2%',
+	"Total Clients": '150',
+	"Mortgage Applications": '100+',
+	Rated: '5.0',
 }
 
 const Stats = () => {
@@ -73,13 +73,14 @@ export default Stats
 
 function StatInfo({ title, number }: { title: string; number: string }) {
 	return (
-		<div className="relative flex flex-col justify-center text-white">
-			<p className="mb-[10px] text-[16px] xs:text-[20px] sm:text-[24px] leading-none">{title}</p>
-			<h4 className="text-[40px] sm:text-[56px] md:text-[72px] xl:text-[96px] font-bold leading-none">{number}</h4>
+		<div className="relative flex flex-col justify-between text-white">
+			<span className="inline mb-[10px] text-[14px] sm:text-[24px] leading-4 sm:leading-none px-1">{title}</span>
+			<h4 className="text-[32px] sm:text-[56px] md:text-[72px] xl:text-[96px] font-bold leading-none">{number}</h4>
 			<div
 				className={cn(
-					'absolute bottom-0 left-[25px] sm:left-[35px] md:left-[50px] xl:left-[60px] right-0 h-1 sm:h-1.5 md:h-2 rounded-full bg-[#E18F71]',
-					parseInt(number) === 72 && 'left-[20px] right-[5px] sm:left-[30px] md:left-[40px] xl:left-[50px] xl:right-5 sm:right-[10px]',
+					'absolute -bottom-1 md:bottom-0 left-[25px] sm:left-[35px] md:left-[50px] xl:left-[60px] right-0 h-1 sm:h-1.5 md:h-2 rounded-full bg-[#E18F71]',
+					!number.includes(".") && "right-9 left-[13px] sm:right-10 sm:left-[24px] md:right-4 md:left-[28px] lg:left-[30px] xl:left-[40px]",
+					number.includes("+") && "right-[80px] sm:right-[120px] md:right-20 xl:right-5"
 				)}
 			></div>
 		</div>

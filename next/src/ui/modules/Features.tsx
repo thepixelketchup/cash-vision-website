@@ -83,7 +83,7 @@ const Features = () => {
 				<CustomButton
 					type="button"
 					text="Talk to us!"
-					className="md:w-1/5 rounded-lg"
+					className="md:w-1/5 rounded-lg mb-8"
 					href="/book-appointment"
 				/>
 			</div>
