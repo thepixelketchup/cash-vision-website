@@ -23,7 +23,7 @@ const Hero = () => {
 					<CustomButton
 						text="Get Started Now!"
 						type="button"
-						className="self-center w-[200px] sm:w-[250px] rounded-lg"
+						className="self-center lg:self-start w-[200px] sm:w-[250px] rounded-lg"
 						href="/book-appointment"
 					/>
 				</div>
