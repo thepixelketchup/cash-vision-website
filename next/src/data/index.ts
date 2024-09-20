@@ -112,7 +112,7 @@ export const staticPagesContent = {
 		},
 	},
 	tnc: {
-		title: 'Terms and Conditions',
+		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
 				heading: '',

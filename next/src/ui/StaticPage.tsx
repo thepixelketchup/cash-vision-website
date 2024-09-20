@@ -18,8 +18,7 @@ const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading={title}
 			/>
 			<div className="mx-auto mt-8 px-mobileSides py-4 xl:px-sides">
 				<h1 className="mb-6 text-3xl font-bold">{title}</h1>
