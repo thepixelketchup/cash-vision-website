@@ -16,11 +16,11 @@ const contactInfoData = [
 		content: [
 			{
 				heading: 'Amsterdam',
-				subheading: `Burgemeester Stramanweg 101, 2.0.7, 1101<br/> AA Amsterdam`,
+				subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
 			},
 			{
 				heading:'Eindhoven',
-				subheading:`Flight Forum 40 , 5657 Eindhoven`
+				subheading:`Flight Forum 40, <br/>5657 Eindhoven`
 			},
 			{
 				heading: 'Opening Hours',
@@ -145,7 +145,7 @@ function ContactCard({
 			</div>
 			<div className="ml-12 mr-5 mt-1 text-darkBlue">
 				{content.map((data, index) => (
-					<div className="flex flex-col gap-1" key={index}>
+					<div className="flex flex-col gap-1 py-1" key={index}>
 						<h2
 							className={`font-semibold ${index == 0 ? 'text-xl' : 'text-lg'}`}
 						>

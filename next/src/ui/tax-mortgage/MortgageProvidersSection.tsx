@@ -16,13 +16,13 @@ const MortgageProvidersSection = ({
 				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
 					{title}
 				</h1>
-				<p className="text-base sm:text-xl font-medium">{desc}</p>
-				{category==="mortgage" && <CustomButton
+				{category==="mortgage" &&<><p className="text-base sm:text-xl font-medium">{desc}</p>
+				 <CustomButton
 					type="button"
 					text="All mortgage providers"
 					href="/mortgage/providers"
 					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:flex rounded-lg"
-				/>}
+				/></>}
 			</div>
 			<StarPatternDivs />
 			{category==="mortgage" && <CustomButton

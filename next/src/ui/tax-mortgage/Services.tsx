@@ -66,7 +66,7 @@ Let us help you`}
 				imagePos="left"
 				image={mortgageService}
 				buttons={[{ text: 'Book Appointment', href: '/book-appointment' }]}
-				description="Navigating the mortgage process can be overwhelming, but we're here to guide you every step of the way."
+				description={`Navigating the ${category} process can be overwhelming, but we're here to guide you every step of the way.`}
 				buttonClassName="w-[250px] bg-primary-gradient border-none rounded-lg text-white"
 			/>
 		</div>
