@@ -166,7 +166,7 @@ export function TestimonialSlider({
 							{type === 'quote' && (
 								<FaQuoteLeft className="relative -top-28 h-28 w-28 text-darkBlue900 opacity-25" />
 							)}
-							<div className="flex min-h-[40vh] min-w-[55%] flex-col justify-center gap-8 px-10">
+							<div className="flex min-h-[40vh] min-w-[55%] flex-col justify-center gap-8 px-10 py-5">
 								<div className="flex w-full flex-col items-center gap-2">
 									<Image
 										src={testImage ? testImage : testimonial.image}
@@ -186,7 +186,7 @@ export function TestimonialSlider({
 										{testimonial.name}
 									</h2>
 								</div>
-								<p className="text-xl">{testimonial.text}</p>
+								<p className="text-lg">{testimonial.text}</p>
 							</div>
 						</div>
 					))}
