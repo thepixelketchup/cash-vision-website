@@ -25,7 +25,7 @@ const Testimonials = () => {
 					className="rounded-xl border-transparent bg-white"
 					type="no-quote"
 					testImage={user}
-					category=""
+					category="about"
 				/>
 			</div>
 		</div>
@@ -126,7 +126,7 @@ export function TestimonialSlider({
 	className?: string
 	type?: 'quote' | 'no-quote'
 	testImage?: string | StaticImport
-	category:string
+	category:'tax' | 'about' | 'mortgage'
 }) {
 	const [currentIndex, setCurrentIndex] = useState(0)
 
