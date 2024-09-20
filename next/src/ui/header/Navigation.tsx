@@ -21,7 +21,7 @@ function DesktopNavigation() {
 	const { translations } = useLanguage()
 	return (
 		<>
-			<ul className="hidden list-none items-center justify-center gap-5 text-sm lg:flex xl:text-base">
+			<ul className="z-20 hidden list-none items-center justify-center gap-5 text-sm lg:flex xl:text-base">
 				{translations.headerMenu.map((link, index) => (
 					<li key={index}>
 						<Link href={link.href}>{link.text}</Link>
@@ -46,7 +46,7 @@ function MobileNavigation() {
 	const [clicked, setClicked] = useState<boolean>(false)
 
 	return (
-		<div className="flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
+		<div className="z-20 flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
 			<div>
 				{showLinks ? (
 					<>

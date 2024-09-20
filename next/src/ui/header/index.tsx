@@ -8,7 +8,7 @@ import Image from 'next/image'
 
 export default async function Header() {
 	return (
-		<Wrapper className="w-full bg-transparent text-black shadow-lg max-md:header-open:shadow-lg">
+		<Wrapper className="w-full bg-white text-black shadow-lg max-md:header-open:shadow-lg">
 			<div
 				className={cn(
 					css.header,
