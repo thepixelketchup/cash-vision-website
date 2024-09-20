@@ -12,7 +12,7 @@ export default function Home() {
 			<Stats />
 			<Services />
 			<Features />
-			<Testimonials />
+			<Testimonials category="about" />
 			<BottomBanner />
 		</>
 	)
