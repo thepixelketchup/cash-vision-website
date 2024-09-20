@@ -45,7 +45,7 @@ const AboutBanner = () => {
 
             {/* Date and title for mobile screens */}
             <div className="flex w-full flex-col items-start space-y-2 md:hidden">
-                <h1 className="w-full text-[20px] font-semibold leading-snug text-darkBlue900">
+                <h1 className="w-full text-[24px] sm:text-[28px] md:text-[20px] font-semibold leading-snug text-darkBlue900">
                     It's not just about the numbers,<span className="text-brown500"> we know what your money needs</span>
                 </h1>
             </div>
