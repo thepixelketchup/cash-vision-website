@@ -79,7 +79,7 @@ function MobileNavigation() {
 							<CustomButton
 								type="button"
 								text={translations.headerCTA}
-								className="w-full rounded-lg"
+								className="w-full sm:w-[220px] rounded-lg"
 								href="/book-appointment"
 								onClick={() => setClicked(false)}
 							/>
