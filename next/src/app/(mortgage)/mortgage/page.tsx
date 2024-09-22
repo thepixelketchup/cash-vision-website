@@ -1,12 +1,12 @@
-import Banner from '@/ui/Banner'
 import mortgageImage from '@/assets/blog_bottom_banner.png'
-import Features from '@/ui/tax-mortgage/Features'
+import Banner from '@/ui/Banner'
 import BottomBanner from '@/ui/modules/blog/BottomBanner'
-import Testimonials from '@/ui/tax-mortgage/Testimonials'
-import Resources from '@/ui/tax-mortgage/Resources'
 import FaqSection from '@/ui/tax-mortgage/FaqSection'
+import Features from '@/ui/tax-mortgage/Features'
 import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection'
+import Resources from '@/ui/tax-mortgage/Resources'
 import Services from '@/ui/tax-mortgage/Services'
+import Testimonials from '@/ui/tax-mortgage/Testimonials'
 
 const page = () => {
 	return (
@@ -28,7 +28,7 @@ const page = () => {
 				category="mortgage"
 			/>
 			<Testimonials category="mortgage" />
-			<Resources />
+			<Resources buttonURL="/knowledge-hub/mortgage" />
 			<FaqSection category="mortgage" />
 			<BottomBanner />
 		</>

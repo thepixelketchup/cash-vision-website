@@ -1,15 +1,20 @@
-import { fetchSanity, groq } from '@/lib/sanity/fetch'
-import List from './List'
-import Banner from '@/ui/Banner'
-import Filtering from './Filtering'
 import blogBannerImage from '@/assets/book_appointment.png'
+import { fetchSanity, groq } from '@/lib/sanity/fetch'
+import Banner from '@/ui/Banner'
+import TabNavigation from '@/ui/TabNavigation'
+import Filtering from './Filtering'
+import List from './List'
 
 export default async function BlogList({
+	bannerTitle,
+	bannerDescription,
 	limit = 100,
 	displayFilters,
 	predefinedFilters,
 	tabNavigationFilters,
 }: Partial<{
+	bannerTitle: string
+	bannerDescription: string
 	limit: number
 	displayFilters: boolean
 	predefinedFilters: Sanity.BlogCategory[]
@@ -26,14 +31,31 @@ export default async function BlogList({
 		},
 	)
 
+	let strippedTitle = 'blog'
+
+	if (predefinedFilters?.length) {
+		const originalTitle = predefinedFilters[0].title
+
+		// Strip out all non-alphanumeric and non-underscore characters
+		strippedTitle = originalTitle.replace(/[^a-zA-Z0-9-]/g, '')
+	}
+
 	return (
-		<div className="flex min-h-screen w-full flex-col items-center justify-center">
+		<div className="flex min-h-screen w-full flex-col items-center">
 			<Banner
 				imgUrl={blogBannerImage}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading={bannerTitle ? bannerTitle : 'Privacy Statement Cash Vision'}
+				subheading={
+					bannerDescription
+						? bannerDescription
+						: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.'
+				}
 			/>
-			<Filtering predefinedFilters={tabNavigationFilters} />
+			<TabNavigation
+				baseUrl={`/${strippedTitle}`}
+				className="relative bottom-5"
+			/>
+			{/* <Filtering predefinedFilters={tabNavigationFilters} /> */}
 			<div className="h-full w-full px-mobileSides xl:px-sides">
 				<List posts={posts} predefinedFilters={predefinedFilters} />
 			</div>
