@@ -1,5 +1,5 @@
-import { defineField, defineType } from 'sanity'
 import { VscEdit } from 'react-icons/vsc'
+import { defineField, defineType } from 'sanity'
 import { getBlockText } from '../../src/utils'
 
 export default defineType({
@@ -17,6 +17,16 @@ export default defineType({
 			name: 'intro',
 			type: 'array',
 			of: [{ type: 'block' }],
+			group: 'content',
+		}),
+		defineField({
+			name: 'bannerTitle',
+			type: 'string',
+			group: 'content',
+		}),
+		defineField({
+			name: 'bannerDescription',
+			type: 'string',
 			group: 'content',
 		}),
 		defineField({
