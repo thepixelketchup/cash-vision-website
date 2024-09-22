@@ -6,11 +6,15 @@ import Filtering from './Filtering'
 import List from './List'
 
 export default async function BlogList({
+	bannerTitle,
+	bannerDescription,
 	limit = 100,
 	displayFilters,
 	predefinedFilters,
 	tabNavigationFilters,
 }: Partial<{
+	bannerTitle: string
+	bannerDescription: string
 	limit: number
 	displayFilters: boolean
 	predefinedFilters: Sanity.BlogCategory[]
@@ -40,8 +44,12 @@ export default async function BlogList({
 		<div className="flex min-h-screen w-full flex-col items-center">
 			<Banner
 				imgUrl={blogBannerImage}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading={bannerTitle ? bannerTitle : 'Privacy Statement Cash Vision'}
+				subheading={
+					bannerDescription
+						? bannerDescription
+						: 'Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry.'
+				}
 			/>
 			<TabNavigation
 				baseUrl={`/${strippedTitle}`}
