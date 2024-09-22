@@ -27,7 +27,7 @@ export default async function BlogList({
 		},
 	)
 
-	let strippedTitle = 'knowledge-hub'
+	let strippedTitle = 'blog'
 
 	if (predefinedFilters?.length) {
 		const originalTitle = predefinedFilters[0].title
