@@ -27,6 +27,18 @@ export default async function BlogList({
 		},
 	)
 
+	let strippedTitle = 'knowledge-hub'
+
+	if (predefinedFilters?.length) {
+		const originalTitle = predefinedFilters[0].title
+
+		// Strip out all non-alphanumeric and non-underscore characters
+		strippedTitle = originalTitle.replace(/[^a-zA-Z0-9-]/g, '')
+
+		console.log('Original predefinedFilters[0].title:', originalTitle)
+		console.log('Stripped predefinedFilters[0].title:', strippedTitle)
+	}
+
 	return (
 		<div className="flex min-h-screen w-full flex-col items-center justify-center">
 			<Banner
@@ -34,7 +46,10 @@ export default async function BlogList({
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<TabNavigation baseUrl="/knowledge-hub" className="relative bottom-5" />
+			<TabNavigation
+				baseUrl={`/${strippedTitle}`}
+				className="relative bottom-5"
+			/>
 			{/* <Filtering predefinedFilters={tabNavigationFilters} /> */}
 			<div className="h-full w-full px-mobileSides xl:px-sides">
 				<List posts={posts} predefinedFilters={predefinedFilters} />
