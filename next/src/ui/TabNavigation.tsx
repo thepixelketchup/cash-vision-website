@@ -38,10 +38,9 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 	useEffect(() => {
 		const updateTabName = () => {
 			if (currentPath === `${baseUrl}`) setCurrentTabName('All')
-			else if (currentPath === `${baseUrl}/tax`)
-				setCurrentTabName('Tax Related')
+			else if (currentPath === `${baseUrl}/tax`) setCurrentTabName('Tax')
 			else if (currentPath === `${baseUrl}/mortgage`)
-				setCurrentTabName('Mortgage Related')
+				setCurrentTabName('Mortgage')
 			else setCurrentTabName('Menu')
 		}
 		updateTabName()
@@ -70,11 +69,11 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 					<div className="absolute left-0 right-0 mt-2 w-[200px] rounded-lg bg-lightBrown shadow-lg">
 						<ul className="flex flex-col space-y-2 p-4">
 							<TabListItem baseUrl={baseUrl} path="" label="All" />
-							<TabListItem baseUrl={baseUrl} path="/tax" label="Tax Related" />
+							<TabListItem baseUrl={baseUrl} path="/tax" label="Tax" />
 							<TabListItem
 								baseUrl={baseUrl}
 								path="/mortgage"
-								label="Mortgage Related"
+								label="Mortgage"
 							/>
 						</ul>
 					</div>
@@ -83,12 +82,8 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 			<div className="hidden rounded-lg bg-lightBrown md:flex md:items-center">
 				<ul className="flex space-x-4">
 					<TabListItem baseUrl={baseUrl} path="" label="All" />
-					<TabListItem baseUrl={baseUrl} path="/tax" label="Tax Related" />
-					<TabListItem
-						baseUrl={baseUrl}
-						path="/mortgage"
-						label="Mortgage Related"
-					/>
+					<TabListItem baseUrl={baseUrl} path="/tax" label="Tax" />
+					<TabListItem baseUrl={baseUrl} path="/mortgage" label="Mortgage" />
 				</ul>
 			</div>
 		</div>
