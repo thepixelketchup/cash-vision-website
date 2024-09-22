@@ -1,10 +1,10 @@
 'use client'
 
-import { categoryStore } from '../store'
-import PostPreview from '../PostPreview'
-import { useEffect } from 'react'
-import { usePathname } from 'next/navigation'
 import Container from '@/ui/Container'
+import { usePathname } from 'next/navigation'
+import { useEffect } from 'react'
+import PostPreview from '../PostPreview'
+import { categoryStore } from '../store'
 
 export default function List({
 	posts,
@@ -22,8 +22,8 @@ export default function List({
 		.filter(
 			(post) =>
 				!predefinedFilters?.length ||
-				post.categories?.some((category) =>
-					predefinedFilters.some((filter) => filter._id === category._id),
+				predefinedFilters.every((filter) =>
+					post.categories?.some((category) => filter._id === category._id),
 				),
 		)
 		// filter by selected category
