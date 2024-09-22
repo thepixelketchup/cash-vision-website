@@ -1,8 +1,9 @@
-import { fetchSanity, groq } from '@/lib/sanity/fetch'
-import List from './List'
-import Banner from '@/ui/Banner'
-import Filtering from './Filtering'
 import blogBannerImage from '@/assets/book_appointment.png'
+import { fetchSanity, groq } from '@/lib/sanity/fetch'
+import Banner from '@/ui/Banner'
+import TabNavigation from '@/ui/TabNavigation'
+import Filtering from './Filtering'
+import List from './List'
 
 export default async function BlogList({
 	limit = 100,
@@ -33,7 +34,8 @@ export default async function BlogList({
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<Filtering predefinedFilters={tabNavigationFilters} />
+			<TabNavigation baseUrl="/knowledge-hub" className="relative bottom-5" />
+			{/* <Filtering predefinedFilters={tabNavigationFilters} /> */}
 			<div className="h-full w-full px-mobileSides xl:px-sides">
 				<List posts={posts} predefinedFilters={predefinedFilters} />
 			</div>
