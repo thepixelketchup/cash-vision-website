@@ -40,7 +40,7 @@ export default async function BlogList({
 	}
 
 	return (
-		<div className="flex min-h-screen w-full flex-col items-center justify-center">
+		<div className="flex min-h-screen w-full flex-col items-center">
 			<Banner
 				imgUrl={blogBannerImage}
 				heading="Privacy Statement Cash Vision"
