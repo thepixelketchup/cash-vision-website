@@ -34,9 +34,6 @@ export default async function BlogList({
 
 		// Strip out all non-alphanumeric and non-underscore characters
 		strippedTitle = originalTitle.replace(/[^a-zA-Z0-9-]/g, '')
-
-		console.log('Original predefinedFilters[0].title:', originalTitle)
-		console.log('Stripped predefinedFilters[0].title:', strippedTitle)
 	}
 
 	return (
