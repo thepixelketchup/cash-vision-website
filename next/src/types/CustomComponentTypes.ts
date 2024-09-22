@@ -73,7 +73,7 @@ export type CustomButtonProps = {
 export type BannerProps = {
 	imgUrl?: string | StaticImageData
 	heading: string
-	subheading: string
+	subheading?: string
 	className?: string
 	button?: boolean
 	buttonText?: string

@@ -1,7 +1,7 @@
 import { TestimonialSlider } from '../modules/Testimonials'
 import testImage from '@/assets/user2.png'
 
-const Testimonials = () => {
+const Testimonials = ({category}:{category:"tax" | "mortgage" | "about"}) => {
 	return (
 		<div className="mb-20 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
 			<div className="flex flex-col items-center lg:items-start gap-8 lg:flex-row w-full justify-between py-28">
@@ -19,6 +19,7 @@ const Testimonials = () => {
 					className="rounded-xl border-transparent bg-white"
 					type="no-quote"
 					testImage={testImage}
+					category={category}
 				/>
 			</div>
 		</div>

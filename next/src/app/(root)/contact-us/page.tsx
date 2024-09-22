@@ -16,11 +16,11 @@ const contactInfoData = [
 		content: [
 			{
 				heading: 'Amsterdam',
-				subheading: `Burgemeester Stramanweg 101, 2.0.7, 1101<br/> AA Amsterdam`,
+				subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
 			},
 			{
 				heading:'Eindhoven',
-				subheading:`Flight Forum 40 , 5657 Eindhoven`
+				subheading:`Flight Forum 40, <br/>5657 Eindhoven`
 			},
 			{
 				heading: 'Opening Hours',
@@ -64,24 +64,21 @@ export default function Page() {
 				heading="Privacy Statement Cash Vision"
 				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
 			/>
-			<div className="flex min-h-screen w-full flex-col items-center justify-around gap-8 py-10 xl:flex-row xl:items-start">
-				<div className="w-[80%] xl:w-[30%]">
+			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 py-10 lg:flex-row md:items-start px-mobileSides xl:px-sides">
+				<div className="w-full xl:w-[40%]">
 					<ContactUsInfo />
 				</div>
-				<div className="m-10 w-[80%] xl:m-0 xl:w-[30%]">
+				<div className="m-10 w-full xl:m-0 xl:w-[40%]">
 					<ContactForm />
 				</div>
 			</div>
-			{/* <div className="h-screen w-full">
-				<Location />
-			</div> */}
 		</>
 	)
 }
 
 function ContactUsInfo() {
 	return (
-		<div className="p-7 sm:p-4 md:p-0">
+		<div>
 			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
 				Come visit us or call us at
 			</h1>
@@ -148,7 +145,7 @@ function ContactCard({
 			</div>
 			<div className="ml-12 mr-5 mt-1 text-darkBlue">
 				{content.map((data, index) => (
-					<div className="flex flex-col gap-1" key={index}>
+					<div className="flex flex-col gap-1 py-1" key={index}>
 						<h2
 							className={`font-semibold ${index == 0 ? 'text-xl' : 'text-lg'}`}
 						>
@@ -160,47 +157,6 @@ function ContactCard({
 						/>}
 					</div>
 				))}
-			</div>
-		</div>
-	)
-}
-
-function Location() {
-	return (
-		<div className="flex h-full w-full flex-col-reverse items-center justify-center gap-14 px-5 py-10 sm:px-14 md:px-28 lg:flex-row lg:gap-20 xl:gap-28 xl:py-0">
-			<iframe
-				src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19515.35233245164!2d4.9104981335848175!3d52.30839825596878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c60ba471eea09f%3A0xb55b5ed2f6f9497b!2sBurgemeester%20Stramanweg%20101%2C%201101%20AA%20Amsterdam%2C%20Netherlands!5e0!3m2!1sen!2sin!4v1722244974576!5m2!1sen!2sin"
-				className="h-2/3 w-full rounded-xl lg:w-1/2"
-				style={{ border: 0 }}
-				loading="lazy"
-			></iframe>
-			<div className="flex w-full flex-col justify-center gap-2 md:gap-5 lg:w-[30vw]">
-				<div className="flex flex-col">
-					<h3 className="text-lg sm:text-2xl">Our Location</h3>
-					<h1 className="text-2xl font-medium sm:text-3xl md:text-4xl">
-						Connecting near and Far
-					</h1>
-				</div>
-				<div className="flex flex-col gap-1">
-					<h3 className="text-xl font-medium sm:text-2xl">Headquarters</h3>
-					<p className="text-base font-light">
-						Burgemeester Stramanweg 101,
-						<br /> 2.0.7 1101 AA Amsterdam
-					</p>
-				</div>
-				<div className="flex flex-col gap-1">
-					<h3 className="text-xl font-medium sm:text-2xl">Opening Hours</h3>
-					<div>
-						<div className="flex items-center gap-10">
-							<p>Mon - Fri</p>
-							<p className="text-base font-light">9:00 am - 6:00 pm</p>
-						</div>
-						<div className="flex items-center gap-10">
-							<p>Sat - Sun</p>
-							<p className="text-base font-light">Closed</p>
-						</div>
-					</div>
-				</div>
 			</div>
 		</div>
 	)

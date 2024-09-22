@@ -27,7 +27,7 @@ const page = () => {
 				desc="We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."
 				category="mortgage"
 			/>
-			<Testimonials />
+			<Testimonials category="mortgage" />
 			<Resources buttonURL="/knowledge-hub/mortgage" />
 			<FaqSection category="mortgage" />
 			<BottomBanner />
