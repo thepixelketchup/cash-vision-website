@@ -1,5 +1,13 @@
 import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 import CustomButton from '../CustomButton'
+import logo1 from "@/assets/logos/ABN AMRO.png";
+import logo2 from "@/assets/logos/Aegon.png";
+import logo3 from "@/assets/logos/Robuust.png";
+import logo4 from "@/assets/logos/Centraal Beheer.png";
+import logo5 from "@/assets/logos/munt.png";
+import logo6 from "@/assets/logos/lot-hypotheken.png";
+import Image from "next/image";
+import {cn} from "@/lib/utils";
 
 const MortgageProvidersSection = ({
 	title,
@@ -41,31 +49,31 @@ function StarPatternDivs() {
 	return (
 		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] sm:rotate-0">
 			<div className="gap-2 sm:gap-5 inline-flex">
-				<Block />
+				<Block image={logo1} />
 			</div>
 
 			<div className="inline-flex gap-2 sm:gap-5">
-				<Block />
-				<Block />
+				<Block image={logo2} />
+				<Block image={logo3} />
 			</div>
 
 			<div className="inline-flex gap-2 sm:gap-5">
-				<Block />
-				<Block />
-				<Block />
+				<Block image={logo4} />
+				<Block image={logo5} />
+				<Block image={logo6} />
 			</div>
 		</div>
 	)
 }
 
-function Block({ image }: { image?: string | StaticImport }) {
+function Block({ image }: { image: string | StaticImport }) {
 	return (
 		<div className="bg-brown300 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg">
-			{/* <Image
+			<Image
 				src={image}
 				alt="bank-images"
-				className="h-full w-full object-contain"
-			/> */}
+				className={cn("h-full w-full object-contain sm:rotate-0 rotate-[-225deg]")}
+			/>
 		</div>
 	)
 }
