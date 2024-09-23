@@ -10,8 +10,7 @@ const FAQPage: React.FC = () => {
 		<div>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading="Tax FAQs"
 			/>
 			<TabNavigation baseUrl="/faq" className="relative bottom-5" />
 			<div className="p-4">
