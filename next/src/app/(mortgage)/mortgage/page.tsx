@@ -28,7 +28,7 @@ const page = () => {
 				category="mortgage"
 			/>
 			<Testimonials category="mortgage" />
-			<Resources buttonURL="/knowledge-hub/mortgage" />
+			<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" />
 			<FaqSection category="mortgage" />
 			<BottomBanner />
 		</>

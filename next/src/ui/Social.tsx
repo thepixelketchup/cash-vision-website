@@ -2,14 +2,15 @@ import { getSite } from '@/lib/sanity/queries'
 import CTA from './CTA'
 import { cn } from '@/lib/utils'
 
-import { FaLinkedin, FaTiktok, FaYoutube } from 'react-icons/fa6'
-import { IoIosLink } from 'react-icons/io'
+import {FaLinkedin, FaSquareInstagram, FaTiktok, FaYoutube} from 'react-icons/fa6'
+import {IoIosLink, IoLogoFacebook} from 'react-icons/io'
 import {
 	FaFacebookSquare,
 	FaGithubSquare,
 	FaInstagramSquare,
 	FaTwitterSquare,
 } from 'react-icons/fa'
+import Link from "next/link";
 
 export default async function Social({
 	className,
@@ -19,7 +20,7 @@ export default async function Social({
 	if (!social?.items?.length) return null
 
 	return (
-		<nav className={cn('group flex flex-wrap items-center', className)}>
+		<nav className={cn('group grid grid-cols-2 lg:gap-5 items-center', className)}>
 			{social.items.map((item, key) => {
 				switch (item._type) {
 					case 'link':
@@ -30,7 +31,7 @@ export default async function Social({
 								key={key}
 							>
 								<Icon
-									size={18}
+									size={16}
 									url={item.external}
 									aria-label={item.label}
 									className="text-lightGray"
@@ -53,19 +54,20 @@ function Icon({
 	if (!url) return null
 
 	return url?.includes('facebook.com') ? (
-		<FaFacebookSquare {...props} />
-	) : url?.includes('github.com') ? (
-		<FaGithubSquare {...props} />
+		<Link href="https://www.facebook.com/Cashvisiontaxmortgage/" target="_blank" className="flex gap-1">
+			<FaFacebookSquare className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
+			<p className="text-xs lg:text-sm">Facebook</p>
+		</Link>
 	) : url?.includes('instagram.com') ? (
-		<FaInstagramSquare {...props} />
+		<Link href="https://www.instagram.com/cash_visionnl/" target="_blank" className="flex gap-1">
+			<FaSquareInstagram className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
+			<p className="text-xs lg:text-sm">Instagram</p>
+		</Link>
 	) : url?.includes('linkedin.com') ? (
-		<FaLinkedin {...props} />
-	) : url?.includes('tiktok.com') ? (
-		<FaTiktok {...props} />
-	) : url?.includes('twitter.com') || url?.includes('x.com') ? (
-		<FaTwitterSquare {...props} />
-	) : url?.includes('youtube.com') ? (
-		<FaYoutube {...props} />
+		<Link href="https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl" target="_blank" className="flex gap-1">
+			<FaLinkedin className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
+			<p className="text-xs lg:text-sm">Linkedin</p>
+		</Link>
 	) : (
 		<IoIosLink {...props} />
 	)

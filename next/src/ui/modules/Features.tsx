@@ -1,9 +1,8 @@
-import featuresBanner from '@/assets/featuresBanner.png'
+import featuresBanner from '@/assets/miscBanner.jpg'
 import Image from 'next/image'
 import couple from '@/assets/couple.jpg'
 import {
 	FeaturesCardData,
-	FeaturesCardProps,
 } from '@/types/CustomComponentTypes'
 import CustomButton from '../CustomButton'
 import { IoShieldCheckmark } from 'react-icons/io5'
@@ -44,15 +43,12 @@ const Features = () => {
 		<>
 			<FeatureBanner />
 			<div className="relative flex min-h-screen w-full flex-col items-center justify-center px-mobileSides xl:px-sides">
-				<h1 className="absolute -top-7 sm:-top-14 md:-top-16 lg:-top-24 xl:-top-28 text-[42px] xs:text-[54px] sm:text-[72px] md:text-[90px] lg:text-[120px] xl:text-[145px] font-bold text-brown200">
-					Bridging the Gap
-				</h1>
 				<div className="flex flex-col lg:flex-row w-full items-center gap-8 justify-between pb-20 pt-20 lg:pt-40">
 					<div className="h-[50vh] md:h-[70vh] w-full lg:w-2/5">
 						<Image
 							src={couple}
 							alt="couple-image"
-							className="h-full w-full object-cover"
+							className="h-full w-full object-cover rounded-xl"
 						/>
 					</div>
 					<div className="relative lg:right-28 flex w-full lg:w-2/5 flex-col justify-center gap-5 text-darkBlue900">
@@ -95,12 +91,21 @@ export default Features
 
 export function FeatureBanner() {
 	return (
-		<div className="h-[30vh] sm:h-[40vh] md:h-[50vh] lg:h-[60vh] w-full">
+		<div className="relative h-[30vh] sm:h-[40vh] md:h-[50vh] lg:h-[60vh] w-full">
 			<Image
-				src={featuresBanner}
-				alt="features banner"
-				className="h-full w-full object-cover"
+				src={featuresBanner} // Use a relative path from the public folder
+				alt="Features Banner"
+				layout="fill"
+				objectFit="cover"
+				objectPosition="center"
 			/>
+			<div
+				className="absolute top-0 left-0 w-full h-full"
+				style={{
+					background: 'rgba(177, 77, 41, 0.72)',
+				}}
+			></div>
 		</div>
-	)
+	);
 }
+

@@ -41,7 +41,7 @@ const BlogBanner = ({
 
 			{/* Banner background image for medium screens and above */}
 			<div
-				className="hidden h-[60vh] w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
+				className="hidden min-h-[60vh] w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
 				style={{
 					background: imageProps?.src
 						? `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 32.55%, transparent), url(${imageProps.src})`
@@ -65,7 +65,7 @@ const BlogBanner = ({
 					/>
 					<div className="flex flex-col">
 						<Date value={post.publishDate} />
-						<h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] sm:text-[36px] md:text-[48px] lg:w-[50%]">
+						<h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] sm:text-[36px] md:text-[48px] lg:w-[70%]">
 							{post.metadata.title}
 						</h1>
 						<Categories categories={post.categories} />

@@ -11,7 +11,7 @@ export default function Categories({
 	if (!categories?.length) return null
 
 	return (
-		<ul className="flex min-w-[50px] max-w-[200px] flex-wrap gap-2">
+		<ul className="flex min-w-[50px] flex-wrap gap-2">
 			{categories.map((category, key) => (
 				<li
 					key={key}

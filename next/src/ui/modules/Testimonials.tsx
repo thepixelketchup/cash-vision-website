@@ -102,14 +102,32 @@ const testimonials = {
 	"about":[
 		{
 			id: 1,
-			text: 'The most important part of the Startup Framework is the samples. The samples form a set of 25 usable pages you can use as is or you can add new blocks from UI Kit.',
-			name: 'Jessey Kirk, designmodo',
+			text: 'Radhika and the Cash Vision team were super helpful with our house buying efforts and provided excellent and timely mortgage advice. I would recommend them if you\'re looking to get your own place. Right from interest rates to smooth banking and notary communication, you can count on them.',
+			name: 'Proma Nautiyal',
 			image: user,
 		},
 		{
 			id: 2,
-			text: "Startup Framework is a great tool for creating websites. It's user-friendly and has a lot of design options.",
-			name: 'John Doe, example.com',
+			text: 'I have filed my income tax return with the help of Cash Vision and I will definitely recommend their service. They were patient enough to answer all my questions and also provided suggestions to help me save tax.',
+			name: 'Laxmikanth',
+			image: user,
+		},
+		{
+			id: 3,
+			text: 'I had the best experience with Cash Vision for mortgage advice. Cash Vision was a great help with answering all the silliest questions and was reachable anytime. My loan process was very smooth because of Cash Vision. I would definitely recommend Cash Vision for mortgage services.',
+			name: 'Narayan Reddy',
+			image: user,
+		},
+		{
+			id: 4,
+			text: 'Pankaj, Cash Vision is the best tax advisor you may ever come across in the Netherlands. He is extremely knowledgeable and provides deep insights on how to handle complex matters. Very calm and will patiently listen and solve your queries. Strongly recommended. Loved working with him for filing my one-man company annual return.',
+			name: 'Rahul Kandoi',
+			image: user,
+		},
+		{
+			id: 5,
+			text: 'It was a very good experience to connect with Cash Vision employees to file tax returns for myself and my partner. They explained in detail all the required information and answered all questions and doubts. Thanks, Cash Vision.',
+			name: 'Praveen gk',
 			image: user,
 		},
 	]
@@ -173,7 +191,7 @@ export function TestimonialSlider({
 										alt="testimonial-image"
 										className={cn(
 											'h-20 w-20',
-											type === 'no-quote' && 'h-40 w-40 rounded-xl',
+											type === 'no-quote' && 'h-28 w-28 rounded-xl',
 										)}
 										width={80}
 										height={80}
