@@ -15,7 +15,7 @@ const teamData = [
         ],
     },
     {
-        name: "Radhika Kumar Dhand",
+        name: "Radhika Dhand",
         image: radhika,
         description: [
             "I'm Radhika, born and brought up in the Nederlands and a law graduate (LL.B.) with a diverse professional background. I spent three years contributing to housing associations, followed by four years in a notary office, refining my legal expertise.",
@@ -30,7 +30,7 @@ export default function Team() {
         <div className="w-full min-h-screen flex items-center justify-center py-10 px-mobileSides xl:px-sides text-darkBlue">
             <div className="w-full flex flex-col items-center justify-between gap-8">
                 <h1 className="text-[20px] xs:text-[24px] sm:text-[32px] md:text-[42px] font-bold">
-                    Meet the Cash-Vision Crew
+                    The Team
                 </h1>
                 <div className="w-full flex flex-col md:flex-row items-center gap-8 md:gap-0 justify-between md:justify-around">
                     {teamData.map((team, index) => (

@@ -61,8 +61,7 @@ export default function Page() {
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading="Contact Us"
 			/>
 			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 py-10 lg:flex-row md:items-start px-mobileSides xl:px-sides">
 				<div className="w-full xl:w-[40%]">

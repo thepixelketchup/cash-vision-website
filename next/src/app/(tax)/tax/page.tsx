@@ -28,7 +28,7 @@ const page = () => {
 				category="tax"
 			/>
 			<Testimonials category="tax" />
-			<Resources buttonURL="/knowledge-hub/tax" />
+			<Resources category="tax" buttonURL="/knowledge-hub/tax" />
 			<FaqSection category="tax" />
 			<BottomBanner />
 		</>

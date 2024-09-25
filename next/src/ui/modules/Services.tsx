@@ -18,15 +18,15 @@ const servicesData: Record<string, ServicesDataType> = {
 		buttons: [
 			{
 				text: 'Buy your first house',
-				href: '#',
+				href: '/blog/buying-a-house-in-the-netherlands',
 			},
 			{
 				text: 'Buy-to-let',
-				href: '#',
+				href: '/blog/new-house-mortgage',
 			},
 			{
-				text: 'Increase Mortgage',
-				href: '#',
+				text: 'Home Value Appreciation',
+				href: '/blog/home-value-appreciation-in-the-netherlands',
 			},
 		],
 	},
@@ -38,11 +38,11 @@ const servicesData: Record<string, ServicesDataType> = {
 		buttons: [
 			{
 				text: 'Information on Tax',
-				href: '#',
+				href: '/blog/tax-deductions-for-sole-proprietorships-in-the-netherlands',
 			},
 			{
-				text: 'Tax Advice',
-				href: '#',
+				text: 'Filing Tax Returns',
+				href: '/blog/filing-tax-returns-in-the-netherlands',
 			},
 		],
 	},

@@ -1,5 +1,5 @@
 import CustomButton from '../CustomButton'
-import heroImg from "@/assets/hero.jpg";
+import heroImg from "@/assets/couple.jpg";
 import Image from "next/image";
 
 const Hero = () => {

@@ -1,5 +1,5 @@
 import { TestimonialSlider } from '../modules/Testimonials'
-import testImage from '@/assets/user2.png'
+import testImage from '@/assets/testimonials.webp'
 
 const Testimonials = ({category}:{category:"tax" | "mortgage" | "about"}) => {
 	return (
