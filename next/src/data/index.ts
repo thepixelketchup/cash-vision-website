@@ -208,7 +208,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
@@ -353,7 +353,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
@@ -442,7 +442,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
@@ -503,7 +503,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
@@ -573,7 +573,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
@@ -682,7 +682,7 @@ export const staticPagesContent = {
 					},
 					{
 						subheading: '',
-						text: `0639406777`,
+						text: `0203086761`,
 					},
 					{
 						subheading: '',
