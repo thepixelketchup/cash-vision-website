@@ -33,11 +33,11 @@ const contactInfoData = [
 		content: [
 			{
 				heading: 'Tax',
-				subheading: `0639406777`,
+				subheading: `0203086761`,
 			},
 			{
 				heading: 'Mortgage',
-				subheading: `0681091600`,
+				subheading: `0203086761`,
 			},
 		],
 	},

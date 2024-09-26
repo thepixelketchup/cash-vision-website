@@ -12,6 +12,7 @@ import Navigation from './Navigation'
 import CustomButton from '../CustomButton'
 import { footerLinks } from './footerData'
 
+
 export default async function Footer({ className }: { className?: string }) {
 	const { title, logo, copyright } = await getSite()
 
@@ -73,7 +74,7 @@ export default async function Footer({ className }: { className?: string }) {
 						</div>
 						<div className="hidden items-center justify-center md:flex gap-3 lg:gap-5 text-[12px] text-darkBlue xl:text-sm">
 							{footerLinks['Legalities'].map((link, index) => (
-								<Link key={index} href={link.href}>{link.link}</Link>
+								<Link key={index} href={link.href} target={link.link==="Governance" ? "_blank":"_self"}>{link.link}</Link>
 							))}
 						</div>
 						<p className="flex flex-col items-center justify-center text-center">
