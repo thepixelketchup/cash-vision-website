@@ -7,13 +7,12 @@ const page = () => {
 		<div className="min-h-screen flex flex-col items-center w-full py-20">
 			<Image src={logo} alt="cash vision" className="invert m-5"/>
 			<iframe
-				data-hypotheekbond-tool="maxmortgage-iframe"
+				data-hypotheekbond-tool="renteoverzicht-all-iframe"
 				data-auto-scrolling="enabled"
-				// src=""
 				src="https://07c0bc1c-0d9b-45ea-9278-6a3927522b4d.tools.hypotheekbond.nl/maxmortgage"
-				style={{ width: '100%', height: '800px' }}
+				style={{ width: '100%', minHeight: '800px' }}
 				frameBorder="0"
-				scrolling="no"
+				scrolling="yes"
 				referrerPolicy="origin"
 				allowTransparency={true}
 			></iframe>
