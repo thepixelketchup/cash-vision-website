@@ -9,7 +9,7 @@ const teamData = [
         name: "Pankaj Dhand, MSc",
         image: pankaj,
         description: [
-            "Born and raised in the Netherlands, I hold both a Bachelor's and Master's in Accountancy from the University of Amsterdam, where my academic journey was deeply rooted in the Dutch financial landscape. My professional path includes five years at a renowned Big Four firm, where I developed a strong expertise in tax and financial advisory, gaining insights into the complexities of global financial operations.,",
+            "Born and raised in the Netherlands, I hold both a Bachelor's and Master's in Accountancy from the University of Amsterdam, where my academic journey was deeply rooted in the Dutch financial landscape. My professional path includes five years at a renowned Big Four firm, where I developed a strong expertise in tax and financial advisory, gaining insights into the complexities of global financial operations.",
             "Now, as part of the Cash Vision team, I leverage this extensive experience to navigate diverse financial landscapes, helping clients optimise their financial strategies while ensuring compliance with ever-changing regulations. My work spans corporate tax planning, audits, and financial reporting, delivering solutions that are both innovative and practical.",
             "Fluent in Hindi, Punjabi, English, and Dutch, I offer a global perspective to my work, enabling me to connect with a wide range of clients and address their unique financial needs.\n",
         ],
@@ -19,7 +19,7 @@ const teamData = [
         image: radhika,
         description: [
             "Born and raised in the Netherlands, I hold a Law degree (LL.B.) and bring a wealth of experience across various legal sectors. Over the course of my career, I spent three years working with housing associations, where I gained in-depth knowledge of property law, financial regulations, and housing frameworks. This was followed by four years at a notary office, where I refined my skills in contract law, estate planning, and financial compliance, ensuring that legal processes aligned with financial best practices.\n",
-            "Currently, as part of the Cash Vision team, I am immersed in delivering tailored legal and financial solutions. My journey reflects a commitment to excellence, problem-solving, and a passion for making a meaningful impact on our clients and their businesses. I leverage my diverse legal and financial expertise to navigate complex challenges, offering strategic advice that integrates both legal frameworks and financial strategies, driving positive outcomes for our clients.",
+            "Currently, as part of the Cash Vision team, I am immersed in delivering tailored legal and financial solutions. My journey reflects a commitment to excellence, problem-solving, and a passion for making a meaningful impact on our clients and their businesses.",
             "Fluent in Hindi, Punjabi, English, and Dutch, I bring a global perspective that enables me to communicate effectively with clients from diverse backgrounds, ensuring their legal and financial needs are met in an increasingly interconnected world.\n",
         ],
     },
@@ -57,7 +57,7 @@ function TeamCard({
     description: string[];
 }) {
     return (
-        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[340px] lg:w-[380px] xl:w-[430px] md:min-h-[140vh] xl:min-h-[150vh] rounded-xl flex flex-col shadow-md bg-beige200">
+        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[340px] lg:w-[400px] xl:w-[480px] md:min-h-[125vh] lg:min-h-[115vh] xl:min-h-[120vh] rounded-xl flex flex-col shadow-md bg-beige200">
             <div className="w-full min-h-[300px] md:min-h-[280px] xl:min-h-[300px] bg-gray-200 rounded-t-xl relative">
                 <Image
                     src={image}

@@ -19,7 +19,7 @@ export default async function Header() {
 					<Link className={cn('h3 md:h2 inline-block max-w-[250px]')} href="/">
 						<Image
 							src={logo}
-							className="inline-block w-auto max-w-[180px] invert"
+							className="inline-block w-auto max-w-[220px] invert"
 							alt="cash-vision"
 						/>
 					</Link>
