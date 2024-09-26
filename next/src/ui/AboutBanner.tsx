@@ -8,10 +8,9 @@ const AboutBanner = () => {
     return (
         <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-4 md:p-0">
             {/* Breadcrumbs at the top on all screen sizes */}
-            <div className="flex items-center gap-2 md:hidden">
+            <div className="flex items-center gap-2 md:hidden pt-20">
                 <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
             </div>
-            {/* Banner image for mobile screens */}
                 <Image
                     src={aboutBanner}
                     alt="About banner"
@@ -27,7 +26,7 @@ const AboutBanner = () => {
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     backgroundRepeat: 'no-repeat',
-                    minHeight: '70vh',
+                    minHeight: '80vh',
                     overflow: 'hidden',
                 }}
             >
