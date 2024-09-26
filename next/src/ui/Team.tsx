@@ -1,7 +1,7 @@
 import React from "react";
 import Image, { StaticImageData } from "next/image";
 import radhika from "@/assets/radhika.jpg";
-import pankaj from "@/assets/pankaj.png";
+import pankaj from "@/assets/pankaj.jpg";
 import { StaticImport } from "next/dist/shared/lib/get-img-props";
 
 const teamData = [
