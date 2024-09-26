@@ -20,14 +20,14 @@ const AboutBanner = () => {
 
             {/* Banner background image for medium screens and above */}
             <div
-                className="hidden h-[60vh] w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
+                className="hidden w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
                 style={{
                     background:
                         `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 15%, transparent), url(${aboutBanner.src})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     backgroundRepeat: 'no-repeat',
-                    minHeight: '60vh',
+                    minHeight: '70vh',
                     overflow: 'hidden',
                 }}
             >

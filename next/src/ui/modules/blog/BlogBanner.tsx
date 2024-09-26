@@ -49,7 +49,7 @@ const BlogBanner = ({
 					backgroundSize: 'cover',
 					backgroundPosition: 'center',
 					backgroundRepeat: 'no-repeat',
-					minHeight: '60vh',
+					minHeight: '70vh',
 					overflow: 'hidden',
 				}}
 			>

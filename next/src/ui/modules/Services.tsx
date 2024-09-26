@@ -21,7 +21,7 @@ const servicesData: Record<string, ServicesDataType> = {
 				href: '/blog/buying-a-house-in-the-netherlands',
 			},
 			{
-				text: 'Buy-to-let',
+				text: 'Forward existing interest rate',
 				href: '/blog/new-house-mortgage',
 			},
 			{

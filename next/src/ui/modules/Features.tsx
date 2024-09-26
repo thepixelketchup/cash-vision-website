@@ -1,6 +1,6 @@
 import featuresBanner from '@/assets/miscBanner.jpg'
 import Image from 'next/image'
-import couple from '@/assets/couple.jpg'
+import couple from '@/assets/hero.jpg'
 import {
 	FeaturesCardData,
 } from '@/types/CustomComponentTypes'

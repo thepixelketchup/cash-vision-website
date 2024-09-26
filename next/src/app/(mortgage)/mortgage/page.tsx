@@ -13,7 +13,7 @@ const page = () => {
 		<>
 			<Banner
 				heading="Navigating the Dutch Mortgage Market? We've Got You Covered"
-				subheading="Let your Indian Expats handle the complexities, while you focus on your life in Netherlands."
+				subheading="Let your Indian Mortgage Advisors handle the complexities, while you focus on your life in Netherlands."
 				imgUrl={mortgageImage}
 				button
 				buttonText="Book an Appointment"

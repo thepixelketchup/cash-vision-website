@@ -33,7 +33,7 @@ const Services = ({ category }: { category: 'tax' | 'mortgage' }) => {
 					<h1 className="text-[28px] sm:text-[42px] font-bold">How can we help you?</h1>
 					<p className="text-md sm:text-xl font-medium">
 						Just tell us what your situation is and leave the rest to Cash
-						Vision
+						Vision.
 					</p>
 				</div>
 				<div className="grid w-full xl:w-[70%] grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-5">
