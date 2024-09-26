@@ -14,8 +14,7 @@ const page = () => {
 		<div>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Privacy Statement Cash Vision"
-				subheading="Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum is simply dummy text of the printing and typesetting industry. "
+				heading="Mortgage Interest Providers"
 			/>
 			<div className="flex w-full items-center justify-center px-mobileSides py-10 xl:px-sides">
 				<div className="flex w-full flex-wrap justify-center gap-5">

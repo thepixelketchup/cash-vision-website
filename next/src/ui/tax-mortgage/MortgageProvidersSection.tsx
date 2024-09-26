@@ -6,12 +6,18 @@ import logo3 from "@/assets/logos/robuust.svg";
 import logo4 from "@/assets/logos/Centraal Beheer.png";
 import logo5 from "@/assets/logos/Vista.png";
 import logo6 from "@/assets/logos/lot-hypotheken.png";
+import tax1 from "@/assets/logos/vismaa.png";
+import tax2 from "@/assets/logos/exact.png";
+import tax3 from "@/assets/logos/belastingdienst.png";
+import tax4 from "@/assets/logos/afm.png";
+import tax5 from "@/assets/logos/fiscaal.png";
+import tax6 from "@/assets/logos/wolters.png";
 import Image from "next/image";
 import {cn} from "@/lib/utils";
 
 const mortgageImages = {
 	mortgage:[logo1, logo2, logo3, logo4, logo5, logo6],
-	tax:[logo1, logo2, logo3, logo4, logo5, logo6],
+	tax:[tax1, tax2, tax3, tax4, tax5, tax6],
 }
 
 const MortgageProvidersSection = ({
@@ -24,8 +30,8 @@ const MortgageProvidersSection = ({
 	category:"tax" | "mortgage"
 }) => {
 	return (
-		<div className="relative flex flex-col sm:flex-row items-center sm:items-start w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides">
-			<div className="flex sm:items-start items-center w-full md:w-[45%] flex-col">
+		<div className={cn("relative flex flex-col items-center lg:items-start w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides", category==="mortgage" && 'lg:flex-row')}>
+			<div className={cn("flex items-center w-full flex-col", category==="mortgage" && 'sm:items-start lg:w-[45%]')}>
 				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
 					{title}
 				</h1>
@@ -34,15 +40,16 @@ const MortgageProvidersSection = ({
 					type="button"
 					text="All mortgage providers"
 					href="/mortgage/providers"
-					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden sm:flex rounded-lg"
+					className="mt-8 w-[220px] text-[14px] md:w-[250px] hidden lg:flex rounded-lg"
 				/></>}
 			</div>
-			<StarPatternDivs category={category} />
+			{category==="tax" && <div className="self-center grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 sm:gap-4 lg:gap-8">{mortgageImages[category].map((img, index)=><Block category="tax" key={index} image={img} className="w-72 h-72 sm:w-52 sm:h-52 md:w-48 md:h-48 lg:w-60 lg:h-60"/>)}</div>}
+			{category==="mortgage" && <StarPatternDivs category={category} />}
 			{category==="mortgage" && <CustomButton
 				type="button"
 				text="All mortgage providers"
 				href="/mortgage/providers"
-				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex sm:hidden"
+				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex lg:hidden"
 			/>}
 		</div>
 	)
@@ -52,32 +59,32 @@ export default MortgageProvidersSection
 
 function StarPatternDivs({category}:{category:"tax"|"mortgage"}) {
 	return (
-		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] sm:rotate-0">
+		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] lg:rotate-0">
 			<div className="gap-2 sm:gap-5 inline-flex">
-				<Block image={logo1}/>
+				<Block category="mortgage" image={mortgageImages[category][0]}/>
 			</div>
 
 			<div className="inline-flex gap-2 sm:gap-5">
-				<Block image={logo2}/>
-				<Block image={logo3}/>
+				<Block category="mortgage" image={mortgageImages[category][1]}/>
+				<Block category="mortgage" image={mortgageImages[category][2]}/>
 			</div>
 
 			<div className="inline-flex gap-2 sm:gap-5">
-				<Block image={logo4}/>
-				<Block image={logo5}/>
-				<Block image={logo6}/>
+				<Block category="mortgage" image={mortgageImages[category][3]}/>
+				<Block category="mortgage" image={mortgageImages[category][4]}/>
+				<Block category="mortgage" image={mortgageImages[category][5]}/>
 			</div>
 		</div>
 	)
 }
 
-function Block({image}: { image: string | StaticImport }) {
+function Block({image, className, category}: { image: string | StaticImport, className?:string, category:"tax" | "mortgage" }) {
 	return (
-		<div className="bg-brown300 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg p-3">
+		<div className={cn("bg-brown300 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg p-3", className)}>
 			<Image
 				src={image}
 				alt="bank-images"
-				className={cn("h-full w-full object-contain sm:rotate-0 rotate-[-225deg]")}
+				className={cn("h-full w-full object-contain lg:rotate-0", category==="mortgage" && 'rotate-[-225deg]')}
 			/>
 		</div>
 	)

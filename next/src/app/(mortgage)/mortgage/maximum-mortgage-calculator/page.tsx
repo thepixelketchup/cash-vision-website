@@ -1,8 +1,11 @@
 import Script from 'next/script'
+import Image from "next/image";
+import logo from "@/assets/logo.webp"
 
 const page = () => {
 	return (
-		<div className="min-h-screen w-full py-20">
+		<div className="min-h-screen flex flex-col items-center w-full py-20">
+			<Image src={logo} alt="cash vision" className="invert m-5"/>
 			<iframe
 				data-hypotheekbond-tool="maxmortgage-iframe"
 				data-auto-scrolling="enabled"

@@ -20,7 +20,7 @@ export default async function Social({
 	if (!social?.items?.length) return null
 
 	return (
-		<nav className={cn('group grid grid-cols-2 lg:gap-5 items-center', className)}>
+		<nav className={cn('group flex flex-col', className)}>
 			{social.items.map((item, key) => {
 				switch (item._type) {
 					case 'link':

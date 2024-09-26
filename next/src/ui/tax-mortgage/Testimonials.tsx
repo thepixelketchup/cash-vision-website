@@ -10,7 +10,7 @@ const Testimonials = ({category}:{category:"tax" | "mortgage" | "about"}) => {
 						What our clients think of us
 					</h1>
 					<p className="text-base md:text-lg lg:text-xl font-medium">
-						Buying a house involves a lot. Good and reliable mortgage advice is
+						Buying a house involves a lot. Good and reliable {category} advice is
 						therefore important. These customers are happy to share their
 						experience with Cash Vision
 					</p>

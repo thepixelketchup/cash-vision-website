@@ -8,7 +8,7 @@ import Image from 'next/image'
 
 export default async function Header() {
 	return (
-		<Wrapper className="w-full bg-white text-black shadow-lg max-md:header-open:shadow-lg">
+		<Wrapper className="z-50 fixed w-full bg-white text-black shadow-lg max-md:header-open:shadow-lg">
 			<div
 				className={cn(
 					css.header,
@@ -19,7 +19,7 @@ export default async function Header() {
 					<Link className={cn('h3 md:h2 inline-block max-w-[250px]')} href="/">
 						<Image
 							src={logo}
-							className="inline-block w-auto max-w-[160px] invert"
+							className="inline-block w-auto max-w-[180px] invert"
 							alt="cash-vision"
 						/>
 					</Link>

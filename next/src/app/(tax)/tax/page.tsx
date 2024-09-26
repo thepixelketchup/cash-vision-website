@@ -13,7 +13,7 @@ const page = () => {
 		<>
 			<Banner
 				heading="Maximize Your Tax Returns, Minimize Your Worries"
-				subheading="Let your Indian Expats handle the complexities, while you focus on your life in Netherlands."
+				subheading="Let your Indian Tax Advisors handle the complexities, while you focus on your life in Netherlands."
 				imgUrl={taxImage}
 				button
 				buttonText="Get Started Now!"
