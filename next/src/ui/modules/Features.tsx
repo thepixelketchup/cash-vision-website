@@ -43,7 +43,7 @@ const Features = () => {
 		<>
 			<FeatureBanner />
 			<div className="relative flex min-h-screen w-full flex-col items-center justify-center px-mobileSides xl:px-sides">
-				<div className="flex flex-col lg:flex-row w-full items-center gap-8 justify-between pb-20 pt-20 lg:pt-40">
+				<div className="flex flex-col lg:flex-row w-full items-center gap-8 justify-between pb-20 pt-20">
 					<div className="h-[50vh] md:h-[70vh] w-full lg:w-2/5">
 						<Image
 							src={couple}
