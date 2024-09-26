@@ -1,6 +1,12 @@
 import { TestimonialSlider } from '../modules/Testimonials'
 import testImage from '@/assets/testimonials.webp'
 
+const desc = {
+	tax:"At Cash Vision, we offer expert tax guidance, helping clients simplify complexities and optimize their financial outcomes. Rely on our experience to make your tax planning seamless and stress-free.",
+	mortgage:"Cash Vision provides expert mortgage advice, helping clients find tailored solutions for their home financing needs. Trust our expertise to guide you through every step of the mortgage process with ease.",
+	about:"Cash Vision delivers expert financial advice, offering personalized solutions to help clients achieve their goals. Trust their experience to guide you through every step of your financial journey."
+}
+
 const Testimonials = ({category}:{category:"tax" | "mortgage" | "about"}) => {
 	return (
 		<div className="mb-20 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
@@ -10,9 +16,7 @@ const Testimonials = ({category}:{category:"tax" | "mortgage" | "about"}) => {
 						What our clients think of us
 					</h1>
 					<p className="text-base md:text-lg lg:text-xl font-medium">
-						Buying a house involves a lot. Good and reliable {category} advice is
-						therefore important. These customers are happy to share their
-						experience with Cash Vision
+						{desc[category]}
 					</p>
 				</div>
 				<TestimonialSlider

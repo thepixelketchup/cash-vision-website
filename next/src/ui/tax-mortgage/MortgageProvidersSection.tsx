@@ -6,17 +6,20 @@ import logo3 from "@/assets/logos/robuust.svg";
 import logo4 from "@/assets/logos/Centraal Beheer.png";
 import logo5 from "@/assets/logos/Vista.png";
 import logo6 from "@/assets/logos/lot-hypotheken.png";
-import tax1 from "@/assets/logos/vismaa.png";
-import tax2 from "@/assets/logos/exact.png";
-import tax3 from "@/assets/logos/belastingdienst.png";
-import tax4 from "@/assets/logos/afm.png";
-import tax5 from "@/assets/logos/fiscaal.png";
-import tax6 from "@/assets/logos/wolters.png";
+import logo7 from "@/assets/logos/HollandWoont.png";
+import logo8 from "@/assets/logos/Aegon.png";
+import logo9 from "@/assets/logos/Clarian Wonen.png";
+import tax1 from "@/assets/logos/tax/vismaa.png";
+import tax2 from "@/assets/logos/tax/exact.png";
+import tax3 from "@/assets/logos/tax/belastingdienst.png";
+import tax4 from "@/assets/logos/tax/afm.png";
+import tax5 from "@/assets/logos/tax/fiscaal.png";
+import tax6 from "@/assets/logos/tax/wolters.png";
 import Image from "next/image";
 import {cn} from "@/lib/utils";
 
 const mortgageImages = {
-	mortgage:[logo1, logo2, logo3, logo4, logo5, logo6],
+	mortgage:[logo1, logo2, logo3, logo4, logo5, logo6, logo7, logo8, logo9],
 	tax:[tax1, tax2, tax3, tax4, tax5, tax6],
 }
 
@@ -62,17 +65,20 @@ function StarPatternDivs({category}:{category:"tax"|"mortgage"}) {
 		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] lg:rotate-0">
 			<div className="gap-2 sm:gap-5 inline-flex">
 				<Block category="mortgage" image={mortgageImages[category][0]}/>
-			</div>
-
-			<div className="inline-flex gap-2 sm:gap-5">
 				<Block category="mortgage" image={mortgageImages[category][1]}/>
-				<Block category="mortgage" image={mortgageImages[category][2]}/>
 			</div>
 
 			<div className="inline-flex gap-2 sm:gap-5">
+				<Block category="mortgage" image={mortgageImages[category][2]}/>
 				<Block category="mortgage" image={mortgageImages[category][3]}/>
 				<Block category="mortgage" image={mortgageImages[category][4]}/>
+			</div>
+
+			<div className="inline-flex gap-2 sm:gap-5">
 				<Block category="mortgage" image={mortgageImages[category][5]}/>
+				<Block category="mortgage" image={mortgageImages[category][6]}/>
+				<Block category="mortgage" image={mortgageImages[category][7]}/>
+				<Block category="mortgage" image={mortgageImages[category][8]}/>
 			</div>
 		</div>
 	)
@@ -80,7 +86,7 @@ function StarPatternDivs({category}:{category:"tax"|"mortgage"}) {
 
 function Block({image, className, category}: { image: string | StaticImport, className?:string, category:"tax" | "mortgage" }) {
 	return (
-		<div className={cn("bg-brown300 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg p-3", className)}>
+		<div className={cn("bg-brown0 w-16 h-16 sm:w-20 sm:h-20 md:h-40 md:w-40 rounded-lg p-3", className)}>
 			<Image
 				src={image}
 				alt="bank-images"
