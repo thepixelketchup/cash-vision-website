@@ -38,6 +38,7 @@ const config: Config = {
 				beige550: 'rgba(241, 214, 177, 1)',
 				beige600: "rgba(228, 177, 106, 1)",
 				beige700: "rgba(212, 140, 39, 1)",
+				brown0:"rgba(250, 238, 234, 1)",
 				brown200: "rgba(230, 170, 148, 1)",
 				brown300: "rgba(220, 136, 105, 1)",
 				brown500: "rgba(177, 77, 41, 1)",
