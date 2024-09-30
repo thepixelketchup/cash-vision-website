@@ -6,7 +6,7 @@ import aboutBanner from "@/assets/aboutBanner.jpg"
 const AboutBanner = () => {
 
     return (
-        <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-4 md:p-0">
+        <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-8 md:p-0">
             {/* Breadcrumbs at the top on all screen sizes */}
             <div className="flex items-center gap-2 md:hidden pt-20">
                 <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
@@ -19,14 +19,14 @@ const AboutBanner = () => {
 
             {/* Banner background image for medium screens and above */}
             <div
-                className="hidden w-full items-center justify-between px-mobileSides md:flex md:py-10 xl:px-sides"
+                className="hidden w-full items-center justify-between px-mobileSides md:flex md:pt-20 xl:px-sides"
                 style={{
                     background:
                         `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 15%, transparent), url(${aboutBanner.src})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     backgroundRepeat: 'no-repeat',
-                    minHeight: '80vh',
+                    minHeight: '65vh',
                     overflow: 'hidden',
                 }}
             >
@@ -35,7 +35,7 @@ const AboutBanner = () => {
                         <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
                     </div>
                     <div className="flex flex-col">
-                        <h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] text-darkBlue900 sm:text-[36px] md:text-[48px] lg:w-[50%]">
+                        <h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] text-darkBlue900 sm:text-[36px] md:text-[48px] lg:w-[75%]">
                             It's not just about the numbers,<span className="text-brown500"> we know what your money needs</span>
                         </h1>
                     </div>

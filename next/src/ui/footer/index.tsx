@@ -78,8 +78,9 @@ export default async function Footer({ className }: { className?: string }) {
 							))}
 						</div>
 						<p className="flex flex-col items-center justify-center text-center">
+							<Link href="https://www.thecuriousbunny.nl/" target="_blank">
 							Designed and Built by <br />
-							The Curious Bunny Studios
+							The Curious Bunny Studios</Link>
 						</p>
 					</div>
 				</div>
