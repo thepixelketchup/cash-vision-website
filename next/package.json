@@ -7,7 +7,8 @@
 		"build": "next build",
 		"start": "next start",
 		"lint": "next lint",
-		"deploy": "npx vercel --prod"
+		"deploy": "npx vercel",
+		"deploy-prod": "npx vercel --prod"
 	},
 	"dependencies": {
 		"@next/third-parties": "^14.2.4",
