@@ -30,7 +30,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		},
 		{
 			link: 'Knowledge Hub',
-			href: '/knowledge-hub',
+			href: '/knowledge-hub/mortgage',
 		},
 		{
 			link: 'Mortgage FAQs',
@@ -40,7 +40,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 	Tax: [
 		{
 			link: 'Knowledge Hub',
-			href: '/knowledge-hub',
+			href: '/knowledge-hub/tax',
 		},
 		{
 			link: 'Tax FAQs',

@@ -2,7 +2,7 @@ import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 import CustomButton from '../CustomButton'
 import logo1 from "@/assets/logos/ABN AMRO.png";
 import logo2 from "@/assets/logos/ING.png";
-import logo3 from "@/assets/logos/robuust.svg";
+import logo3 from "@/assets/logos/robuust.png";
 import logo4 from "@/assets/logos/Centraal Beheer.png";
 import logo5 from "@/assets/logos/Vista.png";
 import logo6 from "@/assets/logos/lot-hypotheken.png";
