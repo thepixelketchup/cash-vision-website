@@ -768,6 +768,11 @@ const nl = {
 		subtitle:
 			'Connect with your trusted Indian advisors for any mortgage or tax inquiries in the Netherlands.',
 	},
+	mortgageInterestProviders: {
+		title: 'Find the Right Mortgage Providers for Your Needs',
+		subtitle:
+			'Browse our comprehensive list of mortgage interest providers tailored for your life in the Netherlands.',
+	},
 }
 
 export default nl
