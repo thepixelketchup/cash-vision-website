@@ -9,16 +9,24 @@ interface Content {
 }
 
 interface StaticPageProps {
+	bannerTitle: string
+	bannerSubtitle: string
 	title: string
 	content: Content[]
 }
 
-const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
+const StaticPage: React.FC<StaticPageProps> = ({
+	bannerTitle,
+	bannerSubtitle,
+	title,
+	content,
+}) => {
 	return (
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading={title}
+				heading={bannerTitle}
+				subheading={bannerSubtitle}
 			/>
 			<div className="mx-auto mt-8 px-mobileSides py-4 xl:px-sides">
 				<h1 className="mb-6 text-3xl font-bold">{title}</h1>
