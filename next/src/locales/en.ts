@@ -22,6 +22,725 @@ const en = {
 		},
 	],
 	headerCTA: 'Book An Appointment',
+	faq: {
+		title: 'FAQs',
+		tax: {
+			'general-tax-questions': [
+				{
+					heading: 'What services do you offer for tax preparation?',
+					content:
+						'We offer comprehensive tax preparation services, including individual and business tax returns, tax planning, and advisory services to ensure compliance with the latest tax laws and regulations.',
+				},
+				{
+					heading: 'How do I know which tax forms I need to file?',
+					content:
+						"The forms you need depend on your income sources, filing status, and specific deductions or credits. During our consultation, we'll determine the appropriate forms for your situation and handle the filing process for you.",
+				},
+				{
+					heading: 'When are taxes due?',
+					content:
+						"The typical tax deadline for individuals and businesses is from the first of March till the first of June. We'll keep you informed about deadlines and ensure timely filing.",
+				},
+				{
+					heading:
+						'Can you help with past due taxes or tax problems with the IRS?',
+					content:
+						'Yes, we specialize in resolving tax issues, including past due taxes, IRS audits, and tax debt settlements. We can negotiate on your behalf to reach the best possible outcome.',
+				},
+			],
+			'tax-planning-and-strategy': [
+				{
+					heading: 'Do you offer tax planning for businesses?',
+					content:
+						'Yes, we provide tailored tax planning services for businesses, including small businesses and corporations. Our goal is to optimize your tax position and align it with your business objectives.',
+				},
+				{
+					heading: 'What are the benefits of tax planning?',
+					content:
+						'Effective tax planning can help you save money, avoid surprises at tax time, and ensure compliance with tax laws. It also allows you to make informed financial decisions throughout the year.',
+				},
+			],
+			'tax-deductions-and-credits': [
+				{
+					heading: 'What deductions can I claim on my tax return?',
+					content:
+						"Common deductions include those for mortgage interest, charitable contributions, medical expenses, and student loan interest. We'll review your financial situation to identify all eligible deductions.",
+				},
+				{
+					heading:
+						'What is the difference between a tax deduction and a tax credit?',
+					content:
+						'A tax deduction reduces your taxable income, while a tax credit directly reduces the amount of tax you owe. Both can lower your tax bill, but tax credits are generally more beneficial.',
+				},
+				{
+					heading: 'Can I claim deductions for home office expenses?',
+					content:
+						"Yes, if you use part of your home exclusively for business purposes, you may be eligible for home office deductions. We'll help you determine if you qualify and calculate the appropriate deduction.",
+				},
+			],
+		},
+		mortgage: {
+			'mortgage-basics': [
+				{
+					heading: 'What types of mortgages do you offer?',
+					content:
+						"We offer various mortgage options, including fixed-rate mortgages, adjustable-rate mortgages (ARMs), FHA loans, VA loans, and more. We'll help you choose the right mortgage based on your financial situation and goals.",
+				},
+				{
+					heading: 'How do I qualify for a mortgage?',
+					content:
+						"Qualification depends on factors such as your credit score, income, debt-to-income ratio, and employment history. We'll guide you through the process, helping you understand the requirements and improve your chances of approval.",
+				},
+				{
+					heading:
+						'What is the difference between a fixed-rate and adjustable-rate mortgage?',
+					content:
+						'A fixed-rate mortgage has a consistent interest rate and monthly payment throughout the loan term, while an adjustable-rate mortgage (ARM) has an interest rate that can change periodically based on market conditions.',
+				},
+			],
+			'mortgage-application-process': [
+				{
+					heading: 'What documents do I need to apply for a mortgage?',
+					content:
+						"Common documents include proof of income (e.g., pay stubs, tax returns), proof of assets (e.g., bank statements), credit reports, and identification. We'll provide a detailed checklist during the application process.",
+				},
+				{
+					heading: 'How long does it take to get approved for a mortgage?',
+					content:
+						"The approval process can take anywhere from a few days to a few weeks, depending on the complexity of your financial situation. We'll keep you informed every step of the way.",
+				},
+				{
+					heading: 'Can I get pre-approved for a mortgage?',
+					content:
+						'Yes, we offer mortgage pre-approval services, which can give you a clearer idea of how much you can borrow and make you a more competitive buyer in the housing market.',
+				},
+			],
+			'mortgage-refinancing': [
+				{
+					heading: 'What is mortgage refinancing?',
+					content:
+						'Refinancing involves replacing your current mortgage with a new one, often to secure a lower interest rate, reduce monthly payments, or change the loan term. We can help you determine if refinancing is a good option for you.',
+				},
+				{
+					heading: 'When should I consider refinancing my mortgage?',
+					content:
+						"Consider refinancing if interest rates have dropped, your credit score has improved, or you need to access equity in your home. We'll evaluate your situation to see if refinancing makes financial sense.",
+				},
+				{
+					heading: 'What are the costs associated with refinancing?',
+					content:
+						"Refinancing typically involves costs such as application fees, appraisal fees, and closing costs. We'll provide a breakdown of the expenses and help you weigh the benefits against the costs.",
+				},
+			],
+		},
+	},
+	tnc: {
+		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'Welcome to the website of Cash Vision Tax and Mortgage Advisors ("we," "us," or "our"). These Terms and Conditions ("Terms") govern your access to and use of our website (www.cash-vision.nl) and any related services. By using our website, you agree to comply with and be bound by these Terms. If you do not agree with these Terms, please do not use our website.',
+			},
+			{
+				heading: 'Acceptance of Terms',
+				text: 'By accessing or using our website, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy and Cookie Policy. These Terms apply to all visitors, users, and others who access or use the website.',
+			},
+			{
+				heading: 'Use of the Website',
+				text: 'You agree to use our website for lawful purposes only. You may not use our website in any way that:',
+				subsections: [
+					{
+						subheading: '',
+						text: 'In any way that violates any applicable local, national, or international law or regulation;',
+					},
+					{
+						subheading: '',
+						text: 'To send, knowingly receive, upload, download, use, or re-use any material that does not comply with our content standards;',
+					},
+					{
+						subheading: '',
+						text: 'To impersonate or attempt to impersonate Cash Vision Tax and Mortgage Advisors, our employees, another user, or any other person or entity;',
+					},
+					{
+						subheading: '',
+						text: "To engage in any conduct that restricts or inhibits anyone's use or enjoyment of the website, or which may harm us or users of the website.",
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'We reserve the right to terminate or restrict your access to the website at any time for any reason, without notice.',
+			},
+			{
+				heading: 'Intellectual Property Rights',
+				text: 'All content, features, and functionality (including but not limited to text, graphics, logos, icons, images, and software) on the website are owned by Cash Vision Tax and Mortgage Advisors or its licensors and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the content on our website without our prior written consent.',
+			},
+			{
+				heading: 'User Accounts',
+				text: 'To access certain features of the website, you may be required to create an account. You agree to provide accurate and complete information when creating an account and to update your information as necessary. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.',
+			},
+			{
+				heading: '',
+				text: 'You agree to notify us immediately of any unauthorized use of your account or any other breach of security. We are not liable for any loss or damage arising from your failure to protect your account credentials.',
+			},
+			{
+				heading: 'Third-Party Links',
+				text: 'Our website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify our endorsement of the content, products, services, or views expressed on those websites. We have no control over the content of third-party sites and are not responsible for any loss or damage that may arise from your use of them.',
+			},
+			{
+				heading: 'Limitation of Liability',
+				text: 'To the fullest extent permitted by law, Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective employees, agents, and licensors will not be liable for any indirect, incidental, consequential, special, or punitive damages arising out of or in connection with your use of, or inability to use, the website or services. This includes, but is not limited to, damages for loss of profits, goodwill, use, data, or other intangible losses.',
+			},
+			{
+				heading: '',
+				text: 'In no event shall our total liability to you for all claims arising from or related to your use of the website or services exceed the amount paid by you, if any, for accessing the website or services.',
+			},
+			{
+				heading: 'Indemnification',
+				text: "You agree to indemnify, defend, and hold harmless Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective officers, directors, employees, agents, and licensors from and against any claims, liabilities, damages, judgments, awards, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to your violation of these Terms or your use of the website, including, but not limited to, any use of the website’s content, services, or products other than as expressly authorized in these Terms.",
+			},
+			{
+				heading: 'Disclaimers',
+				text: 'The information provided on this website is for general informational purposes only. We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose. Your use of the website is at your own risk.',
+			},
+			{
+				heading: 'Governing Law',
+				text: 'These Terms and any disputes arising out of or relating to them, including their validity, interpretation, or enforceability, will be governed by and construed in accordance with the laws of the state or country in which Cash Vision Tax and Mortgage Advisors operates, without giving effect to any principles of conflicts of law.',
+			},
+			{
+				heading: 'Changes to Terms',
+				text: 'We may update these Terms from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we make changes, we will post the updated Terms on our website and update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Terms.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions or concerns about these Terms, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	privacyPolicy: {
+		title: 'Privacy Policy for Cash Vision Tax and Mortgage Advisors',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website and interact with our services.',
+			},
+			{
+				heading: 'Information We Collect',
+				text: 'We may collect the following types of information when you visit our website or use our services:',
+				subsections: [
+					{
+						subheading: 'Personal Information',
+						text: 'This includes information such as your name, email address, phone number, mailing address, and other details you provide when filling out forms, subscribing to our newsletter, or contacting us.',
+					},
+					{
+						subheading: 'Financial Information',
+						text: 'When you engage our tax and mortgage advisory services, we may collect sensitive financial information, such as tax records, income details, and mortgage data.',
+					},
+					{
+						subheading: 'Technical Information',
+						text: 'We collect information about your device and how you interact with our website. This may include your IP address, browser type, operating system, and browsing behavior. We may use cookies and similar tracking technologies to collect this information (see our Cookie Policy for more details).',
+					},
+				],
+			},
+			{
+				heading: 'How We Use Your Information',
+				text: 'We use the information we collect for the following purposes:',
+				subsections: [
+					{
+						subheading: 'To Provide Services',
+						text: 'We use your personal and financial information to provide tax and mortgage advisory services, prepare and file tax returns, and assist with mortgage applications.',
+					},
+					{
+						subheading: 'To Improve Our Website',
+						text: 'We use technical information to analyze website performance, enhance user experience, and ensure the security of our website.',
+					},
+					{
+						subheading: 'To Communicate with You',
+						text: 'We may use your contact information to respond to your inquiries, send you updates, newsletters, or other information related to our services.',
+					},
+					{
+						subheading: 'To Comply with Legal Obligations',
+						text: 'We may need to process your information to comply with legal and regulatory requirements.',
+					},
+				],
+			},
+			{
+				heading: 'How We Share Your Information',
+				text: 'We do not sell, rent, or trade your personal information to third parties. However, we may share your information in the following circumstances:',
+				subsections: [
+					{
+						subheading: 'Service Providers',
+						text: 'We may share your information with third-party service providers who assist us in providing our services, such as IT support, payment processors, and financial institutions. These service providers are bound by confidentiality agreements and are only permitted to use your information for the purposes specified by us.',
+					},
+					{
+						subheading: 'Legal Requirements',
+						text: 'We may disclose your information if required by law or in response to a legal process, such as a court order, subpoena, or government investigation.',
+					},
+					{
+						subheading: 'Business Transfers',
+						text: 'In the event of a merger, acquisition, or sale of all or a portion of our business, your information may be transferred as part of that transaction. We will notify you of any such transfer and ensure that the new entity adheres to this Privacy Policy.',
+					},
+				],
+			},
+			{
+				heading: 'Your Rights and Choices',
+				text: 'You have the following rights regarding your personal information:',
+				subsections: [
+					{
+						subheading: 'Access and Correction',
+						text: 'You have the right to access and correct any personal information we hold about you. If you need to update or correct your information, please contact us.',
+					},
+					{
+						subheading: 'Data Portability',
+						text: 'You have the right to request a copy of your personal information in a structured, commonly used, and machine-readable format.',
+					},
+					{
+						subheading: 'Deletion',
+						text: 'You may request that we delete your personal information, subject to certain legal or contractual obligations.',
+					},
+					{
+						subheading: 'Objection to Processing',
+						text: 'You have the right to object to the processing of your personal information for direct marketing purposes or when processing is based on legitimate interests.',
+					},
+					{
+						subheading: 'Withdrawal of Consent',
+						text: 'If you have provided consent for the processing of your personal information, you have the right to withdraw your consent at any time.',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'To exercise any of these rights, please contact us using the contact information provided below.',
+			},
+			{
+				heading: 'Data Security',
+				text: 'We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, loss, or misuse. However, no method of transmission over the internet or electronic storage is completely secure, so we cannot guarantee absolute security.',
+			},
+			{
+				heading: 'Retention of Information',
+				text: 'We will retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, comply with legal obligations, resolve disputes, and enforce our agreements.',
+			},
+			{
+				heading: 'Third-Party Links',
+				text: 'Our website may contain links to third-party websites. This Privacy Policy does not apply to those websites, and we are not responsible for their privacy practices. We encourage you to review the privacy policies of any third-party sites you visit.',
+			},
+			{
+				heading: "Children's Privacy",
+				text: 'Our website and services are not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information.',
+			},
+			{
+				heading: 'Changes to This Privacy Policy',
+				text: 'We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	cookiePolicy: {
+		title: 'Cookie Policy',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we respect your privacy and are committed to being transparent about how we use cookies on our website. This Cookie Statement explains what cookies are, how we use them, and your options for managing them.',
+			},
+			{
+				heading: 'What Are Cookies',
+				text: 'Cookies are small text files that are stored on your device (computer, tablet, or mobile) when you visit websites. They are widely used to make websites work more efficiently, as well as to provide information to the site owners.',
+			},
+			{
+				heading: 'How We Use Cookies',
+				text: 'We use cookies for the following purposes:',
+				subsections: [
+					{
+						subheading: 'Essential Cookies',
+						text: 'These cookies are necessary for the website to function correctly. They help with tasks such as page navigation, secure login, and enabling basic features. Without these cookies, some parts of the website may not function properly.',
+					},
+					{
+						subheading: 'Performance and Analytics Cookies',
+						text: "We use these cookies to gather information about how visitors interact with our website. This helps us understand how users engage with our content, improve our website's performance, and enhance user experience. We use tools like Google Analytics to collect this information in an anonymous and aggregated form.",
+					},
+					{
+						subheading: 'Functional Cookies',
+						text: "These cookies allow our website to remember your preferences (such as your preferred language or region) and provide enhanced, personalized features. They may also be used to remember changes you've made to text size, fonts, and other customizable parts of the website.",
+					},
+					{
+						subheading: 'Advertising and Targeting Cookies',
+						text: 'We may use these cookies to deliver relevant advertisements to you based on your interests. They can also be used to limit the number of times you see an ad and measure the effectiveness of advertising campaigns. These cookies may track your browsing activities across different websites.',
+					},
+				],
+			},
+			{
+				heading: 'Third-Party Cookies',
+				text: 'In some cases, we may use third-party cookies provided by trusted partners. For example, we may embed videos from platforms like YouTube or share content on social media platforms. These third-party services may place cookies on your device, and we encourage you to review their cookie policies.',
+			},
+			{
+				heading: 'Managing Cookies',
+				text: 'You have the right to decide whether to accept or reject cookies. You can manage your cookie preferences through your browser settings:',
+				subsections: [
+					{
+						subheading: 'Accepting Cookies',
+						text: 'Most web browsers automatically accept cookies, but you can modify your browser settings to decline cookies if you prefer. Please note that disabling cookies may impact your experience on our website.',
+					},
+					{
+						subheading: 'Deleting Cookies',
+						text: "You can delete cookies that are already on your device by clearing your browser's cache and cookies.",
+					},
+				],
+			},
+			{
+				heading: '',
+				text: "For more information on how to manage cookies in your browser, please refer to your browser's help documentation.",
+			},
+			{
+				heading: 'Changes to This Cookie Statement',
+				text: 'We may update this Cookie Statement from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions about our use of cookies or this Cookie Statement, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	disclaimer: {
+		title: 'Disclaimer for Cash Vision Tax and Mortgage Advisors',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'The information provided by Cash Vision Tax and Mortgage Advisors ("we," "us," or "our") on this website (www.cash-vision.com) is for general informational purposes only. While we strive to provide accurate, up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose.',
+			},
+			{
+				heading: 'No Professional Advice',
+				text: 'The content on this website is intended for general information only and should not be considered as professional tax, financial, or legal advice. Users are advised to consult with a qualified professional before making any decisions based on the information provided on this website. Your use of the information on this website is at your own risk.',
+			},
+			{
+				heading: 'No Guarantees or Warranties',
+				text: 'While we endeavor to keep the information on our website accurate and up-to-date, we do not guarantee that the content will be free from errors, omissions, or inaccuracies. We also do not guarantee that our website will be available at all times or free of viruses or other harmful components.',
+			},
+			{
+				heading: 'Limitation of Liability',
+				text: 'In no event will Cash Vision Tax and Mortgage Advisors, its owners, employees, or affiliates be liable for any loss or damage, including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from the use of this website or reliance on the information provided. This includes, but is not limited to, financial losses, business interruptions, or any other damages resulting from the use or inability to use the website.',
+			},
+			{
+				heading: 'External Links',
+				text: 'This website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify that we endorse the content, products, services, or views expressed on those websites. We have no control over the nature, content, and availability of those sites, and we are not responsible for any loss or damage that may arise from your use of them.',
+			},
+			{
+				heading: 'Testimonials and Endorsements',
+				text: 'Any testimonials, endorsements, or reviews featured on this website are the personal opinions of the individuals providing them. They do not represent a guarantee, warranty, or prediction of the outcome of any specific services we provide. Results may vary, and your experience may differ from those mentioned in the testimonials.',
+			},
+			{
+				heading: 'Changes to the Disclaimer',
+				text: 'We reserve the right to modify or update this Disclaimer at any time without prior notice. When we make changes, we will update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Disclaimer.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you have any questions or concerns about this Disclaimer or the content on our website, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	copyright: {
+		title: 'Copyright Statement for Cash Vision Tax and Mortgage Advisors',
+		content: [
+			{
+				heading:
+					'© 2024 Cash Vision Tax and Mortgage Advisors. All Rights Reserved.',
+				text: 'All content, including but not limited to text, graphics, images, logos, icons, and software, available on this website (www.cashvisionadvisors.com) is the property of Cash Vision Tax and Mortgage Advisors, or its content suppliers, and is protected by international copyright laws.',
+			},
+			{
+				heading: 'Copyright Ownership',
+				text: 'The content on this website is the exclusive property of Cash Vision Tax and Mortgage Advisors, unless otherwise stated. Unauthorized use, reproduction, distribution, or modification of any materials from this website is strictly prohibited without prior written consent from us.',
+			},
+			{
+				heading: 'Limited License',
+				text: 'You are granted a limited, non-exclusive, revocable license to access and use the content on this website for personal, non-commercial purposes only. This license does not permit you to:',
+				subsections: [
+					{
+						subheading: '',
+						text: 'Republish, distribute, or commercially exploit the content;',
+					},
+					{
+						subheading: '',
+						text: 'Create derivative works based on the content;',
+					},
+					{
+						subheading: '',
+						text: 'Use any data mining, robots, or similar data gathering and extraction tools;',
+					},
+					{
+						subheading: '',
+						text: 'Download or copy any content for the benefit of another individual or entity.',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'Any other use of the content is prohibited without prior written permission from Cash Vision Tax and Mortgage Advisors.',
+			},
+			{
+				heading: 'Trademarks',
+				text: 'All trademarks, service marks, logos, and trade names displayed on this website are the property of Cash Vision Tax and Mortgage Advisors or their respective owners. Use of these marks without the express written permission of the trademark owner is strictly prohibited.',
+			},
+			{
+				heading: 'User Contributions',
+				text: 'If you submit any content, such as comments, feedback, or other information to our website, you grant Cash Vision Tax and Mortgage Advisors a non-exclusive, royalty-free, perpetual, and worldwide license to use, reproduce, modify, and distribute such content for any purpose related to our business.',
+			},
+			{
+				heading: 'Violations',
+				text: 'Unauthorized use of any content on this website may violate copyright, trademark, and other laws. We reserve the right to pursue any legal remedies available to us for violations of our intellectual property rights.',
+			},
+			{
+				heading: 'Contact Us',
+				text: 'If you believe that any content on this website infringes on your copyright or other intellectual property rights, please contact us immediately at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	governance: {
+		title: 'Governance Statement for www.cash-vision.nl',
+		content: [
+			{
+				heading: '',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Last Updated: September 01, 2024',
+						text: '',
+					},
+				],
+			},
+			{
+				heading: '',
+				text: 'At Cash Vision Tax and Mortgage Advisors, we are committed to maintaining high standards of governance, transparency, and accountability in the management of our website, www.cash-vision.nl. This Governance Statement outlines the principles and guidelines that govern our online presence, ensuring that our website operates in a manner consistent with our values and legal obligations.',
+			},
+			{
+				heading: 'Purpose of the Website',
+				text: 'The primary purpose of www.cash-vision.nl is to provide information about our tax and mortgage advisory services, share insights, and serve as a point of contact for potential and existing clients. We aim to ensure that the information presented on our website is accurate, relevant, and up-to-date.',
+			},
+			{
+				heading: 'Content Management',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Accuracy and Reliability',
+						text: 'We strive to provide accurate and reliable content on our website. All information related to our services, including tax and mortgage advice, is reviewed and approved by qualified professionals within our organization.',
+					},
+					{
+						subheading: 'Content Updates',
+						text: 'We regularly update our website content to reflect the latest information, industry developments, and changes in our services. If you notice any outdated or inaccurate information, please contact us so we can address it promptly.',
+					},
+					{
+						subheading: 'External Links',
+						text: 'Our website may contain links to third-party websites for informational purposes. These links do not signify our endorsement of the content or services provided by these external sites, and we are not responsible for their content or privacy practices.',
+					},
+				],
+			},
+			{
+				heading: 'Compliance and Legal Standards',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Data Protection and Privacy',
+						text: 'We are committed to protecting the privacy of our website users. Our data collection and processing practices comply with applicable data protection laws, including the General Data Protection Regulation (GDPR). For more information, please refer to our Privacy Policy.',
+					},
+					{
+						subheading: 'Accessibility',
+						text: 'We are dedicated to ensuring that our website is accessible to all users, including those with disabilities. We continuously work to improve the accessibility of our site in line with recognized standards and guidelines.',
+					},
+					{
+						subheading: 'Copyright and Intellectual Property',
+						text: 'All content on our website, including text, graphics, logos, and images, is protected by copyright and intellectual property laws. Unauthorized use or reproduction of this content is prohibited.',
+					},
+				],
+			},
+			{
+				heading: 'Website Security',
+				text: '',
+				subsections: [
+					{
+						subheading: 'Data Security',
+						text: "We implement robust security measures to protect our website and users' data from unauthorized access, cyberattacks, and other security threats. This includes using encryption, firewalls, and regular security audits.",
+					},
+					{
+						subheading: 'User Responsibilities',
+						text: 'Users are responsible for ensuring that they do not introduce viruses or other harmful components to the website. We recommend that users take appropriate precautions, such as using up-to-date antivirus software, when browsing the internet.',
+					},
+				],
+			},
+			{
+				heading: 'User Engagement and Feedback',
+				text: '',
+				subsections: [
+					{
+						subheading: 'User Feedback',
+						text: 'We value feedback from our website visitors and clients. If you have any comments, suggestions, or concerns regarding our website or services, please contact us through the provided channels.',
+					},
+					{
+						subheading: 'Comments and Contributions',
+						text: 'If our website includes any interactive features, such as comment sections or blogs, we expect users to engage respectfully and in line with our content guidelines. We reserve the right to moderate or remove any content that violates these guidelines.',
+					},
+				],
+			},
+			{
+				heading: 'Continuous Improvement',
+				text: 'We are committed to the continuous improvement of our website. We regularly review and update our website governance practices to ensure they align with industry best practices, legal requirements, and the needs of our users. Feedback from stakeholders plays a crucial role in this ongoing process.',
+			},
+			{
+				heading: 'Contact Information',
+				text: 'For any questions or concerns related to the governance of www.cash-vision.nl, or if you need further information, please contact us at:',
+				subsections: [
+					{
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+					},
+					{
+						subheading: '',
+						text: `0203086761`,
+					},
+					{
+						subheading: '',
+						text: `info@cash-vision.nl`,
+					},
+				],
+			},
+		],
+	},
+	downloads: {
+		title: 'Downloads',
+		content: {
+			heading: 'Downloads',
+			files: [
+				{
+					name: 'Annual Report 2023',
+					description:
+						'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+					url: 'path/to/annual_report_2023.pdf',
+				},
+				{
+					name: 'Sustainability Report 2023',
+					description:
+						'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+					url: 'path/to/sustainability_report_2023.pdf',
+				},
+				{
+					name: 'Governance Guidelines',
+					description:
+						'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel gravida arcu. Vestibulum feugiat, sapien ultrices fermentum congue, quam velit venenatis sem.',
+					url: 'path/to/governance_guidelines.pdf',
+				},
+			],
+		},
+	},
 }
 
 export default en
