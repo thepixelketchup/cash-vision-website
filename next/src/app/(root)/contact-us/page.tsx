@@ -21,7 +21,7 @@ const contactInfoData = [
 			},
 			{
 				heading:'Eindhoven',
-				subheading:`Flight Forum 40, <br/>5657 Eindhoven`
+				subheading:`Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`
 			},
 			{
 				heading: 'Opening Hours',
@@ -34,7 +34,7 @@ const contactInfoData = [
 		content: [
 			{
 				heading: 'Tax & Mortgage',
-				subheading: `0203086761`,
+				subheading: `020-3086761`,
 			},
 		],
 	},
@@ -161,7 +161,6 @@ function ContactCard({
 							{data.heading}
 						</h2>
 						{data.subheading.includes("@") ?<Link href={`mailto:${data.subheading}`} className='inline'>{data.subheading}</Link> :<p
-							className={index == 1 ? 'mb-4' : ''}
 							dangerouslySetInnerHTML={{__html: data.subheading}}
 						/>}
 					</div>
