@@ -763,6 +763,11 @@ const nl = {
 			],
 		},
 	},
+	contactus: {
+		title: "Got Questions? We're Here to Help",
+		subtitle:
+			'Connect with your trusted Indian advisors for any mortgage or tax inquiries in the Netherlands.',
+	},
 }
 
 export default nl
