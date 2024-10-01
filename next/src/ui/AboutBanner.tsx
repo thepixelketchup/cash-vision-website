@@ -6,7 +6,7 @@ import aboutBanner from "@/assets/aboutBanner.jpg"
 const AboutBanner = () => {
 
     return (
-        <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-8 md:p-0">
+        <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides md:p-0">
             {/* Breadcrumbs at the top on all screen sizes */}
             <div className="flex items-center gap-2 md:hidden pt-20">
                 <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
@@ -19,14 +19,14 @@ const AboutBanner = () => {
 
             {/* Banner background image for medium screens and above */}
             <div
-                className="hidden w-full items-center justify-between px-mobileSides md:flex md:pt-20 xl:px-sides"
+                className="hidden w-full items-center justify-between px-mobileSides md:flex xl:px-sides"
                 style={{
                     background:
                         `linear-gradient(103.71deg, rgba(247, 232, 211, 1) 15%, transparent), url(${aboutBanner.src})`,
                     backgroundSize: 'cover',
                     backgroundPosition: 'center',
                     backgroundRepeat: 'no-repeat',
-                    minHeight: '65vh',
+                    minHeight: '70vh',
                     overflow: 'hidden',
                 }}
             >

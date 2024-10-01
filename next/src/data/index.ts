@@ -491,7 +491,7 @@ export const staticPagesContent = {
 			},
 			{
 				heading: 'Changes to the Disclaimer',
-				text: 'We reserve the right to modify or update this Disclaimer at any time without prior notice. When we make changes, we will update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Disclaimer.',
+				text: `We reserve the right to modify or update this Disclaimer at any time without prior notice. When we make changes, we will update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised <a style="color:rgba(177, 77, 41, 1)" href="https://jade-lynea-8.tiiny.site/" target="_blank">Disclaimer.</a>`,
 			},
 			{
 				heading: 'Contact Us',
@@ -584,7 +584,7 @@ export const staticPagesContent = {
 		],
 	},
 	governance: {
-		title: 'Governance Statement for www.cash-vision.nl',
+		title: 'Governance Statement',
 		content: [
 			{
 				heading: '',

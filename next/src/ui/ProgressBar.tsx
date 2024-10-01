@@ -18,7 +18,7 @@ const ProgressBar = () => {
 	}, [])
 
 	return (
-		<div className="sticky left-0 top-0 z-50 h-1 w-full bg-gray-200">
+		<div className="sticky left-0 top-[6.5rem] z-50 h-1 w-full bg-gray-200">
 			<div
 				className="transition-width bg-beige-dark h-full duration-300 ease-out"
 				style={{ width: `${scrollProgress}%` }}

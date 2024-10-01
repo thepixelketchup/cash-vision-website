@@ -75,12 +75,9 @@ const ContactForm = () => {
 	return (
 		<div className="flex flex-col gap-8">
 			<div>
-				<h1 className="pb-2 text-3xl font-medium md:text-5xl">
+				<h1 className="pb-2 text-3xl font-medium text-darkBlue md:text-5xl">
 					Do you have any question or comments?
 				</h1>
-				<p className="text-lightGray text-sm">
-					We are always looking for a next great project
-				</p>
 			</div>
 			<form
 				onSubmit={handleSubmit}

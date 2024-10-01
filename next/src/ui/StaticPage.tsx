@@ -27,7 +27,7 @@ const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
 						{section.heading && (
 							<h2 className="mb-2 text-2xl font-semibold">{section.heading}</h2>
 						)}
-						<p className="mb-4">{section.text}</p>
+						{section.text.includes("href") ? <p className="mb-4" dangerouslySetInnerHTML={{__html:section.text}}/>:<p className="mb-4">{section.text}</p>}
 						{section.subsections && (
 							<div className="ml-4">
 								{section.subsections.map((subsection, subIndex) => (
