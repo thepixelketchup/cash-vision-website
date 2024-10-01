@@ -7,16 +7,12 @@ import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
 import Link from 'next/link'
 import { IconType } from 'react-icons'
+import { AiOutlineLock } from "react-icons/ai"
 import { FaLinkedin, FaSquareInstagram } from 'react-icons/fa6'
 import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
-<<<<<<< HEAD
-import {AiOutlineLock} from "react-icons/ai";
-import Link from "next/link"
-=======
->>>>>>> ed80607 (Modify Contact Us Page Banner)
 
 const contactInfoData = [
 	{
