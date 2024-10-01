@@ -34,16 +34,52 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 			url: process.env.NEXT_PUBLIC_BASE_URL + '/contact-us',
 		},
 		{
-			url: process.env.NEXT_PUBLIC_BASE_URL + '/book-appointment',
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/about-us',
 		},
 		{
-			url: process.env.NEXT_PUBLIC_BASE_URL + '/blog',
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/book-appointment',
 		},
 		{
 			url: process.env.NEXT_PUBLIC_BASE_URL + '/cookie-policy',
 		},
 		{
-			url: process.env.NEXT_PUBLIC_BASE_URL + '/book-appointment',
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/governance',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/disclaimer',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/privacy-policy',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/tnc',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/tax',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/mortgage',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/mortgage/providers',
+		},
+		{
+			url:
+				process.env.NEXT_PUBLIC_BASE_URL +
+				'/mortgage/maximum-mortgage-calculator',
+		},
+		{
+			url:
+				process.env.NEXT_PUBLIC_BASE_URL + '/mortgage/mortgage-interest-rates',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/faq',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/faq/tax',
+		},
+		{
+			url: process.env.NEXT_PUBLIC_BASE_URL + '/faq/mortgage',
 		},
 	]
 
