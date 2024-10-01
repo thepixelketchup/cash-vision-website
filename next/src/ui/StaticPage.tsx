@@ -9,16 +9,24 @@ interface Content {
 }
 
 interface StaticPageProps {
+	bannerTitle: string
+	bannerSubtitle: string
 	title: string
 	content: Content[]
 }
 
-const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
+const StaticPage: React.FC<StaticPageProps> = ({
+	bannerTitle,
+	bannerSubtitle,
+	title,
+	content,
+}) => {
 	return (
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading={title}
+				heading={bannerTitle}
+				subheading={bannerSubtitle}
 			/>
 			<div className="mx-auto mt-8 px-mobileSides py-4 xl:px-sides">
 				<h1 className="mb-6 text-3xl font-bold">{title}</h1>
@@ -27,7 +35,7 @@ const StaticPage: React.FC<StaticPageProps> = ({ title, content }) => {
 						{section.heading && (
 							<h2 className="mb-2 text-2xl font-semibold">{section.heading}</h2>
 						)}
-						<p className="mb-4">{section.text}</p>
+						{section.text.includes("href") ? <p className="mb-4" dangerouslySetInnerHTML={{__html:section.text}}/>:<p className="mb-4">{section.text}</p>}
 						{section.subsections && (
 							<div className="ml-4">
 								{section.subsections.map((subsection, subIndex) => (

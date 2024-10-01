@@ -1,14 +1,22 @@
+'use client'
+
 import staticBannerImg from '@/assets/blog_bottom_banner.png'
+import { useLanguage } from '@/context/LanguageContext'
 import Banner from '@/ui/Banner'
 import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
+import Link from 'next/link'
 import { IconType } from 'react-icons'
-import { FaSquareInstagram,FaLinkedin } from 'react-icons/fa6'
+import { FaLinkedin, FaSquareInstagram } from 'react-icons/fa6'
 import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
+<<<<<<< HEAD
+import {AiOutlineLock} from "react-icons/ai";
 import Link from "next/link"
+=======
+>>>>>>> ed80607 (Modify Contact Us Page Banner)
 
 const contactInfoData = [
 	{
@@ -19,8 +27,13 @@ const contactInfoData = [
 				subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
 			},
 			{
+<<<<<<< HEAD
 				heading:'Eindhoven',
-				subheading:`Flight Forum 40, <br/>5657 Eindhoven`
+				subheading:`Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`
+=======
+				heading: 'Eindhoven',
+				subheading: `Flight Forum 40, <br/>5657 Eindhoven`,
+>>>>>>> ed80607 (Modify Contact Us Page Banner)
 			},
 			{
 				heading: 'Opening Hours',
@@ -32,13 +45,26 @@ const contactInfoData = [
 		icon: IoCallOutline,
 		content: [
 			{
-				heading: 'Tax',
-				subheading: `0203086761`,
+				heading: 'Tax & Mortgage',
+				subheading: `020-3086761`,
+			},
+		],
+	},
+	{
+		icon: AiOutlineLock,
+		content: [
+			{
+				heading: 'KVK Number',
+				subheading: `87201151`,
 			},
 			{
-				heading: 'Mortgage',
-				subheading: `0203086761`,
+				heading: 'Kifid Number',
+				subheading: `300.018443`,
 			},
+			{
+				heading: 'AFM License Number',
+				subheading: "12049095"
+			}
 		],
 	},
 	{
@@ -57,13 +83,15 @@ const contactInfoData = [
 ]
 
 export default function Page() {
+	const { translations } = useLanguage()
 	return (
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Contact Us"
+				heading={translations.contactus.title}
+				subheading={translations.contactus.subtitle}
 			/>
-			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 py-10 lg:flex-row md:items-start px-mobileSides xl:px-sides">
+			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 px-mobileSides py-10 md:items-start lg:flex-row xl:px-sides">
 				<div className="w-full xl:w-[40%]">
 					<ContactUsInfo />
 				</div>
@@ -79,13 +107,9 @@ function ContactUsInfo() {
 	return (
 		<div>
 			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
-				Come visit us or call us at
+				Come visit us or call us
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				<p className="text-sm text-lightGray">
-					We appreciate each customer and we are proud that 60% of clients come
-					back to work with us again.
-				</p>
 				{contactInfoData.map((data, index) => (
 					<ContactCard key={index} Icon={data.icon} content={data.content} />
 				))}
@@ -95,15 +119,27 @@ function ContactUsInfo() {
 						Follow us on Socials
 					</h2>
 					<div className="flex flex-wrap items-center gap-5 pl-1 pt-4">
-						<Link href="https://www.facebook.com/Cashvisiontaxmortgage/" target="_blank" className="flex gap-1">
+						<Link
+							href="https://www.facebook.com/Cashvisiontaxmortgage/"
+							target="_blank"
+							className="flex gap-1"
+						>
 							<IoLogoFacebook className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
 							<p className="text-sm">Facebook</p>
 						</Link>
-						<Link href="https://www.instagram.com/cash_visionnl/" target="_blank" className="flex gap-1">
+						<Link
+							href="https://www.instagram.com/cash_visionnl/"
+							target="_blank"
+							className="flex gap-1"
+						>
 							<FaSquareInstagram className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
 							<p className="text-sm">Instagram</p>
 						</Link>
-						<Link href="https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl" target="_blank" className="flex gap-1">
+						<Link
+							href="https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl"
+							target="_blank"
+							className="flex gap-1"
+						>
 							<FaLinkedin className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
 							<p className="text-sm">Linkedin</p>
 						</Link>
@@ -150,10 +186,22 @@ function ContactCard({
 						>
 							{data.heading}
 						</h2>
+<<<<<<< HEAD
 						{data.subheading.includes("@") ?<Link href={`mailto:${data.subheading}`} className='inline'>{data.subheading}</Link> :<p
-							className={index == 1 ? 'mb-4' : ''}
 							dangerouslySetInnerHTML={{__html: data.subheading}}
 						/>}
+=======
+						{data.subheading.includes('@') ? (
+							<Link href={`mailto:${data.subheading}`} className="inline">
+								{data.subheading}
+							</Link>
+						) : (
+							<p
+								className={index == 1 ? 'mb-4' : ''}
+								dangerouslySetInnerHTML={{ __html: data.subheading }}
+							/>
+						)}
+>>>>>>> ed80607 (Modify Contact Us Page Banner)
 					</div>
 				))}
 			</div>

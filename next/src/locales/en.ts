@@ -23,8 +23,12 @@ const en = {
 	],
 	headerCTA: 'Book An Appointment',
 	faq: {
-		title: 'FAQs',
+		title: "Have Questions? We've Got the Answers",
+		subtitle:
+			'Find answers to all your queries about mortgages and taxes in the Netherlands.',
 		tax: {
+			title: "Tax Questions? We've Got You Covered",
+			subtitle: 'Clear and simple answers to your most common tax questions.',
 			'general-tax-questions': [
 				{
 					heading: 'What services do you offer for tax preparation?',
@@ -80,6 +84,9 @@ const en = {
 			],
 		},
 		mortgage: {
+			title: 'Mortgage Queries? Let’s Simplify It',
+			subtitle:
+				'Find answers to all your questions about getting a mortgage in the Netherlands.',
 			'mortgage-basics': [
 				{
 					heading: 'What types of mortgages do you offer?',
@@ -135,6 +142,9 @@ const en = {
 		},
 	},
 	tnc: {
+		bannerTitle: 'Understand Our Terms and Conditions',
+		bannerSubtitle:
+			'Clear guidelines on how our services work and what you can expect from us.',
 		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -242,6 +252,9 @@ const en = {
 		],
 	},
 	privacyPolicy: {
+		bannerTitle: 'Your Privacy, Our Priority',
+		bannerSubtitle:
+			'Learn how we protect your personal information and ensure confidentiality.',
 		title: 'Privacy Policy for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -387,6 +400,9 @@ const en = {
 		],
 	},
 	cookiePolicy: {
+		bannerTitle: 'Cookies for a Seamless Experience',
+		bannerSubtitle:
+			'Learn how we use cookies to enhance your browsing experience.',
 		title: 'Cookie Policy',
 		content: [
 			{
@@ -476,6 +492,9 @@ const en = {
 		],
 	},
 	disclaimer: {
+		bannerTitle: 'Important Information at a Glance',
+		bannerSubtitle:
+			'Understand the scope and limitations of the advice and services we provide.',
 		title: 'Disclaimer for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -607,6 +626,9 @@ const en = {
 		],
 	},
 	governance: {
+		bannerTitle: 'Governance That Ensures Integrity',
+		bannerSubtitle:
+			'Explore our commitment to ethical practices, transparency, and corporate governance.',
 		title: 'Governance Statement for www.cash-vision.nl',
 		content: [
 			{
@@ -740,6 +762,16 @@ const en = {
 				},
 			],
 		},
+	},
+	contactus: {
+		title: "Got Questions? We're Here to Help",
+		subtitle:
+			'Connect with your trusted Indian advisors for any mortgage or tax inquiries in the Netherlands.',
+	},
+	mortgageInterestProviders: {
+		title: 'Find the Right Mortgage Providers for Your Needs',
+		subtitle:
+			'Browse our comprehensive list of mortgage interest providers tailored for your life in the Netherlands.',
 	},
 }
 

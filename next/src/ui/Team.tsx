@@ -6,7 +6,7 @@ import { StaticImport } from "next/dist/shared/lib/get-img-props";
 
 const teamData = [
     {
-        name: "Pankaj Dhand, MSc",
+        name: "Pankaj Kumar Dhand, MSc",
         image: pankaj,
         description: [
             "Born and raised in the Netherlands, I hold both a Bachelor's and Master's in Accountancy from the University of Amsterdam, where my academic journey was deeply rooted in the Dutch financial landscape. My professional path includes five years at a renowned Big Four firm, where I developed a strong expertise in tax and financial advisory, gaining insights into the complexities of global financial operations.",
@@ -57,7 +57,7 @@ function TeamCard({
     description: string[];
 }) {
     return (
-        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[340px] lg:w-[400px] xl:w-[480px] md:min-h-[125vh] lg:min-h-[115vh] xl:min-h-[120vh] rounded-xl flex flex-col shadow-md bg-beige200">
+        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[330px] lg:w-[410px] xl:w-[480px] md:min-h-[125vh] lg:min-h-[112vh] xl:min-h-[118vh] rounded-xl flex flex-col shadow-md bg-beige200">
             <div className="w-full min-h-[300px] md:min-h-[280px] xl:min-h-[300px] bg-gray-200 rounded-t-xl relative">
                 <Image
                     src={image}
