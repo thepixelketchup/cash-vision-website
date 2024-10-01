@@ -7,7 +7,7 @@ import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
 import Link from 'next/link'
 import { IconType } from 'react-icons'
-import { AiOutlineLock } from "react-icons/ai"
+import { AiOutlineLock } from 'react-icons/ai'
 import { FaLinkedin, FaSquareInstagram } from 'react-icons/fa6'
 import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
@@ -23,13 +23,8 @@ const contactInfoData = [
 				subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
 			},
 			{
-<<<<<<< HEAD
-				heading:'Eindhoven',
-				subheading:`Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`
-=======
 				heading: 'Eindhoven',
-				subheading: `Flight Forum 40, <br/>5657 Eindhoven`,
->>>>>>> ed80607 (Modify Contact Us Page Banner)
+				subheading: `Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`,
 			},
 			{
 				heading: 'Opening Hours',
@@ -59,8 +54,8 @@ const contactInfoData = [
 			},
 			{
 				heading: 'AFM License Number',
-				subheading: "12049095"
-			}
+				subheading: '12049095',
+			},
 		],
 	},
 	{
@@ -182,22 +177,13 @@ function ContactCard({
 						>
 							{data.heading}
 						</h2>
-<<<<<<< HEAD
-						{data.subheading.includes("@") ?<Link href={`mailto:${data.subheading}`} className='inline'>{data.subheading}</Link> :<p
-							dangerouslySetInnerHTML={{__html: data.subheading}}
-						/>}
-=======
 						{data.subheading.includes('@') ? (
 							<Link href={`mailto:${data.subheading}`} className="inline">
 								{data.subheading}
 							</Link>
 						) : (
-							<p
-								className={index == 1 ? 'mb-4' : ''}
-								dangerouslySetInnerHTML={{ __html: data.subheading }}
-							/>
+							<p dangerouslySetInnerHTML={{ __html: data.subheading }} />
 						)}
->>>>>>> ed80607 (Modify Contact Us Page Banner)
 					</div>
 				))}
 			</div>
