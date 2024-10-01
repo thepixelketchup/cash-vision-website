@@ -1,12 +1,17 @@
+'use client'
+
+import { useLanguage } from '@/context/LanguageContext'
 import React from 'react'
-import { staticPagesContent } from '../../../data'
 import StaticPage from '../../../ui/StaticPage'
 
 const TermsAndConditions: React.FC = () => {
+	const { translations } = useLanguage()
 	return (
 		<StaticPage
-			title={staticPagesContent.tnc.title}
-			content={staticPagesContent.tnc.content}
+			bannerTitle={translations.tnc.bannerTitle}
+			bannerSubtitle={translations.tnc.bannerSubtitle}
+			title={translations.tnc.title}
+			content={translations.tnc.content}
 		/>
 	)
 }

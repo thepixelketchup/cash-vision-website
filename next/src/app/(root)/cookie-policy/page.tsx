@@ -1,12 +1,17 @@
+'use client'
+
+import { useLanguage } from '@/context/LanguageContext'
 import React from 'react'
-import { staticPagesContent } from '../../../data'
 import StaticPage from '../../../ui/StaticPage'
 
 const CookiePolicy: React.FC = () => {
+	const { translations } = useLanguage()
 	return (
 		<StaticPage
-			title={staticPagesContent.cookiePolicy.title}
-			content={staticPagesContent.cookiePolicy.content}
+			bannerTitle={translations.cookiePolicy.bannerTitle}
+			bannerSubtitle={translations.cookiePolicy.bannerSubtitle}
+			title={translations.cookiePolicy.title}
+			content={translations.cookiePolicy.content}
 		/>
 	)
 }

@@ -1,9 +1,15 @@
-import Banner from '@/ui/Banner'
+'use client'
+
 import staticBannerImg from '@/assets/blog_bottom_banner.png'
-import InterestProviderCard from '@/ui/InterestProviderCard'
+import { useLanguage } from '@/context/LanguageContext'
 import { importAllImages } from '@/lib/utils'
+import Banner from '@/ui/Banner'
+import InterestProviderCard from '@/ui/InterestProviderCard'
+import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection'
 
 const page = () => {
+	const { translations } = useLanguage()
+
 	const images = importAllImages(
 		(require as any).context('@/assets/logos', false, /\.(png|jpe?g|svg)$/),
 	)
@@ -14,7 +20,8 @@ const page = () => {
 		<div>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading="Mortgage Interest Providers"
+				heading={translations.mortgageInterestProviders.title}
+				subheading={translations.mortgageInterestProviders.subtitle}
 			/>
 			<div className="flex w-full items-center justify-center px-mobileSides py-10 xl:px-sides">
 				<div className="flex w-full flex-wrap justify-center gap-5">
