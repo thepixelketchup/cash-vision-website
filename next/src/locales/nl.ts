@@ -142,6 +142,9 @@ const nl = {
 		},
 	},
 	tnc: {
+		bannerTitle: 'Understand Our Terms and Conditions',
+		bannerSubtitle:
+			'Clear guidelines on how our services work and what you can expect from us.',
 		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -249,6 +252,9 @@ const nl = {
 		],
 	},
 	privacyPolicy: {
+		bannerTitle: 'Your Privacy, Our Priority',
+		bannerSubtitle:
+			'Learn how we protect your personal information and ensure confidentiality.',
 		title: 'Privacy Policy for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -394,6 +400,9 @@ const nl = {
 		],
 	},
 	cookiePolicy: {
+		bannerTitle: 'Cookies for a Seamless Experience',
+		bannerSubtitle:
+			'Learn how we use cookies to enhance your browsing experience.',
 		title: 'Cookie Policy',
 		content: [
 			{
@@ -483,6 +492,9 @@ const nl = {
 		],
 	},
 	disclaimer: {
+		bannerTitle: 'Important Information at a Glance',
+		bannerSubtitle:
+			'Understand the scope and limitations of the advice and services we provide.',
 		title: 'Disclaimer for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
@@ -614,6 +626,9 @@ const nl = {
 		],
 	},
 	governance: {
+		bannerTitle: 'Governance That Ensures Integrity',
+		bannerSubtitle:
+			'Explore our commitment to ethical practices, transparency, and corporate governance.',
 		title: 'Governance Statement for www.cash-vision.nl',
 		content: [
 			{
