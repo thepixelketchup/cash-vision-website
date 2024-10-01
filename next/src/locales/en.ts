@@ -23,8 +23,12 @@ const en = {
 	],
 	headerCTA: 'Book An Appointment',
 	faq: {
-		title: 'FAQs',
+		title: "Have Questions? We've Got the Answers",
+		subtitle:
+			'Find answers to all your queries about mortgages and taxes in the Netherlands.',
 		tax: {
+			title: "Tax Questions? We've Got You Covered",
+			subtitle: 'Clear and simple answers to your most common tax questions.',
 			'general-tax-questions': [
 				{
 					heading: 'What services do you offer for tax preparation?',
@@ -80,6 +84,9 @@ const en = {
 			],
 		},
 		mortgage: {
+			title: 'Mortgage Queries? Let’s Simplify It',
+			subtitle:
+				'Find answers to all your questions about getting a mortgage in the Netherlands.',
 			'mortgage-basics': [
 				{
 					heading: 'What types of mortgages do you offer?',
