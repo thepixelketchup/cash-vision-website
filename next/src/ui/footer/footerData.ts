@@ -70,7 +70,7 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		},
 		{
 			link: 'Governance',
-			href: "https://jade-lynea-8.tiiny.site/",
+			href:'/governance'
 		},
 		// {
 		// 	link: 'Downloads',

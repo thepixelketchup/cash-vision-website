@@ -8,6 +8,7 @@ import { IoLogoFacebook } from 'react-icons/io'
 import { IoCallOutline } from 'react-icons/io5'
 import { MdOutlineEmail } from 'react-icons/md'
 import { SlLocationPin } from 'react-icons/sl'
+import {AiOutlineLock} from "react-icons/ai";
 import Link from "next/link"
 
 const contactInfoData = [
@@ -32,13 +33,26 @@ const contactInfoData = [
 		icon: IoCallOutline,
 		content: [
 			{
-				heading: 'Tax',
+				heading: 'Tax & Mortgage',
 				subheading: `0203086761`,
+			},
+		],
+	},
+	{
+		icon: AiOutlineLock,
+		content: [
+			{
+				heading: 'KVK Number',
+				subheading: `87201151`,
 			},
 			{
-				heading: 'Mortgage',
-				subheading: `0203086761`,
+				heading: 'Kifid Number',
+				subheading: `300.018443`,
 			},
+			{
+				heading: 'AFM License Number',
+				subheading: "12049095"
+			}
 		],
 	},
 	{
@@ -79,13 +93,9 @@ function ContactUsInfo() {
 	return (
 		<div>
 			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
-				Come visit us or call us at
+				Come visit us or call us
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				<p className="text-sm text-lightGray">
-					We appreciate each customer and we are proud that 60% of clients come
-					back to work with us again.
-				</p>
 				{contactInfoData.map((data, index) => (
 					<ContactCard key={index} Icon={data.icon} content={data.content} />
 				))}
