@@ -2,11 +2,8 @@
 
 import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
-import { AiOutlineMenu } from 'react-icons/ai'
-import { IoClose } from 'react-icons/io5'
+import {  useState } from 'react'
 import CustomButton from '../CustomButton'
-import LanguageSwitcher from '../LanguageSwitcher'
 
 export default function Menu() {
 	return (
@@ -59,7 +56,7 @@ function MobileNavigation() {
 						>
 							<MenuIcon clicked={clicked} />
 						</button>
-						<ul className="absolute left-0 right-0 top-20 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
+						<ul className="absolute left-0 right-0 top-24 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
 							{translations.headerMenu.map((link, index) => (
 								<li
 									key={index}
