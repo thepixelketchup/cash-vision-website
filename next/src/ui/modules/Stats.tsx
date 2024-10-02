@@ -15,7 +15,7 @@ const Stats = () => {
 	return (
 		<section className="min-h-screen w-full">
 			<div className="relative flex h-full w-full flex-col">
-				<div className="flex w-full items-center justify-between sm:justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
+				<div className="flex w-full items-stretch justify-between sm:justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
 					{Object.keys(stats).map((key, index) => (
 						<StatInfo key={index} title={key} number={stats[key]} />
 					))}
