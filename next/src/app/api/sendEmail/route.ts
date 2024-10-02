@@ -1,7 +1,7 @@
 import { addDoc, collection } from 'firebase/firestore'
 import { NextRequest, NextResponse } from 'next/server'
 import nodemailer from 'nodemailer'
-import { firestore } from '../../(root)/firebaseConfig'
+// import { firestore } from '../../(root)/firebaseConfig'
 
 export async function POST(req: NextRequest) {
 	try {
@@ -25,16 +25,16 @@ export async function POST(req: NextRequest) {
 
 		await transporter.sendMail(mailOptions)
 
-		await addDoc(collection(firestore, 'users'), {
-			email: email,
-			message: message,
-			name: `${fName} ${lName}`,
-			phone: phone,
-			timestamp: new Date().toISOString(),
-		})
+		// await addDoc(collection(firestore, 'users'), {
+		// 	email: email,
+		// 	message: message,
+		// 	name: `${fName} ${lName}`,
+		// 	phone: phone,
+		// 	timestamp: new Date().toISOString(),
+		// })
 
 		return NextResponse.json(
-			{ message: 'Email sent and data stored successfully', success: true },
+			{ message: 'Email sent successfully', success: true },
 			{ status: 200 },
 		)
 	} catch (err) {

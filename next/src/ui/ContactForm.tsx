@@ -56,7 +56,7 @@ const ContactForm = () => {
 				setLoading(false)
 
 				if (result.success) {
-					alert('Email sent and data stored successfully')
+					alert(result.message)
 				} else {
 					alert(`Error: ${result.message}`)
 				}
