@@ -3,7 +3,7 @@ import React from 'react'
 
 const page = () => {
 	return (
-		<div>
+		<div className="min-h-screen flex items-center justify-center w-full py-10 px-mobileSides xl:px-sides">
 			<iframe
 				data-hypotheekbond-tool="renteoverzicht-all-iframe"
 				data-auto-scrolling="enabled"

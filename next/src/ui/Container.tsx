@@ -8,7 +8,7 @@ export default function Container({
 	className?: string
 }) {
 	return (
-		<div className={cn('container mx-auto px-8 xl:px-5', className)}>
+		<div className={cn('container', className)}>
 			{children}
 		</div>
 	)

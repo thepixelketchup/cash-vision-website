@@ -38,8 +38,8 @@ export default function List({
 	}
 
 	return (
-		<Container className="my-10">
-			<div className="grid gap-10 md:grid-cols-2 lg:gap-10 xl:grid-cols-3">
+		<Container className="w-full my-10">
+			<div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-6 gap-y-10">
 				{filtered.map((post, index) => (
 					<PostPreview key={index} post={post} />
 				))}
