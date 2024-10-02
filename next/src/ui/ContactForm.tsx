@@ -10,7 +10,7 @@ const ContactForm = () => {
 	const fNameRef = useRef<HTMLInputElement>(null)
 	const lNameRef = useRef<HTMLInputElement>(null)
 	const phoneRef = useRef<HTMLInputElement>(null)
-	const [loading, setLoading] = useState<boolean>(false)
+	const [loading, setLoading] = useState<0|1|2>(0)
 
 	const contactFormFields = [
 		{ type: 'text', name: 'fName', placeholder: 'First Name', ref: fNameRef },
@@ -46,26 +46,25 @@ const ContactForm = () => {
 			const phone = phoneRef.current.value
 
 			try {
-				setLoading(true)
+				setLoading(1)
 				const response = await fetch('/api/sendEmail', {
 					method: 'POST',
 					headers: { 'Content-Type': 'application/json' },
 					body: JSON.stringify({ email, message, fName, lName, phone }),
 				})
-				const result = await response.json()
-				setLoading(false)
-
-				if (result.success) {
-					alert(result.message)
-				} else {
-					alert(`Error: ${result.message}`)
-				}
+				setLoading(2)
+				emailRef.current.value=""
+				messageRef.current.value=""
+				fNameRef.current.value=""
+				lNameRef.current.value=""
+				phoneRef.current.value=""
+				setTimeout(() => {
+					setLoading(0);
+				}, 1500);
 			} catch (error) {
-				setLoading(false)
+				setLoading(0)
 				console.error('Error sending email:', error)
 				alert('An error occurred while sending the email.')
-			} finally {
-				setLoading(false)
 			}
 		} else {
 			alert('Please fill in all fields.')
@@ -106,8 +105,12 @@ const ContactForm = () => {
 				<CustomButton
 					variants="primary"
 					type="submit"
-					text={loading ? 'Sending' : 'Send'}
-					className="w-1/2"
+					text={
+						loading === 0 ? "Send" :
+							loading === 1 ? "Sending" :
+								"Sent"
+					}
+					className={`w-1/2 ${loading===2 && 'bg-green-600'}`}
 				/>
 			</form>
 		</div>
