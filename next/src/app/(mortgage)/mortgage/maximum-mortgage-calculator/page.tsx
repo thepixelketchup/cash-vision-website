@@ -4,7 +4,7 @@ import logo from "@/assets/logo.webp"
 
 const page = () => {
 	return (
-		<div className="min-h-screen flex flex-col items-center w-full py-20 px-mobileSides xl:px-sides">
+		<div className="min-h-screen flex flex-col items-center w-full py-10 px-mobileSides xl:px-sides">
 			<Image src={logo} alt="cash vision" className="invert m-5"/>
 			<iframe
 				data-hypotheekbond-tool="renteoverzicht-all-iframe"

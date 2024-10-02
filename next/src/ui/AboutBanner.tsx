@@ -8,7 +8,7 @@ const AboutBanner = () => {
     return (
         <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides md:p-0">
             {/* Breadcrumbs at the top on all screen sizes */}
-            <div className="flex items-center gap-2 md:hidden pt-20">
+            <div className="flex items-center gap-2 md:hidden pt-8 pb-2">
                 <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
             </div>
                 <Image
@@ -43,7 +43,7 @@ const AboutBanner = () => {
             </div>
 
             {/* Date and title for mobile screens */}
-            <div className="flex w-full flex-col items-start space-y-2 md:hidden">
+            <div className="flex w-full flex-col items-start space-y-2 md:hidden pb-8">
                 <h1 className="w-full text-[24px] sm:text-[28px] md:text-[20px] font-semibold leading-snug text-darkBlue900">
                     It's not just about the numbers,<span className="text-brown500"> we know what your money needs</span>
                 </h1>
