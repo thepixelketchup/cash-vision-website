@@ -8,7 +8,7 @@ import Category from './Category'
 export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
 	return (
 		<Link
-			className="group block space-y-2"
+			className="w-full group block space-y-2"
 			href={processUrl(post, { base: false })}
 		>
 			<figure className="aspect-square overflow-hidden rounded-lg bg-ink/5">

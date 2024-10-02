@@ -19,7 +19,7 @@ export async function POST(req: NextRequest) {
 		const mailOptions = {
 			from: 'sparshshandilya123@gmail.com',
 			to: 'info@cash-vision.nl',
-			subject: 'Enquiry Mail for Cash Vision',
+			subject: `Enquiry Mail by ${fName} ${lName}`,
 			text: `Name: ${fName} ${lName}\nEmail: ${email}\nPhone: ${phone}\nMessage: ${message}`,
 		}
 
