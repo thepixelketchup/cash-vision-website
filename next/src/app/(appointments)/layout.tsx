@@ -26,7 +26,7 @@ const dm_sans = DM_Sans({
 
 export const metadata: Metadata = {
 	icons: {
-		icon: `https://fav.farm/🖤`,
+		icon: ['/favicon.png'],
 	},
 	title: 'Cash Vision',
 }
