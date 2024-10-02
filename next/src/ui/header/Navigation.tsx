@@ -2,11 +2,8 @@
 
 import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
-import { useEffect, useState } from 'react'
-import { AiOutlineMenu } from 'react-icons/ai'
-import { IoClose } from 'react-icons/io5'
+import {  useState } from 'react'
 import CustomButton from '../CustomButton'
-import LanguageSwitcher from '../LanguageSwitcher'
 
 export default function Menu() {
 	return (
