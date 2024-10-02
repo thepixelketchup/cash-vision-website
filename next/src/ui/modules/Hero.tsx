@@ -6,7 +6,7 @@ const Hero = () => {
 	return (
 		<section className="flex min-h-screen w-full flex-col items-center justify-center">
 			<div className="flex flex-col lg:flex-row w-full justify-center lg:gap-14 lg:justify-between">
-				<Image src={heroImg} alt="hero image" className="h-[60vh] -z-10 object-cover sm:h-[70vh] md:h-[100vh] w-full lg:w-2/5"/>
+				<Image src={heroImg} loading="eager" alt="hero image" className="h-[60vh] -z-10 object-cover sm:h-[70vh] md:h-[100vh] w-full lg:w-2/5"/>
 				<div className="flex py-10 sm:py-14 xl:h-[100vh] w-full lg:w-1/2 flex-col justify-center gap-4 text-darkBlue px-mobileSides lg:px-0">
 					<h1 className="text-[24px] xs:text-[28px] sm:text-[32px] xl:text-[42px] font-bold leading-[43px]">
 						Navigating Dutch{' '}
