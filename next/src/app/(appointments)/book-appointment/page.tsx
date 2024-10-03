@@ -14,21 +14,13 @@ export default function BookAppointment() {
 					</h1>
 				</div>
 				<div className="my-10 w-full bg-white sm:w-4/5 sm:shadow-all lg:mt-0 lg:w-2/5 xl:w-[35%] 2xl:w-[30%]">
-					<div
-						className="calendly-inline-widget"
-						data-url="https://calendly.com/developer-thepixelketchup/cash-vision?hide_event_type_details=1"
-						style={{
-							minWidth: '320px',
-							height: '700px',
-						}}
-					></div>
-					<Script
-						type="text/javascript"
-						src="https://assets.calendly.com/assets/external/widget.js"
-						async
-					></Script>
+					<div className="calendly-inline-widget"
+						 data-url="https://calendly.com/cash-vision/appointment?hide_event_type_details=1"
+						 style={{"minWidth":"320px","height":"700px"}}></div>
+					<Script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></Script>
 				</div>
 			</div>
 		</div>
 	)
 }
+
