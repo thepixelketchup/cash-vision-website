@@ -18,7 +18,7 @@ const BottomBanner = () => {
 						type="button"
 						text="Book an Appointment"
 						className="w-full sm:w-[300px] rounded-lg"
-						href="book-appointment"
+						href="/book-appointment"
 					/>
 				</div>
 				<Image
