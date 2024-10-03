@@ -10,15 +10,15 @@ const BottomBanner = () => {
 					<h1 className="text-center text-2xl font-bold md:text-3xl lg:text-left">
 						Want to get personal advice?
 					</h1>
-					<p className="w-full text-center text-base md:text-lg lg:text-left xl:w-[30rem]">
-						There are no charges applied to this call. Please <br />
+					<p className="w-full text-justify sm:text-center text-base md:text-lg lg:text-left xl:w-[30rem]">
+						There are no charges applied to this call. Please <br className="hidden sm:block" />
 						feel free to schedule it at your own convenience.
 					</p>
 					<CustomButton
 						type="button"
 						text="Book an Appointment"
-						className="w-full sm:w-[300px] rounded-lg"
-						href="book-appointment"
+						className="w-full text-sm sm:text-base sm:w-[300px] rounded-lg"
+						href="/book-appointment"
 					/>
 				</div>
 				<Image
