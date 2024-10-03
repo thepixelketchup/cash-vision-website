@@ -1,5 +1,5 @@
 import React from "react";
-import Image, { StaticImageData } from "next/image";
+import Image from "next/image";
 import radhika from "@/assets/radhika.jpg";
 import pankaj from "@/assets/pankaj.jpg";
 import { StaticImport } from "next/dist/shared/lib/get-img-props";
@@ -57,7 +57,7 @@ function TeamCard({
     description: string[];
 }) {
     return (
-        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[330px] lg:w-[410px] xl:w-[480px] md:min-h-[125vh] lg:min-h-[112vh] xl:min-h-[118vh] rounded-xl flex flex-col shadow-md bg-beige200">
+        <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[330px] lg:w-[410px] xl:w-[480px] md:min-h-[1050px] lg:min-h-[900px] xl:min-h-[870px] rounded-xl flex flex-col shadow-md bg-beige200">
             <div className="w-full min-h-[300px] md:min-h-[280px] xl:min-h-[300px] bg-gray-200 rounded-t-xl relative">
                 <Image
                     src={image}
@@ -67,12 +67,12 @@ function TeamCard({
                 />
             </div>
             <div className="w-full h-full flex flex-col pb-4 pt-2 px-4">
-                <h2 className="font-bold text-[20] sm:text-[24px] lg:text-[28px] xl:text-[32px]">
+                <h2 className="font-bold text-xl sm:text-2xl lg:text-3xl xl:text-4xl">
                     {name}
                 </h2>
                 <div className="w-full flex flex-col gap-1">
                     {description?.map((desc, index) => (
-                        <p key={index} className="font-medium text-[12px] sm:text-sm xl:text-base">
+                        <p key={index} className="font-medium text-base">
                             {desc}
                         </p>
                     ))}
