@@ -24,6 +24,8 @@ export default function TableOfContents({
 }
 
 function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
+
+
 	return (
 		<Link
 			href={blog.metadata.slug.current}
@@ -41,7 +43,7 @@ function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
 				</h3>
 				<Categories
 					className="rounded-sm bg-beige550 px-2 py-[3px] text-[12px] text-black"
-					categories={blog.categories}
+					categories={blog.categories.slice(0,2)}
 				/>
 			</div>
 		</Link>
