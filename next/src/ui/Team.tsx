@@ -58,7 +58,7 @@ function TeamCard({
 }) {
     return (
         <div className="w-full sm:w-[450px] min-h-[60vh] md:w-[330px] lg:w-[410px] xl:w-[480px] md:min-h-[1050px] lg:min-h-[900px] xl:min-h-[870px] rounded-xl flex flex-col shadow-md bg-beige200">
-            <div className="w-full min-h-[300px] md:min-h-[280px] xl:min-h-[300px] bg-gray-200 rounded-t-xl relative">
+            <div className="w-full min-h-[300px] md:min-h-[280px] xl:min-h-[300px] bg-gray-200 rounded-t-xl mb-2 relative">
                 <Image
                     src={image}
                     alt={name}
@@ -66,8 +66,8 @@ function TeamCard({
                     className="w-full h-full object-cover rounded-t-xl"
                 />
             </div>
-            <div className="w-full h-full flex flex-col pb-4 pt-2 px-4">
-                <h2 className="font-bold text-xl sm:text-2xl lg:text-3xl xl:text-4xl">
+            <div className="w-full h-full flex flex-col gap-2 pb-4 pt-2 px-4">
+                <h2 className="font-bold text-xl sm:text-[22px] lg:text-3xl xl:text-[34px]">
                     {name}
                 </h2>
                 <div className="w-full flex flex-col gap-1">
