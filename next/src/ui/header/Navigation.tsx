@@ -18,10 +18,11 @@ function DesktopNavigation() {
 	const { translations } = useLanguage()
 	return (
 		<>
-			<ul className="z-20 hidden list-none items-center justify-center gap-5 text-sm lg:flex xl:text-base">
+			<ul className="z-20 hidden list-none items-center justify-center gap-7 text-sm lg:flex xl:text-base">
 				{translations.headerMenu.map((link, index) => (
-					<li key={index}>
+					<li key={index} className="relative group">
 						<Link href={link.href}>{link.text}</Link>
+						<span className="absolute h-1 left-0 w-0 -bottom-1 rounded-full bg-brown500 transition-all duration-75 ease-in group-hover:w-full"></span>
 					</li>
 				))}
 				<CustomButton

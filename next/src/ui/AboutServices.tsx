@@ -26,7 +26,7 @@ export default function AboutServices() {
         <>
             <FeatureBanner />
             <div className="py-20 lg:py-32 w-full px-mobileSides xl:px-sides bg-beige500">
-                <div className="w-full flex flex-col lg:flex-row items-center justify-between gap-10">
+                <div className="w-full flex flex-col lg:flex-row items-start justify-between gap-10">
                     <div className="w-full lg:w-[500px] flex flex-col gap-3">
                         <h1 className="text-[24px] sm:text-[36px] md:text-[42px] font-bold">
                             Your Financial&nbsp;
