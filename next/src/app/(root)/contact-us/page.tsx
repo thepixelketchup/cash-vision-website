@@ -82,11 +82,11 @@ export default function Page() {
 				heading={translations.contactus.title}
 				subheading={translations.contactus.subtitle}
 			/>
-			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 px-mobileSides py-10 md:items-start lg:flex-row xl:px-sides">
+			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 px-mobileSides py-10 sm:items-start lg:flex-row xl:px-sides">
 				<div className="w-full xl:w-[40%]">
 					<ContactUsInfo />
 				</div>
-				<div className="m-10 w-full xl:m-0 xl:w-[40%]">
+				<div className="w-full xl:m-0 xl:w-[40%]">
 					<ContactForm />
 				</div>
 			</div>
@@ -97,7 +97,7 @@ export default function Page() {
 function ContactUsInfo() {
 	return (
 		<div>
-			<h1 className="pb-3 text-3xl font-medium text-darkBlue lg:text-5xl">
+			<h1 className="pb-3 font-medium text-darkBlue text-5xl">
 				Come visit us or call us
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
