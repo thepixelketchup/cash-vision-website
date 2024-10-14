@@ -26,7 +26,7 @@ export default async function Social({
 					case 'link':
 						return (
 							<CTA
-								className="py-1 pr-2 hover:!opacity-100 group-has-[a:hover]:opacity-50"
+								className="py-1 pr-2"
 								link={item}
 								key={key}
 							>
