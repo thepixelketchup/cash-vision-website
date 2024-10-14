@@ -1,8 +1,13 @@
+"use client"
+
 import Image from 'next/image'
 import bottomBanner from '../../../assets/blog_bottom_banner.png'
 import CustomButton from '@/ui/CustomButton'
 
 const BottomBanner = () => {
+	if (typeof window !== "undefined") {
+		console.log(window.innerWidth);
+	}
 	return (
 		<div className="mb-10 mt-10 flex h-auto w-full flex-col items-center justify-center px-mobileSides md:min-h-[30vh] xl:px-sides">
 			<div className="relative flex h-full w-full flex-col items-center justify-around rounded-lg bg-opacity-70 bg-banner-gradient-reversed p-6 shadow-all md:flex-row md:py-10 lg:px-16">
@@ -16,7 +21,7 @@ const BottomBanner = () => {
 					</p>
 					<CustomButton
 						type="button"
-						text="Book an Appointment"
+						text={window.innerWidth>400?"Book an Appointment":"Book Appointment"}
 						className="w-full text-sm sm:text-base sm:w-[300px] rounded-lg"
 						href="/book-appointment"
 					/>
