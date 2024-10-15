@@ -31,7 +31,7 @@ const servicesData: Record<string, ServicesDataType> = {
 		],
 	},
 	two: {
-		title: 'Tax Filling and Optimization',
+		title: 'Tax Filing and Optimization',
 		description:
 			'We handle all aspects of tax filing, ensuring you meet all deadlines and claim all eligible deductions.',
 		image: services2,
