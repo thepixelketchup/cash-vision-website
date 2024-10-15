@@ -18,7 +18,7 @@ const BottomBanner = () => {
 					</p>
 					<CustomButton
 						type="button"
-						text={window.innerWidth>400?"Book an Appointment":"Book Appointment"}
+						text={"Book an Appointment"}
 						className="w-full text-sm sm:text-base sm:w-[300px] rounded-lg"
 						href="/book-appointment"
 					/>
