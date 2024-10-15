@@ -5,10 +5,22 @@ export default function Category({
 	value?: Sanity.BlogCategory
 	label?: string
 }) {
+	function capitalizeFirstLetter(str:string):string{
+		return str.charAt(0).toUpperCase() + str.slice(1);
+	}
+	function splitNCapitalize(str:string, splitChar:string):string{
+		const newStrArr = str.split(splitChar)
+		let newStr = ""
+		newStrArr.forEach(str=>{
+			newStr+=capitalizeFirstLetter(str)+" "
+		})
+		return newStr
+	}
+	console.log(splitNCapitalize(label!, "-"))
 	return (
 		<div>
-			{`${label && label[0].toUpperCase()}${label && label.slice(1)}` ||
-				`${value?.title[0].toUpperCase()}${value?.title.slice(1)}`}
+			{`${label && splitNCapitalize(label!, "-")}` ||
+				`${splitNCapitalize(value?.title!, "-")}`}
 		</div>
 	)
 }
