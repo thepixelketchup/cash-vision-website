@@ -34,7 +34,7 @@ const CookieConsent = () => {
 	}
 
 	return (
-		<div className="fixed inset-0 z-[1000000000] w-full flex items-center justify-center bg-black bg-opacity-30">
+		<div className="fixed inset-0 z-[1000000000] w-full flex items-center justify-center bg-black bg-opacity-0">
 			<div className="fixed bottom-0 w-full flex flex-col sm:flex-row items-center justify-between gap-5 rounded bg-gray-100 py-3 shadow-xl">
 				<p className="px-2 sm:px-0 sm:pl-5 text-center text-sm xl:text-lg w-[90vw]">
 					This website uses cookies to improve user experience. By using our
