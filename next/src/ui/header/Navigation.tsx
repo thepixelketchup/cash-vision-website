@@ -2,7 +2,7 @@
 
 import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
-import {  useState } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import CustomButton from '../CustomButton'
 
 export default function Menu() {
@@ -43,8 +43,33 @@ function MobileNavigation() {
 	const [showLinks, setShowLinks] = useState<boolean>(false)
 	const [clicked, setClicked] = useState<boolean>(false)
 
+	// Ref to detect clicks outside the menu
+	const menuRef = useRef<HTMLDivElement>(null)
+
+	// Close the menu when clicking, scrolling, or dragging outside
+	useEffect(() => {
+		function handleInteraction(event: Event) {
+			if (menuRef.current && !menuRef.current.contains(event.target as Node)) {
+				setShowLinks(false)
+				setClicked(false)
+			}
+		}
+
+		// Add event listeners for clicks, touchstart, and scroll
+		document.addEventListener('mousedown', handleInteraction)
+		document.addEventListener('touchstart', handleInteraction)
+		document.addEventListener('scroll', handleInteraction)
+
+		// Cleanup the event listeners
+		return () => {
+			document.removeEventListener('mousedown', handleInteraction)
+			document.removeEventListener('touchstart', handleInteraction)
+			document.removeEventListener('scroll', handleInteraction)
+		}
+	}, [])
+
 	return (
-		<div className="z-20 flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
+		<div ref={menuRef} className="z-20 flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
 			<div>
 				{showLinks ? (
 					<>
@@ -95,7 +120,6 @@ function MobileNavigation() {
 					</button>
 				)}
 			</div>
-			{/*<LanguageSwitcher />*/}
 		</div>
 	)
 }
