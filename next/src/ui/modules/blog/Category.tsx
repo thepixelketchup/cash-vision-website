@@ -16,7 +16,6 @@ export default function Category({
 		})
 		return newStr
 	}
-	console.log(splitNCapitalize(label!, "-"))
 	return (
 		<div>
 			{`${label && splitNCapitalize(label!, "-")}` ||
