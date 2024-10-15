@@ -62,21 +62,21 @@ export default async function Footer({ className }: { className?: string }) {
 				<div className="flex w-full flex-col items-center justify-center px-mobileSides text-base text-lightGray xl:px-sides">
 					<hr className="h-[2px] w-full bg-[#ebeaed] opacity-50" />
 					<div className="flex w-full flex-col gap-3 sm:gap-0 items-center justify-between py-8 text-[12px] sm:flex-row md:text-[10px] md:text-sm lg:text-sm">
-						<div className="flex flex-col items-center justify-center">
-							<div className="flex gap-1 md:gap-0 lg:gap-2">
+						<div className="flex flex-col items-center justify-center md:text-[10px] lg:text-sm">
+							<div className="flex gap-1 md:gap-1 lg:gap-2">
 								&copy;{copyright ? <PortableText value={copyright} /> : title}
 								{new Date().getFullYear()}.
 							</div>
 							All rights reserved.
 						</div>
-						<div className="hidden items-center justify-center gap-3 text-[12px] text-darkBlue md:flex lg:gap-5 xl:text-sm">
+						<div className="hidden items-center justify-center gap-2 text-[12px] text-darkBlue md:flex lg:gap-5 xl:text-sm">
 							{footerLinks['Legalities'].map((link, index) => (
 								<Link key={index} href={link.href}>
 									{link.link}
 								</Link>
 							))}
 						</div>
-						<p className="flex flex-col items-center justify-center text-center">
+						<p className="flex flex-col items-center justify-center text-center md:text-[10px] lg:text-sm">
 							<Link href="https://www.thecuriousbunny.nl/" target="_blank">
 								Designed and Built by <br />
 								The Curious Bunny Studios

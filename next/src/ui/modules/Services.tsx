@@ -31,7 +31,7 @@ const servicesData: Record<string, ServicesDataType> = {
 		],
 	},
 	two: {
-		title: 'Tax Filling and Optimization',
+		title: 'Tax Filing and Optimization',
 		description:
 			'We handle all aspects of tax filing, ensuring you meet all deadlines and claim all eligible deductions.',
 		image: services2,
@@ -88,7 +88,7 @@ export function ServicesCard({
 	return (
 		<div
 			className={cn(
-				'flex w-full items-center justify-between rounded-lg bg-white px-10 py-10 shadow-lg sm:px-16 lg:px-32 lg:py-16',
+				'flex w-full items-center justify-between rounded-lg bg-white px-10 py-10 shadow-lg sm:px-16 lg:px-24 lg:py-16',
 				imagePos === 'left' && 'flex-row-reverse',
 			)}
 		>
@@ -119,7 +119,7 @@ export function ServicesCard({
 			<Image
 				src={image}
 				alt="title"
-				className="hidden aspect-auto w-[30%] lg:block"
+				className="hidden aspect-auto w-[40%] lg:block"
 			/>
 		</div>
 	)

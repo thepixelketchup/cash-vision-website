@@ -1,3 +1,5 @@
+"use client"
+
 import Image from 'next/image'
 import bottomBanner from '../../../assets/blog_bottom_banner.png'
 import CustomButton from '@/ui/CustomButton'
@@ -16,7 +18,7 @@ const BottomBanner = () => {
 					</p>
 					<CustomButton
 						type="button"
-						text="Book an Appointment"
+						text={window.innerWidth>400?"Book an Appointment":"Book Appointment"}
 						className="w-full text-sm sm:text-base sm:w-[300px] rounded-lg"
 						href="/book-appointment"
 					/>

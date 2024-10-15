@@ -13,7 +13,7 @@ const stats: Record<string, string> = {
 
 const Stats = () => {
 	return (
-		<section className="min-h-screen w-full">
+		<section className="min-h-screen w-full pb-10">
 			<div className="relative flex h-full w-full flex-col">
 				<div className="flex w-full items-stretch justify-between sm:justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
 					{Object.keys(stats).map((key, index) => (
@@ -73,14 +73,14 @@ export default Stats
 
 function StatInfo({ title, number }: { title: string; number: string }) {
 	return (
-		<div className="relative flex flex-col justify-between text-white">
-			<span className="inline mb-[10px] text-[14px] sm:text-[24px] leading-4 sm:leading-none px-1">{title}</span>
+		<div className={cn("relative flex flex-col justify-between text-white", number.includes("+") && "left-2.5 sm:left-0")}>
+			<span className="inline mb-[10px] text-[14px] sm:text-[24px] leading-4 sm:leading-none pr-1 sm:pr-6">{title}</span>
 			<h4 className="text-[32px] sm:text-[56px] md:text-[72px] xl:text-[96px] font-bold leading-none">{number}</h4>
 			<div
 				className={cn(
 					'absolute -bottom-1 md:bottom-0 left-[25px] sm:left-[35px] md:left-[50px] xl:left-[60px] right-0 h-1 sm:h-1.5 md:h-2 rounded-full bg-[#E18F71]',
-					!number.includes(".") && "right-9 left-[13px] sm:right-10 sm:left-[24px] md:right-4 md:left-[28px] lg:left-[30px] xl:left-[40px]",
-					number.includes("+") && "right-[80px] sm:right-[120px] md:right-20 xl:right-5"
+					!number.includes(".") && "right-9 left-[13px] sm:right-[70px] sm:left-[24px] md:right-10 md:left-[28px] lg:left-[30px] xl:left-[40px]",
+					number.includes("+") && "right-[80px] sm:right-[145px] md:right-[105px] xl:right-12"
 				)}
 			></div>
 		</div>
