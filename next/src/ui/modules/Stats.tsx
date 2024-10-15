@@ -13,7 +13,7 @@ const stats: Record<string, string> = {
 
 const Stats = () => {
 	return (
-		<section className="min-h-screen w-full">
+		<section className="min-h-screen w-full pb-10">
 			<div className="relative flex h-full w-full flex-col">
 				<div className="flex w-full items-stretch justify-between sm:justify-around bg-brown500 px-mobileSides py-10 xl:px-sides">
 					{Object.keys(stats).map((key, index) => (
