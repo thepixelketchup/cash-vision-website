@@ -44,9 +44,24 @@ function PreviewCategories({
 		<ul className="flex flex-wrap gap-2">
 			{categories.map((category, key) => (
 				<li key={key} className={cn('text-md flex text-black', customStyling)}>
-					<Category value={category} label={category.title} />
+					<PreviewCategory value={category} label={category.title} />
 				</li>
 			))}
 		</ul>
+	)
+}
+
+function PreviewCategory({
+									 value,
+									 label,
+								 }: {
+	value?: Sanity.BlogCategory
+	label?: string
+}) {
+	return (
+		<div>
+			{`${label && label[0].toUpperCase() + label.slice(1)}` ||
+				`${value?.title && value?.title[0] + value?.title.slice(1)}`}
+		</div>
 	)
 }
