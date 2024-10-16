@@ -29,7 +29,7 @@ const Services = ({ category }: { category: 'tax' | 'mortgage' }) => {
 	return (
 		<div className="flex min-h-screen w-full flex-col gap-20 bg-beige500 px-mobileSides py-20 xl:px-sides">
 			<div className="flex flex-col xl:flex-row items-center gap-8 justify-between text-darkBlue">
-				<div className="w-full flex flex-col items-center xl:w-[20%]">
+				<div className="w-full flex flex-col items-center xl:w-[30%]">
 					<h1 className="text-[28px] sm:text-[42px] font-bold">How can we help you?</h1>
 					<p className="text-md sm:text-xl font-medium">
 						Just tell us what your situation is and leave the rest to Cash
