@@ -36,7 +36,7 @@ const Features = ({ title }: FeaturesProps) => {
 	return (
 		<div className="flex min-h-[60vh] w-full flex-col items-center gap-8 px-mobileSides py-20 xl:px-sides">
 			{title && (
-				<h1 className="flex flex-col text-center text-[24px] sm:text-[32px] lg:text-[42px] font-bold text-darkBlue">
+				<h1 className="flex flex-col text-center text-[22px] sm:text-[32px] lg:text-[42px] font-bold text-darkBlue">
 					{title?.split(':')[0]}:<br />
 					<span className="text-center text-brown500">
 						{title?.split(':')[1]}
