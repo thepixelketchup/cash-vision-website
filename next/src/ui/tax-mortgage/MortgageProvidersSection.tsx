@@ -35,7 +35,7 @@ const MortgageProvidersSection = ({
 	return (
 		<div className={cn("relative flex flex-col items-center lg:items-start w-full gap-12 justify-between px-mobileSides pt-20 pb-28 lg:py-20 xl:px-sides", category==="mortgage" && 'lg:flex-row')}>
 			<div className={cn("flex items-center w-full flex-col", category==="mortgage" && 'sm:items-start lg:w-[45%]')}>
-				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
+				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center font-bold leading-snug text-darkBlue">
 					{title}
 				</h1>
 				{category==="mortgage" &&<><p className="text-base sm:text-xl font-medium">{desc}</p>
