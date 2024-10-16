@@ -48,13 +48,11 @@ const FAQAccordion: React.FC<FAQAccordionProps> = ({ category }) => {
 								onClick={() => handleToggle(itemIndex)}
 							>
 								<div className="flex w-full items-center justify-between">
-									<span className="font-medium text-gray-700">
-										{item.heading}
-									</span>
+									<p className="font-medium text-gray-700">{item.heading}</p>
 									{isOpen ? (
-										<IoChevronUp className="h-5 w-5 text-gray-500" />
+										<IoChevronUp className="h-5 w-5 text-gray-500 flex-shrink-0"/>
 									) : (
-										<IoChevronDownOutline className="h-5 w-5 text-gray-500" />
+										<IoChevronDownOutline className="h-5 w-5 text-gray-500 flex-shrink-0"/>
 									)}
 								</div>
 								<div
