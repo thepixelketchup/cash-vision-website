@@ -33,7 +33,7 @@ const MortgageProvidersSection = ({
 	category:"tax" | "mortgage"
 }) => {
 	return (
-		<div className={cn("relative flex flex-col items-center lg:items-start w-full gap-24 justify-between px-mobileSides py-20 xl:px-sides", category==="mortgage" && 'lg:flex-row')}>
+		<div className={cn("relative flex flex-col items-center lg:items-start w-full gap-12 justify-between px-mobileSides pt-20 pb-28 lg:py-20 xl:px-sides", category==="mortgage" && 'lg:flex-row')}>
 			<div className={cn("flex items-center w-full flex-col", category==="mortgage" && 'sm:items-start lg:w-[45%]')}>
 				<h1 className="text-[24px] sm:text-[28px] md:text-[36px] xl:text-[42px] text-center sm:text-left font-bold leading-snug text-darkBlue">
 					{title}
@@ -47,12 +47,15 @@ const MortgageProvidersSection = ({
 				/></>}
 			</div>
 			{category==="tax" && <div className="self-center grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 sm:gap-4 lg:gap-8">{mortgageImages[category].map((img, index)=><Block category="tax" key={index} image={img} className="w-72 h-72 sm:w-52 sm:h-52 md:w-48 md:h-48 lg:w-60 lg:h-60"/>)}</div>}
-			{category==="mortgage" && <StarPatternDivs category={category} />}
-			{category==="mortgage" && <CustomButton
+			{category==="mortgage" && <>
+				<div className="lg:block hidden"><StarPatternDivs category={category}/></div>
+				<div className="block lg:hidden"><SmallScreenMortgageProviderPattern category={category}/></div>
+			</>}
+			{category === "mortgage" && <CustomButton
 				type="button"
 				text="All mortgage providers"
 				href="/mortgage/providers"
-				className="absolute bottom-14 mt-8 w-[220px] text-[14px] md:w-[250px] flex lg:hidden"
+				className="absolute bottom-8 mt-8 w-[220px] text-[14px] md:w-[250px] flex lg:hidden"
 			/>}
 		</div>
 	)
@@ -62,7 +65,7 @@ export default MortgageProvidersSection
 
 function StarPatternDivs({category}:{category:"tax"|"mortgage"}) {
 	return (
-		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5 rotate-[225deg] lg:rotate-0">
+		<div className="flex flex-col items-end justify-center gap-2 sm:gap-5">
 			<div className="gap-2 sm:gap-5 inline-flex">
 				<Block category="mortgage" image={mortgageImages[category][0]}/>
 				<Block category="mortgage" image={mortgageImages[category][1]}/>
@@ -90,8 +93,14 @@ function Block({image, className, category}: { image: string | StaticImport, cla
 			<Image
 				src={image}
 				alt="bank-images"
-				className={cn("h-full w-full object-contain lg:rotate-0", category==="mortgage" && 'rotate-[-225deg]')}
+				className="h-full w-full object-contain lg:rotate-0"
 			/>
 		</div>
 	)
+}
+
+function SmallScreenMortgageProviderPattern({category}:{category:"tax"|"mortgage"}){
+	return <div className="w-full flex flex-wrap items-center justify-center gap-4 md:gap-10">
+		{mortgageImages[category].map((image, index)=><Block key={index} category={category} image={image} />)}
+	</div>
 }
