@@ -8,7 +8,7 @@ export default function Container({
 	className?: string
 }) {
 	return (
-		<div className={cn('container', className)}>
+		<div className={cn('w-full', className)}>
 			{children}
 		</div>
 	)
