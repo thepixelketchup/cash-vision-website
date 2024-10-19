@@ -1,15 +1,28 @@
-import Link from 'next/link'
+"use client"
+
 import processUrl from '@/lib/processUrl'
 import Img from '@/ui/Img'
 import Date from '@/ui/Date'
 import { cn } from '@/lib/utils'
-import Category from './Category'
+import {useRouter} from 'next/navigation'
+import {useEffect} from "react";
 
-export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
+export default function PostPreview({ post, pathname }: { post: Sanity.BlogPost, pathname:string }) {
+	const router = useRouter();
+
+	useEffect(()=>{
+		window.localStorage.setItem("pathname", pathname)
+	},[])
+
+	function handleNavigation(){
+		router.push(processUrl(post, { base: false }))
+		window.localStorage.setItem("pathname", pathname)
+	}
+
 	return (
-		<Link
-			className="w-full group block space-y-2"
-			href={processUrl(post, { base: false })}
+		<div
+			className="w-full group block space-y-2 cursor-pointer"
+			onClick={()=>handleNavigation()}
 		>
 			<figure className="aspect-square overflow-hidden rounded-lg bg-ink/5">
 				<Img
@@ -23,7 +36,7 @@ export default function PostPreview({ post }: { post: Sanity.BlogPost }) {
 			<div className="flex flex-wrap gap-x-4">
 				<Date value={post.publishDate} />
 			</div>
-		</Link>
+		</div>
 	)
 }
 

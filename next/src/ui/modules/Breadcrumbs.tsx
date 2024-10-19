@@ -1,10 +1,14 @@
+"use client";
+
 import { cn } from '@/lib/utils'
-import { Fragment } from 'react'
+import {Fragment, useEffect, useState} from 'react'
 import CTA from '@/ui/CTA'
 import { stegaClean } from '@sanity/client/stega'
 import { CgChevronRight } from 'react-icons/cg'
+import Link from "next/link";
+import {splitNCapitalize} from "@/ui/modules/blog/Category";
 
-export default async function Breadcrumbs({
+export default function Breadcrumbs({
 	crumbs,
 	currentPage,
 	className,
@@ -13,6 +17,20 @@ export default async function Breadcrumbs({
 	currentPage: Sanity.Page | Sanity.BlogPost
 	className: string
 }>) {
+
+	const [blogLink, setBlogLink] = useState<string>("Blogs");
+	const [link, setLink] = useState<string>("");
+
+	function handleBlogPageName(){
+		const linkName:string | null = window.localStorage.getItem("pathname")
+		setLink(linkName!)
+		setBlogLink(linkName!.slice(1));
+	}
+
+	useEffect(()=>{
+		handleBlogPageName()
+	},[])
+
 	return (
 		<nav className={cn('w-full py-4 text-left text-sm', className)}>
 			<ol
@@ -20,19 +38,9 @@ export default async function Breadcrumbs({
 				itemScope
 				itemType="https://schema.org/BreadcrumbList"
 			>
-				{crumbs?.map((crumb, key) => (
-					<Fragment key={key}>
-						<Crumb link={crumb} position={key + 1} />
-
-						<li className="font-bold" role="presentation">
-							<CgChevronRight />
-						</li>
-					</Fragment>
-				))}
-
-				<Crumb position={(crumbs?.length || 0) + 2}>
-					{currentPage?.title || currentPage?.metadata.title}
-				</Crumb>
+				<Link href="/" className="hover:underline font-medium">Cash Vision</Link>
+				<CgChevronRight/>
+				<Link href={link} className="hover:underline font-medium">{splitNCapitalize(blogLink,"-")}</Link>
 			</ol>
 		</nav>
 	)
