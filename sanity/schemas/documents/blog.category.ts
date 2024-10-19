@@ -1,5 +1,5 @@
-import { defineField, defineType } from 'sanity'
 import { VscTag } from 'react-icons/vsc'
+import { defineField, defineType } from 'sanity'
 
 export default defineType({
 	name: 'blog.category',
@@ -9,6 +9,10 @@ export default defineType({
 	fields: [
 		defineField({
 			name: 'title',
+			type: 'string',
+		}),
+		defineField({
+			name: 'title_dutch',
 			type: 'string',
 		}),
 	],
