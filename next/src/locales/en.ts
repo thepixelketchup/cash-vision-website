@@ -198,6 +198,29 @@ const en = {
 				},
 			],
 		},
+		services:{
+			title:"How can we help you?",
+			description:"Just tell us what your situation is and leave the rest to Cash Vision.",
+			buttons:[
+				{ text: 'Change on Wet DBA', href: '/blog/wet-dba-what-it-means-for-freelancers-and-clients-in-the-netherlands' },
+				{ text: 'DGA Salary', href: '/blog/dga-salary-current-norm-and-changes-in-2025' },
+				{ text: 'Tax deductible costs', href: '/blog/tax-deductible-costs-after-purchasing-a-home-in-the-netherlands' },
+				{ text: 'Tax Filing', href: '/blog/filing-tax-returns-in-the-netherlands' },
+				{ text: 'Transfer tax on purchasing home', href: '/blog/transfer-tax-on-purchasing-your-own-home-in-the-netherlands' },
+				{ text: 'Understanding VAT period', href: '/blog/understanding-the-vat-period-after-starting-a-business' },
+			],
+			cardData:{
+				cardTitle:`Are you still lost?<br/>Let us help you`,
+				cardDesc:`Navigating the tax process can be overwhelming, but we're here to guide you every step of the way.`,
+				image:services1,
+				buttons: [
+					{
+						text: 'Book Appointment',
+						href: '/book-appointment',
+					}
+				]
+			}
+		},
 		mortgageProviders:{
 			title:"Comprehensive Tax Solutions Tailored for You"
 		},

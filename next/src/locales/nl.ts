@@ -198,11 +198,34 @@ const nl = {
 				},
 			],
 		},
+		services:{
+			title:"Hoe kunnen wij u helpen?",
+			description:"Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.",
+			buttons:[
+				{ text: 'Wijziging in Wet DBA', href: '/blog/wet-dba-what-it-means-for-freelancers-and-clients-in-the-netherlands' },
+				{ text: 'DGA-salaris', href: '/blog/dga-salary-current-norm-and-changes-in-2025' },
+				{ text: 'Belastingaftrekbare kosten', href: '/blog/tax-deductible-costs-after-purchasing-a-home-in-the-netherlands' },
+				{ text: 'Belastingaangifte', href: '/blog/filing-tax-returns-in-the-netherlands' },
+				{ text: 'Overdrachtsbelasting bij het kopen van een huis', href: '/blog/transfer-tax-on-purchasing-your-own-home-in-the-netherlands' },
+				{ text: 'De btw-periode begrijpen', href: '/blog/understanding-the-vat-period-after-starting-a-business' },
+			],
+			cardData:{
+				cardTitle:`Nog steeds verdwaald?<br/>Laat ons u helpen`,
+				cardDesc:`Navigeren door het belastingproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
+				image:services1,
+				buttons: [
+					{
+						text: 'Maak een afspraak',
+						href: '/book-appointment',
+					}
+				]
+			}
+		},
 		mortgageProviders: {
 			title:"Uitgebreide belastingoplossingen op maat voor u"
 		},
 		resources:{
-			title:"Resources",
+			title:"Bronnen",
 			cta:"Bekijk alles",
 			blogs:[
 				{

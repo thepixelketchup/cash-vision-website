@@ -213,3 +213,14 @@ type FAQDataType = {
 	heading:string
 	desc:string
 }
+
+export type TaxServicesComponentType = {
+	title:string
+	category:"tax" | "mortgage"
+	description:string
+	buttons:{
+		text:string
+		href:string
+	}[]
+	cardData:CardDataType
+}

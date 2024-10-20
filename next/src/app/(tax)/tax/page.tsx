@@ -27,7 +27,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features title={translations.tax.features.title} featuresData={translations.tax.features.featureCards} />
-			<Services category="tax" />
+			<Services category="tax" title={translations.tax.services.title} description={translations.tax.services.description} buttons={translations.tax.services.buttons} cardData={translations.tax.services.cardData} />
 			<MortgageProvidersSection
 				title={translations.tax.mortgageProviders.title}
 				category="tax"
