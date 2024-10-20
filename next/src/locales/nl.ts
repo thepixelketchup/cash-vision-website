@@ -4,6 +4,7 @@ import {IoShieldCheckmark} from "react-icons/io5";
 import {FaBriefcase} from "react-icons/fa6";
 import {TfiTarget} from "react-icons/tfi";
 import {LuMessageSquare} from "react-icons/lu";
+import user from '@/assets/user.png'
 
 const nl = {
 	headerMenu: [
@@ -116,7 +117,44 @@ const nl = {
 				},
 			],
 			cta: "Praat met ons!"
+		},
+		testimonials:{
+			title:"Wat onze klanten van ons vinden",
+			description:"Cash Vision levert deskundig financieel advies en biedt gepersonaliseerde oplossingen om klanten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u te begeleiden bij elke stap van uw financiële reis.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'Radhika en het team van Cash Vision waren enorm behulpzaam bij onze pogingen om een huis te kopen en gaven uitstekend en tijdig hypotheekadvies. Ik zou hen zeker aanraden als je op zoek bent naar een eigen woning. Van rentetarieven tot soepele communicatie met de bank en notaris, je kunt op hen rekenen.',
+					name: 'Proma Nautiyal',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'Ik heb mijn aangifte inkomstenbelasting gedaan met de hulp van Cash Vision en ik zal hun service zeker aanbevelen. Ze waren geduldig genoeg om al mijn vragen te beantwoorden en gaven ook suggesties om mij te helpen belasting te besparen.',
+					name: 'Laxmikanth',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'Ik had de beste ervaring met Cash Vision voor hypotheekadvies. Cash Vision was een grote hulp bij het beantwoorden van zelfs de kleinste vragen en was altijd bereikbaar. Mijn leenproces verliep zeer soepel dankzij Cash Vision. Ik zou Cash Vision zeker aanbevelen voor hypotheekdiensten.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Pankaj, Cash Vision is de beste belastingadviseur die je in Nederland zult tegenkomen. Hij is enorm deskundig en biedt diepgaande inzichten in hoe je complexe zaken kunt aanpakken. Zeer kalm en zal geduldig naar je luisteren en je vragen oplossen. Sterk aanbevolen. Het was geweldig om met hem samen te werken voor het indienen van mijn jaarlijkse aangifte voor mijn eenmanszaak.',
+					name: 'Rahul Kandoi',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'Het was een zeer goede ervaring om contact te leggen met de medewerkers van Cash Vision voor het indienen van belastingaangiften voor mezelf en mijn partner. Ze legden alle benodigde informatie in detail uit en beantwoordden alle vragen en twijfels. Bedankt, Cash Vision.',
+					name: 'Praveen gk',
+					image: user,
+				},
+			]
 		}
+
 
 	},
 

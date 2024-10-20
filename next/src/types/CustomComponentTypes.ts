@@ -172,3 +172,18 @@ type FeaturesCardType = {
 	description:string
 	Icon:IconType
 }
+
+//Testimonials Component
+export type TestimonialsComponentType = {
+	title:string
+	description:string
+	category:"about" | "tax" | "mortgage"
+	testimonialData:TestimonialsDataType[]
+}
+
+export type TestimonialsDataType = {
+	id:number
+	text:string
+	name:string
+	image:StaticImageData
+}

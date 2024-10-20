@@ -6,6 +6,7 @@ import Image from 'next/image'
 import { useState } from 'react'
 import { FaQuoteLeft } from 'react-icons/fa6'
 import { FiArrowLeftCircle, FiArrowRightCircle } from 'react-icons/fi'
+import {TestimonialsDataType} from "@/types/CustomComponentTypes";
 
 const Testimonials = () => {
 	return (
@@ -140,23 +141,25 @@ export function TestimonialSlider({
 	type = 'quote',
 	testImage,
 	category,
+	testimonialData
 }: {
 	className?: string
 	type?: 'quote' | 'no-quote'
 	testImage?: string | StaticImport
-	category:'tax' | 'about' | 'mortgage'
+	category?:'tax' | 'about' | 'mortgage'
+	testimonialData?:TestimonialsDataType[]
 }) {
 	const [currentIndex, setCurrentIndex] = useState(0)
 
 	const nextSlide = () => {
 		setCurrentIndex((prevIndex) =>
-			prevIndex === testimonials[category].length - 1 ? 0 : prevIndex + 1,
+			prevIndex === testimonialData!.length - 1 ? 0 : prevIndex + 1,
 		)
 	}
 
 	const prevSlide = () => {
 		setCurrentIndex((prevIndex) =>
-			prevIndex === 0 ? testimonials[category].length - 1 : prevIndex - 1,
+			prevIndex === 0 ? testimonialData!.length - 1 : prevIndex - 1,
 		)
 	}
 
@@ -176,7 +179,7 @@ export function TestimonialSlider({
 					className="flex h-full w-full transition-transform duration-500 ease-in-out"
 					style={{ transform: `translateX(-${currentIndex * 100}%)` }}
 				>
-					{testimonials[category].map((testimonial, _) => (
+					{testimonialData!.map((testimonial, _) => (
 						<div
 							key={testimonial.id}
 							className="flex w-full flex-shrink-0 items-center justify-center gap-10"

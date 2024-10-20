@@ -4,6 +4,7 @@ import {IoShieldCheckmark} from "react-icons/io5";
 import {FaBriefcase} from "react-icons/fa6";
 import {TfiTarget} from "react-icons/tfi";
 import {LuMessageSquare} from "react-icons/lu";
+import user from "@/assets/user.png";
 
 const en = {
 	headerMenu: [
@@ -116,6 +117,42 @@ const en = {
 				},
 			],
 			cta:"Talk to us!"
+		},
+		testimonials:{
+			title:"What our clients think of us",
+			description:"Cash Vision delivers expert financial advice, offering personalized solutions to help clients achieve their goals. Trust their experience to guide you through every step of your financial journey.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'Radhika and the Cash Vision team were super helpful with our house buying efforts and provided excellent and timely mortgage advice. I would recommend them if you\'re looking to get your own place. Right from interest rates to smooth banking and notary communication, you can count on them.',
+					name: 'Proma Nautiyal',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'I have filed my income tax return with the help of Cash Vision and I will definitely recommend their service. They were patient enough to answer all my questions and also provided suggestions to help me save tax.',
+					name: 'Laxmikanth',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'I had the best experience with Cash Vision for mortgage advice. Cash Vision was a great help with answering all the silliest questions and was reachable anytime. My loan process was very smooth because of Cash Vision. I would definitely recommend Cash Vision for mortgage services.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Pankaj, Cash Vision is the best tax advisor you may ever come across in the Netherlands. He is extremely knowledgeable and provides deep insights on how to handle complex matters. Very calm and will patiently listen and solve your queries. Strongly recommended. Loved working with him for filing my one-man company annual return.',
+					name: 'Rahul Kandoi',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'It was a very good experience to connect with Cash Vision employees to file tax returns for myself and my partner. They explained in detail all the required information and answered all questions and doubts. Thanks, Cash Vision.',
+					name: 'Praveen gk',
+					image: user,
+				},
+			]
 		}
 	},
 	faq: {

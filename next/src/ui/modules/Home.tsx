@@ -18,7 +18,7 @@ export default function Home() {
 			<Stats stats={translations.home.stats.numbers} title={translations.home.stats.title} description={translations.home.stats.description} buttons={translations.home.stats.buttons} />
 			<Services title={translations.home.services.title} cardData={translations.home.services.cardData} />
 			<Features desc1={translations.home.features.desc1} desc2={translations.home.features.desc2} featureCards={translations.home.features.featureCards} cta={translations.home.features.cta} />
-			<Testimonials category="about" />
+			<Testimonials category="about" title={translations.home.testimonials.title} description={translations.home.testimonials.description} testimonialData={translations.home.testimonials.testimonialsData} />
 			<BottomBanner />
 		</>
 	)
