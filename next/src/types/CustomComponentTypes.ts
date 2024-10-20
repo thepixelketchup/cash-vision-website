@@ -118,3 +118,12 @@ export type FAQData = {
 export type FAQAccordionProps = {
 	category: 'all' | 'tax' | 'mortgage'
 }
+
+// Hero Component
+export type HeroPropTypes={
+	title:string
+	subtitle:string
+	description:string
+	cta:string
+	features:string[]
+}

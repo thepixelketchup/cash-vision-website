@@ -22,6 +22,15 @@ const en = {
 		},
 	],
 	headerCTA: 'Book An Appointment',
+	home:{
+		hero:{
+			title:`Navigating Dutch <span class="text-brown500">Taxes <br class="lg:block hidden" /> and Mortgages?</span>`,
+			subtitle:'"We\'re Your Indian Advisors"',
+			description:`Seamless Tax Filling and Mortgage Solutions <br class="lg:block hidden" />by Indian Experts`,
+			cta:"Get Started Now!",
+			features:["Reliable", "Personal", "Friendly"]
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:

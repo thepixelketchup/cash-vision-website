@@ -22,6 +22,16 @@ const nl = {
 		},
 	],
 	headerCTA: 'Maak Een Afspraak',
+	home:{
+		hero:{
+			title:`Navigeren door Nederlandse <span class="text-brown500">Belastingen en <br class="lg:block hidden" />Hypotheken?</span>`,
+			subtitle:'"Wij zijn uw Indiase adviseurs"',
+			description:`Naadloze belastingaangifte en hypotheekoplossingen <br class="lg:block hidden" />door Indiase experts`,
+			cta:"Begin nu!",
+			features:["Betrouwbaar", "Persoonlijk", "Vriendelijk"]
+		}
+	},
+
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:

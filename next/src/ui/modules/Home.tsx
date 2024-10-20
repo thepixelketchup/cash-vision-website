@@ -1,14 +1,20 @@
+"use client"
+
 import BottomBanner from './blog/BottomBanner'
 import Features from './Features'
 import Hero from './Hero'
 import Services from './Services'
 import Stats from './Stats'
 import Testimonials from '@/ui/tax-mortgage/Testimonials'
+import {useLanguage} from "@/context/LanguageContext";
 
 export default function Home() {
+
+	const {translations} = useLanguage()
+
 	return (
 		<>
-			<Hero />
+			<Hero title={translations.home.hero.title} subtitle={translations.home.hero.subtitle} description={translations.home.hero.description} cta={translations.home.hero.cta} features={translations.home.hero.features} />
 			<Stats />
 			<Services />
 			<Features />
