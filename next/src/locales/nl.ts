@@ -30,6 +30,11 @@ const nl = {
 		},
 	],
 	headerCTA: 'Maak Een Afspraak',
+	bottomBanner:{
+		title:"Wilt u persoonlijk advies krijgen?",
+		description:`Er zijn geen kosten verbonden aan dit gesprek. U kunt <br class="hidden sm:block" /> gerust een afspraak inplannen op een moment dat u uitkomt.`,
+		cta:"Maak een afspraak"
+	},
 	home:{
 		hero:{
 			title:`Navigeren door Nederlandse <span class="text-brown500">Belastingen en <br class="lg:block hidden" />Hypotheken?</span>`,

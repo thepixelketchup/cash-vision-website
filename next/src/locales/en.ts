@@ -30,6 +30,11 @@ const en = {
 		},
 	],
 	headerCTA: 'Book An Appointment',
+	bottomBanner:{
+		title:"Want to get personal advice?",
+		description:`There are no charges applied to this call. Please <br class="hidden sm:block" /> feel free to schedule it at your own convenience.`,
+		cta:"Book an Appointment"
+	},
 	home:{
 		hero:{
 			title:`Navigating Dutch <span class="text-brown500">Taxes <br class="lg:block hidden" /> and Mortgages?</span>`,
