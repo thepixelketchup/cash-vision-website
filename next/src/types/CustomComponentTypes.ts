@@ -158,3 +158,17 @@ type CardDataType = {
 		href: string;
 	}[];
 };
+
+//Features Component
+export type FeaturesComponentType = {
+	desc1:string
+	desc2:string
+	featureCards:FeaturesCardType[]
+	cta:string
+}
+
+type FeaturesCardType = {
+	title:string
+	description:string
+	Icon:IconType
+}

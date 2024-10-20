@@ -1,5 +1,9 @@
 import services1 from '@/assets/services1.png'
 import services2 from '@/assets/services2.png'
+import {IoShieldCheckmark} from "react-icons/io5";
+import {FaBriefcase} from "react-icons/fa6";
+import {TfiTarget} from "react-icons/tfi";
+import {LuMessageSquare} from "react-icons/lu";
 
 const en = {
 	headerMenu: [
@@ -81,6 +85,37 @@ const en = {
 					]
 				}
 			}
+		},
+		features:{
+			desc1:"Simplify your financial life in the Netherlands with our expert tax and mortgage services. Our team of Indian professionals is well-versed in Dutch regulations and committed to finding the most suitable solutions for you. From tax filing and optimization to securing the best mortgage deal, we've got you covered.",
+			desc2:"Contact us today for a free consultation and take the first step towards financial freedom.",
+			featureCards:[
+				{
+					title: 'Experienced Indian Professional',
+					description:
+						'We understand the unique needs of Indian expats in the Netherlands.',
+					Icon: IoShieldCheckmark,
+				},
+				{
+					title: 'Deep Knowledge of Dutch Regulations',
+					description:
+						'We stay up-to-date on the latest Dutch tax and mortgage laws to ensure you receive the most accurate advice.',
+					Icon: FaBriefcase,
+				},
+				{
+					title: 'Focus on What Matters',
+					description:
+						'Let us handle your finances so you can focus on building your life in the Netherlands.',
+					Icon: TfiTarget,
+				},
+				{
+					title: 'Transparent Communication',
+					description:
+						'We keep you informed and discuss details in every step. Our team is fluent in both Hindi and Dutch',
+					Icon: LuMessageSquare,
+				},
+			],
+			cta:"Talk to us!"
 		}
 	},
 	faq: {

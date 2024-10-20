@@ -1,5 +1,9 @@
 import services1 from '@/assets/services1.png'
 import services2 from '@/assets/services2.png'
+import {IoShieldCheckmark} from "react-icons/io5";
+import {FaBriefcase} from "react-icons/fa6";
+import {TfiTarget} from "react-icons/tfi";
+import {LuMessageSquare} from "react-icons/lu";
 
 const nl = {
 	headerMenu: [
@@ -81,7 +85,39 @@ const nl = {
 					]
 				}
 			}
+		},
+		features:{
+			desc1:"Vereenvoudig uw financiële leven in Nederland met onze deskundige belasting- en hypotheekdiensten. Ons team van Indiase professionals is goed op de hoogte van de Nederlandse regelgeving en zet zich in om de meest geschikte oplossingen voor u te vinden. Van belastingaangifte en optimalisatie tot het verkrijgen van de beste hypotheekdeal, wij staan voor u klaar.",
+			desc2:"Neem vandaag nog contact met ons op voor een gratis consult en zet de eerste stap naar financiële vrijheid.",
+			featureCards:[
+				{
+					title: 'Ervaren Indiase Professionals',
+					description:
+						'Wij begrijpen de unieke behoeften van Indiase expats in Nederland.',
+					Icon: IoShieldCheckmark,
+				},
+				{
+					title: 'Diepgaande Kennis van Nederlandse Regelgeving',
+					description:
+						'Wij blijven op de hoogte van de nieuwste Nederlandse belasting- en hypotheekwetten, zodat u altijd het meest accurate advies ontvangt.',
+					Icon: FaBriefcase,
+				},
+				{
+					title: 'Focus op wat belangrijk is',
+					description:
+						'Laat ons uw financiën regelen, zodat u zich kunt concentreren op het opbouwen van uw leven in Nederland.',
+					Icon: TfiTarget,
+				},
+				{
+					title: 'Transparante Communicatie',
+					description:
+						'Wij houden u op de hoogte en bespreken de details in elke stap. Ons team spreekt vloeiend zowel Hindi als Nederlands.',
+					Icon: LuMessageSquare,
+				},
+			],
+			cta: "Praat met ons!"
 		}
+
 	},
 
 	faq: {
