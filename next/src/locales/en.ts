@@ -224,6 +224,42 @@ const en = {
 		mortgageProviders:{
 			title:"Comprehensive Tax Solutions Tailored for You"
 		},
+		testimonials:{
+			title:"What our clients think of us",
+			description:"At Cash Vision, we offer expert tax guidance, helping clients simplify complexities and optimize their financial outcomes. Rely on our experience to make your tax planning seamless and stress-free.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'Pankaj, Cash Vision is the best tax advisor you may ever come across in the Netherlands. He is extremely knowledgeable and provides deep insights on how to handle complex matters. Very calm and will patiently listen and solve your queries. Strongly recommended. Loved working with him for filing my one-man company annual return.',
+					name: 'Rahul Kandoi',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'It was a very good experience to connect with Cash Vision employees to file tax returns for myself and my partner. They explained in detail all the required information and answered all questions and doubts. Thanks, Cash Vision.',
+					name: 'Praveen gk',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'I am grateful to the Cash Vision team for their advice that has helped me get the most out of my tax return. I\'ve filed my taxes with them for the last 3 years. This is a different business compared to your average Dutch tax advisors. They go above and beyond with their personalised service to get you the best returns possible. In one case, they even helped me out on a Sunday when I needed some urgent advice and was late in filing my return. This is a family business and they also offer Financial advice for home loans and businesses. I\'d recommend this to anyone that is looking for good and reliable service that keeps your best interest at heart with everything they do, which is rare to find in Amsterdam.',
+					name: 'Swati Bahuguna',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Cash Vision helped me in filing my Income tax return. They are very knowledgeable on the Dutch taxation system and their service was quick and efficient. Overall my experience with Cash Vision is good.',
+					name: 'Sujeev Kumar',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'I have filed my income tax return with the help of Cash Vision and I will definitely recommend their service. They were patient enough to answer all my questions and also provided suggestions to help me save tax.',
+					name: 'Laxmikanth',
+					image: user,
+				}
+			]
+		},
 		resources:{
 			title:"Resources",
 			cta:"View All",

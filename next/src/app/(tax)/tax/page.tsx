@@ -32,7 +32,7 @@ const page = () => {
 				title={translations.tax.mortgageProviders.title}
 				category="tax"
 			/>
-			{/*<Testimonials category="tax" />*/}
+			<Testimonials category="tax" title={translations.tax.testimonials.title} description={translations.tax.testimonials.description} testimonialData={translations.tax.testimonials.testimonialsData} />
 			<Resources category="tax" buttonURL="/knowledge-hub/tax" cta={translations.tax.resources.cta} title={translations.tax.resources.title} blogs={translations.tax.resources.blogs} />
 			<FaqSection category="tax" title={translations.tax.faq.title} faqData={translations.tax.faq.faqData} />
 			<BottomBanner />

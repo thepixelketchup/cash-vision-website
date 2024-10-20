@@ -224,6 +224,42 @@ const nl = {
 		mortgageProviders: {
 			title:"Uitgebreide belastingoplossingen op maat voor u"
 		},
+		testimonials:{
+			title:"Wat onze klanten van ons vinden",
+			description:"Bij Cash Vision bieden we deskundige belastingbegeleiding en helpen we klanten de complexiteit te vereenvoudigen en hun financiële resultaten te optimaliseren. Vertrouw op onze ervaring om uw belastingplanning naadloos en zonder stress te laten verlopen.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'Pankaj, Cash Vision is de beste belastingadviseur die je in Nederland zult tegenkomen. Hij is enorm deskundig en biedt diepgaande inzichten in hoe je complexe zaken kunt aanpakken. Zeer kalm en zal geduldig naar je luisteren en je vragen oplossen. Sterk aanbevolen. Het was geweldig om met hem samen te werken voor het indienen van mijn jaarlijkse aangifte voor mijn eenmanszaak.',
+					name: 'Rahul Kandoi',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'Het was een zeer goede ervaring om contact te leggen met de medewerkers van Cash Vision voor het indienen van belastingaangiften voor mezelf en mijn partner. Ze legden alle benodigde informatie in detail uit en beantwoordden alle vragen en twijfels. Bedankt, Cash Vision.',
+					name: 'Praveen gk',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'Ik ben het team van Cash Vision dankbaar voor hun advies dat me heeft geholpen het meeste uit mijn belastingteruggave te halen. Ik heb de afgelopen 3 jaar mijn belastingen via hen ingediend. Dit is een ander soort bedrijf vergeleken met de gemiddelde Nederlandse belastingadviseurs. Ze gaan verder dan alleen de basis en bieden een gepersonaliseerde service om u de best mogelijke teruggaven te bezorgen. In één geval hebben ze me zelfs op een zondag geholpen toen ik dringend advies nodig had en te laat was met mijn aangifte. Dit is een familiebedrijf en ze bieden ook financieel advies voor hypotheken en bedrijven. Ik zou dit aanraden aan iedereen die op zoek is naar een goede en betrouwbare service die altijd uw belangen vooropstelt, wat zeldzaam is om te vinden in Amsterdam.',
+					name: 'Swati Bahuguna',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Cash Vision heeft me geholpen bij het indienen van mijn aangifte inkomstenbelasting. Ze zijn zeer goed op de hoogte van het Nederlandse belastingsysteem en hun service was snel en efficiënt. Over het algemeen is mijn ervaring met Cash Vision goed.',
+					name: 'Sujeev Kumar',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'Ik heb mijn aangifte inkomstenbelasting gedaan met de hulp van Cash Vision en ik zal hun service zeker aanbevelen. Ze waren geduldig genoeg om al mijn vragen te beantwoorden en gaven ook suggesties om mij te helpen belasting te besparen.',
+					name: 'Laxmikanth',
+					image: user,
+				}
+			]
+		},
 		resources:{
 			title:"Bronnen",
 			cta:"Bekijk alles",
