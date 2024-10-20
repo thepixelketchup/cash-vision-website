@@ -5,6 +5,9 @@ import {FaBriefcase} from "react-icons/fa6";
 import {TfiTarget} from "react-icons/tfi";
 import {LuMessageSquare} from "react-icons/lu";
 import user from '@/assets/user.png'
+import blog1 from '@/assets/blog1.png'
+import blog2 from '@/assets/blog2.png'
+import blog3 from '@/assets/blog3.png'
 
 const nl = {
 	headerMenu: [
@@ -197,6 +200,27 @@ const nl = {
 		},
 		mortgageProviders: {
 			title:"Uitgebreide belastingoplossingen op maat voor u"
+		},
+		resources:{
+			title:"Resources",
+			cta:"Bekijk alles",
+			blogs:[
+				{
+					image: blog1,
+					text: 'Waardestijging van woningen in Nederland.',
+					link:"/blog/home-value-appreciation-in-the-netherlands"
+				},
+				{
+					image: blog2,
+					text: 'DGA-salaris: Huidige norm en veranderingen in 2025.',
+					link:"/blog/dga-salary-current-norm-and-changes-in-2025"
+				},
+				{
+					image: blog3,
+					text: 'De btw-periode begrijpen na het starten van een bedrijf.',
+					link:"/blog/understanding-the-vat-period-after-starting-a-business"
+				},
+			]
 		}
 	},
 	faq: {

@@ -3,6 +3,7 @@ import blog2 from '@/assets/blog2.png'
 import blog3 from '@/assets/blog3.png'
 import CustomButton from '../CustomButton'
 import BlogCards from './BlogCards'
+import {ResourcesComponentType} from "@/types/CustomComponentTypes";
 
 const blogData = {
 	tax:[
@@ -41,12 +42,12 @@ const blogData = {
 	]
 }
 
-const Resources = ({ buttonURL, category }: { buttonURL: string, category:"tax"|"mortgage" }) => {
+const Resources = ({ buttonURL, blogs, title, cta }: ResourcesComponentType) => {
 	return (
 		<div className="flex min-h-[60vh] w-full flex-col items-center justify-center gap-10 px-mobileSides pb-14 xl:px-sides">
-			<h1 className="text-[42px] font-bold text-darkBlue900">Resources</h1>
+			<h1 className="text-[42px] font-bold text-darkBlue900">{title}</h1>
 			<div className="flex w-full flex-wrap items-center justify-center gap-8 xl:justify-between">
-				{blogData[category].map((blog, index) => (
+				{blogs.map((blog, index) => (
 					<BlogCards
 						key={index}
 						image={blog.image}
@@ -58,7 +59,7 @@ const Resources = ({ buttonURL, category }: { buttonURL: string, category:"tax"|
 			</div>
 			<CustomButton
 				type="button"
-				text="View All"
+				text={cta}
 				href={buttonURL}
 				className="w-[200px] rounded-lg"
 			/>

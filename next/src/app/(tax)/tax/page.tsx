@@ -33,7 +33,7 @@ const page = () => {
 				category="tax"
 			/>
 			{/*<Testimonials category="tax" />*/}
-			<Resources category="tax" buttonURL="/knowledge-hub/tax" />
+			<Resources category="tax" buttonURL="/knowledge-hub/tax" cta={translations.tax.resources.cta} title={translations.tax.resources.title} blogs={translations.tax.resources.blogs} />
 			<FaqSection category="tax" />
 			<BottomBanner />
 		</>

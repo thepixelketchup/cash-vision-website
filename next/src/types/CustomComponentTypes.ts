@@ -188,3 +188,17 @@ export type TestimonialsDataType = {
 	name:string
 	image:StaticImageData
 }
+
+export type ResourcesComponentType = {
+	buttonURL:string
+	category?:"tax"|"mortgage"
+	blogs:BlogDataType[]
+	title:string
+	cta:string
+}
+
+type BlogDataType = {
+	image:StaticImageData
+	text:string
+	link:string
+}
