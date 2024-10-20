@@ -142,98 +142,98 @@ const nl = {
 		},
 	},
 	tnc: {
-		bannerTitle: 'Understand Our Terms and Conditions',
+		bannerTitle: 'Begrijp onze algemene voorwaarden',
 		bannerSubtitle:
-			'Clear guidelines on how our services work and what you can expect from us.',
-		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
+			'Duidelijke richtlijnen over hoe onze diensten werken en wat u van ons kunt verwachten.',
+		title: 'Algemene voorwaarden voor Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
 				heading: '',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
 						text: '',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'Welcome to the website of Cash Vision Tax and Mortgage Advisors ("we," "us," or "our"). These Terms and Conditions ("Terms") govern your access to and use of our website (www.cash-vision.nl) and any related services. By using our website, you agree to comply with and be bound by these Terms. If you do not agree with these Terms, please do not use our website.',
+				text: 'Welkom op de website van Cash Vision Tax and Mortgage Advisors ("wij," "ons," of "onze"). Deze Algemene Voorwaarden ("Voorwaarden") regelen uw toegang tot en gebruik van onze website (www.cash-vision.nl) en gerelateerde diensten. Door gebruik te maken van onze website, gaat u akkoord met deze Voorwaarden. Als u niet akkoord gaat met deze Voorwaarden, gebruik dan onze website niet.',
 			},
 			{
-				heading: 'Acceptance of Terms',
-				text: 'By accessing or using our website, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy and Cookie Policy. These Terms apply to all visitors, users, and others who access or use the website.',
+				heading: 'Aanvaarding van voorwaarden',
+				text: 'Door toegang te krijgen tot of gebruik te maken van onze website, erkent u dat u deze Voorwaarden hebt gelezen, begrepen en ermee instemt gebonden te zijn aan deze Voorwaarden, evenals ons Privacybeleid en Cookiebeleid. Deze Voorwaarden gelden voor alle bezoekers, gebruikers en anderen die toegang hebben tot of gebruik maken van de website.',
 			},
 			{
-				heading: 'Use of the Website',
-				text: 'You agree to use our website for lawful purposes only. You may not use our website in any way that:',
+				heading: 'Gebruik van de website',
+				text: 'U stemt ermee in onze website alleen voor wettige doeleinden te gebruiken. U mag onze website niet gebruiken op een manier die:',
 				subsections: [
 					{
 						subheading: '',
-						text: 'In any way that violates any applicable local, national, or international law or regulation;',
+						text: 'Op enigerlei wijze in strijd is met toepasselijke lokale, nationale of internationale wetten of regelgeving;',
 					},
 					{
 						subheading: '',
-						text: 'To send, knowingly receive, upload, download, use, or re-use any material that does not comply with our content standards;',
+						text: 'Om opzettelijk materiaal te verzenden, ontvangen, uploaden, downloaden, gebruiken of hergebruiken dat niet voldoet aan onze inhoudsnormen;',
 					},
 					{
 						subheading: '',
-						text: 'To impersonate or attempt to impersonate Cash Vision Tax and Mortgage Advisors, our employees, another user, or any other person or entity;',
+						text: 'Om zich voor te doen als of een poging te doen zich voor te doen als Cash Vision Tax and Mortgage Advisors, onze werknemers, een andere gebruiker of een andere persoon of entiteit;',
 					},
 					{
 						subheading: '',
-						text: "To engage in any conduct that restricts or inhibits anyone's use or enjoyment of the website, or which may harm us or users of the website.",
+						text: 'Om deel te nemen aan gedrag dat het gebruik of het genot van de website door anderen beperkt of belemmert, of dat ons of gebruikers van de website kan schaden.',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'We reserve the right to terminate or restrict your access to the website at any time for any reason, without notice.',
+				text: 'We behouden ons het recht voor om uw toegang tot de website op elk moment en om welke reden dan ook te beëindigen of te beperken, zonder kennisgeving.',
 			},
 			{
-				heading: 'Intellectual Property Rights',
-				text: 'All content, features, and functionality (including but not limited to text, graphics, logos, icons, images, and software) on the website are owned by Cash Vision Tax and Mortgage Advisors or its licensors and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works of, publicly display, publicly perform, republish, download, store, or transmit any of the content on our website without our prior written consent.',
+				heading: 'Intellectuele eigendomsrechten',
+				text: 'Alle inhoud, functies en functionaliteit (inclusief maar niet beperkt tot tekst, afbeeldingen, logo\'s, pictogrammen, afbeeldingen en software) op de website zijn eigendom van Cash Vision Tax and Mortgage Advisors of zijn licentiegevers en zijn beschermd door internationale auteursrechten, handelsmerken, octrooien, handelsgeheimen en andere intellectuele eigendomswetten. U mag geen inhoud van onze website reproduceren, verspreiden, wijzigen, afgeleide werken maken, openbaar weergeven, openbaar uitvoeren, herpubliceren, downloaden, opslaan of verzenden zonder onze voorafgaande schriftelijke toestemming.',
 			},
 			{
-				heading: 'User Accounts',
-				text: 'To access certain features of the website, you may be required to create an account. You agree to provide accurate and complete information when creating an account and to update your information as necessary. You are responsible for maintaining the confidentiality of your account credentials and for all activities that occur under your account.',
-			},
-			{
-				heading: '',
-				text: 'You agree to notify us immediately of any unauthorized use of your account or any other breach of security. We are not liable for any loss or damage arising from your failure to protect your account credentials.',
-			},
-			{
-				heading: 'Third-Party Links',
-				text: 'Our website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify our endorsement of the content, products, services, or views expressed on those websites. We have no control over the content of third-party sites and are not responsible for any loss or damage that may arise from your use of them.',
-			},
-			{
-				heading: 'Limitation of Liability',
-				text: 'To the fullest extent permitted by law, Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective employees, agents, and licensors will not be liable for any indirect, incidental, consequential, special, or punitive damages arising out of or in connection with your use of, or inability to use, the website or services. This includes, but is not limited to, damages for loss of profits, goodwill, use, data, or other intangible losses.',
+				heading: 'Gebruikersaccounts',
+				text: 'Om toegang te krijgen tot bepaalde functies van de website, kan het zijn dat u een account moet aanmaken. U stemt ermee in nauwkeurige en volledige informatie te verstrekken bij het aanmaken van een account en uw informatie indien nodig bij te werken. U bent verantwoordelijk voor het vertrouwelijk houden van uw accountgegevens en voor alle activiteiten die plaatsvinden onder uw account.',
 			},
 			{
 				heading: '',
-				text: 'In no event shall our total liability to you for all claims arising from or related to your use of the website or services exceed the amount paid by you, if any, for accessing the website or services.',
+				text: 'U stemt ermee in ons onmiddellijk op de hoogte te stellen van ongeautoriseerd gebruik van uw account of enige andere inbreuk op de beveiliging. Wij zijn niet aansprakelijk voor enig verlies of schade die voortvloeit uit uw falen om uw accountgegevens te beschermen.',
 			},
 			{
-				heading: 'Indemnification',
-				text: "You agree to indemnify, defend, and hold harmless Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective officers, directors, employees, agents, and licensors from and against any claims, liabilities, damages, judgments, awards, losses, costs, expenses, or fees (including reasonable attorneys' fees) arising out of or relating to your violation of these Terms or your use of the website, including, but not limited to, any use of the website’s content, services, or products other than as expressly authorized in these Terms.",
+				heading: 'Links naar derden',
+				text: 'Onze website kan links bevatten naar websites of bronnen van derden. Deze links worden voor uw gemak aangeboden en betekenen niet dat wij de inhoud, producten, diensten of meningen op die websites onderschrijven. Wij hebben geen controle over de inhoud van websites van derden en zijn niet verantwoordelijk voor enig verlies of schade die kan voortvloeien uit uw gebruik daarvan.',
 			},
 			{
-				heading: 'Disclaimers',
-				text: 'The information provided on this website is for general informational purposes only. We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose. Your use of the website is at your own risk.',
+				heading: 'Beperking van aansprakelijkheid',
+				text: 'Voor zover wettelijk toegestaan, zijn Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve werknemers, agenten en licentiegevers niet aansprakelijk voor enige indirecte, incidentele, gevolgschade, speciale of bestraffende schade die voortvloeit uit of verband houdt met uw gebruik van, of onvermogen om de website of diensten te gebruiken. Dit omvat, maar is niet beperkt tot, schade voor verlies van winst, goodwill, gebruik, gegevens of andere immateriële verliezen.',
 			},
 			{
-				heading: 'Governing Law',
-				text: 'These Terms and any disputes arising out of or relating to them, including their validity, interpretation, or enforceability, will be governed by and construed in accordance with the laws of the state or country in which Cash Vision Tax and Mortgage Advisors operates, without giving effect to any principles of conflicts of law.',
+				heading: '',
+				text: 'In geen geval zal onze totale aansprakelijkheid jegens u voor alle claims die voortvloeien uit of verband houden met uw gebruik van de website of diensten het bedrag overschrijden dat u, indien van toepassing, hebt betaald voor toegang tot de website of diensten.',
 			},
 			{
-				heading: 'Changes to Terms',
-				text: 'We may update these Terms from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we make changes, we will post the updated Terms on our website and update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Terms.',
+				heading: 'Schadeloosstelling',
+				text: 'U stemt ermee in Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve functionarissen, directeuren, werknemers, agenten en licentiegevers te vrijwaren, verdedigen en schadeloos te stellen van en tegen alle claims, aansprakelijkheden, schade, vonnissen, verliezen, kosten, uitgaven of vergoedingen (inclusief redelijke advocatenkosten) die voortvloeien uit of verband houden met uw schending van deze Voorwaarden of uw gebruik van de website, inclusief, maar niet beperkt tot, elk gebruik van de inhoud, diensten of producten van de website anders dan zoals uitdrukkelijk is toegestaan in deze Voorwaarden.',
 			},
 			{
-				heading: 'Contact Us',
-				text: 'If you have any questions or concerns about these Terms, please contact us at:',
+				heading: 'Vrijwaring van garanties',
+				text: 'De informatie op deze website wordt uitsluitend voor algemene informatieve doeleinden verstrekt. Wij doen geen uitspraken of geven geen garanties van welke aard dan ook, expliciet of impliciet, over de volledigheid, juistheid, betrouwbaarheid, geschiktheid of beschikbaarheid van de website of de informatie, producten, diensten of gerelateerde grafische afbeeldingen op de website voor welk doel dan ook. Uw gebruik van de website is op eigen risico.',
+			},
+			{
+				heading: 'Toepasselijk recht',
+				text: 'Deze Voorwaarden en eventuele geschillen die voortvloeien uit of verband houden met deze Voorwaarden, inclusief hun geldigheid, interpretatie of afdwingbaarheid, worden beheerst door en geïnterpreteerd in overeenstemming met de wetten van de staat of het land waarin Cash Vision Tax and Mortgage Advisors opereert, zonder rekening te houden met eventuele conflicterende wettelijke principes.',
+			},
+			{
+				heading: 'Wijzigingen in de voorwaarden',
+				text: 'We kunnen deze Voorwaarden van tijd tot tijd bijwerken om wijzigingen in onze praktijken of om andere operationele, juridische of regelgevende redenen weer te geven. Wanneer we wijzigingen aanbrengen, zullen we de bijgewerkte Voorwaarden op onze website plaatsen en de datum "Laatst bijgewerkt" bovenaan deze pagina bijwerken. Uw voortdurende gebruik van de website na wijzigingen betekent dat u akkoord gaat met de herziene Voorwaarden.',
+			},
+			{
+				heading: 'Neem contact met ons op',
+				text: 'Als u vragen of opmerkingen heeft over deze Voorwaarden, neem dan contact met ons op via:',
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
@@ -251,137 +251,138 @@ const nl = {
 			},
 		],
 	},
+
 	privacyPolicy: {
-		bannerTitle: 'Your Privacy, Our Priority',
+		bannerTitle: 'Uw privacy, onze prioriteit',
 		bannerSubtitle:
-			'Learn how we protect your personal information and ensure confidentiality.',
-		title: 'Privacy Policy for Cash Vision Tax and Mortgage Advisors',
+			'Lees hoe we uw persoonlijke informatie beschermen en vertrouwelijkheid waarborgen.',
+		title: 'Privacybeleid voor Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
 				heading: '',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
 						text: '',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'At Cash Vision Tax and Mortgage Advisors, we value your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit our website and interact with our services.',
+				text: 'Bij Cash Vision Tax and Mortgage Advisors hechten we veel waarde aan uw privacy en zetten we ons in voor de bescherming van uw persoonlijke informatie. Dit Privacybeleid legt uit hoe we uw gegevens verzamelen, gebruiken en beschermen wanneer u onze website bezoekt en gebruik maakt van onze diensten.',
 			},
 			{
-				heading: 'Information We Collect',
-				text: 'We may collect the following types of information when you visit our website or use our services:',
+				heading: 'Informatie die wij verzamelen',
+				text: 'We kunnen de volgende soorten informatie verzamelen wanneer u onze website bezoekt of gebruik maakt van onze diensten:',
 				subsections: [
 					{
-						subheading: 'Personal Information',
-						text: 'This includes information such as your name, email address, phone number, mailing address, and other details you provide when filling out forms, subscribing to our newsletter, or contacting us.',
+						subheading: 'Persoonlijke informatie',
+						text: 'Dit omvat informatie zoals uw naam, e-mailadres, telefoonnummer, postadres en andere gegevens die u verstrekt bij het invullen van formulieren, het abonneren op onze nieuwsbrief of het contact met ons opnemen.',
 					},
 					{
-						subheading: 'Financial Information',
-						text: 'When you engage our tax and mortgage advisory services, we may collect sensitive financial information, such as tax records, income details, and mortgage data.',
+						subheading: 'Financiële informatie',
+						text: 'Wanneer u gebruik maakt van onze belasting- en hypotheekadviesdiensten, kunnen we gevoelige financiële informatie verzamelen, zoals belastingaangiften, inkomensgegevens en hypotheekgegevens.',
 					},
 					{
-						subheading: 'Technical Information',
-						text: 'We collect information about your device and how you interact with our website. This may include your IP address, browser type, operating system, and browsing behavior. We may use cookies and similar tracking technologies to collect this information (see our Cookie Policy for more details).',
+						subheading: 'Technische informatie',
+						text: 'We verzamelen informatie over uw apparaat en hoe u interacteert met onze website. Dit kan uw IP-adres, browsertype, besturingssysteem en surfgedrag omvatten. We kunnen cookies en vergelijkbare volgtechnologieën gebruiken om deze informatie te verzamelen (zie ons Cookiebeleid voor meer details).',
 					},
 				],
 			},
 			{
-				heading: 'How We Use Your Information',
-				text: 'We use the information we collect for the following purposes:',
+				heading: 'Hoe wij uw informatie gebruiken',
+				text: 'Wij gebruiken de verzamelde informatie voor de volgende doeleinden:',
 				subsections: [
 					{
-						subheading: 'To Provide Services',
-						text: 'We use your personal and financial information to provide tax and mortgage advisory services, prepare and file tax returns, and assist with mortgage applications.',
+						subheading: 'Om diensten te verlenen',
+						text: 'We gebruiken uw persoonlijke en financiële informatie om belasting- en hypotheekadviesdiensten te verlenen, belastingaangiften voor te bereiden en in te dienen en te assisteren bij hypotheekaanvragen.',
 					},
 					{
-						subheading: 'To Improve Our Website',
-						text: 'We use technical information to analyze website performance, enhance user experience, and ensure the security of our website.',
+						subheading: 'Om onze website te verbeteren',
+						text: 'We gebruiken technische informatie om de prestaties van de website te analyseren, de gebruikerservaring te verbeteren en de veiligheid van onze website te waarborgen.',
 					},
 					{
-						subheading: 'To Communicate with You',
-						text: 'We may use your contact information to respond to your inquiries, send you updates, newsletters, or other information related to our services.',
+						subheading: 'Om met u te communiceren',
+						text: 'We kunnen uw contactgegevens gebruiken om te reageren op uw vragen, u updates, nieuwsbrieven of andere informatie met betrekking tot onze diensten te sturen.',
 					},
 					{
-						subheading: 'To Comply with Legal Obligations',
-						text: 'We may need to process your information to comply with legal and regulatory requirements.',
+						subheading: 'Om te voldoen aan wettelijke verplichtingen',
+						text: 'We kunnen uw informatie verwerken om te voldoen aan wettelijke en regelgevende vereisten.',
 					},
 				],
 			},
 			{
-				heading: 'How We Share Your Information',
-				text: 'We do not sell, rent, or trade your personal information to third parties. However, we may share your information in the following circumstances:',
+				heading: 'Hoe wij uw informatie delen',
+				text: 'Wij verkopen, verhuren of verhandelen uw persoonlijke informatie niet aan derden. We kunnen uw informatie echter in de volgende omstandigheden delen:',
 				subsections: [
 					{
-						subheading: 'Service Providers',
-						text: 'We may share your information with third-party service providers who assist us in providing our services, such as IT support, payment processors, and financial institutions. These service providers are bound by confidentiality agreements and are only permitted to use your information for the purposes specified by us.',
+						subheading: 'Dienstverleners',
+						text: 'We kunnen uw informatie delen met derden die ons ondersteunen bij het leveren van onze diensten, zoals IT-ondersteuning, betalingsverwerkers en financiële instellingen. Deze dienstverleners zijn gebonden aan geheimhoudingsverklaringen en mogen uw informatie alleen gebruiken voor de door ons gespecificeerde doeleinden.',
 					},
 					{
-						subheading: 'Legal Requirements',
-						text: 'We may disclose your information if required by law or in response to a legal process, such as a court order, subpoena, or government investigation.',
+						subheading: 'Wettelijke vereisten',
+						text: 'We kunnen uw informatie vrijgeven indien wettelijk vereist of in reactie op een juridisch proces, zoals een gerechtelijk bevel, dagvaarding of overheidsonderzoek.',
 					},
 					{
-						subheading: 'Business Transfers',
-						text: 'In the event of a merger, acquisition, or sale of all or a portion of our business, your information may be transferred as part of that transaction. We will notify you of any such transfer and ensure that the new entity adheres to this Privacy Policy.',
+						subheading: 'Zakelijke overdrachten',
+						text: 'In het geval van een fusie, overname of verkoop van een deel van of onze gehele onderneming, kan uw informatie worden overgedragen als onderdeel van die transactie. We zullen u op de hoogte stellen van een dergelijke overdracht en ervoor zorgen dat de nieuwe entiteit zich houdt aan dit Privacybeleid.',
 					},
 				],
 			},
 			{
-				heading: 'Your Rights and Choices',
-				text: 'You have the following rights regarding your personal information:',
+				heading: 'Uw rechten en keuzes',
+				text: 'U heeft de volgende rechten met betrekking tot uw persoonlijke informatie:',
 				subsections: [
 					{
-						subheading: 'Access and Correction',
-						text: 'You have the right to access and correct any personal information we hold about you. If you need to update or correct your information, please contact us.',
+						subheading: 'Toegang en correctie',
+						text: 'U heeft het recht om toegang te krijgen tot en correcties aan te brengen in persoonlijke informatie die wij over u hebben. Als u uw informatie wilt bijwerken of corrigeren, neem dan contact met ons op.',
 					},
 					{
-						subheading: 'Data Portability',
-						text: 'You have the right to request a copy of your personal information in a structured, commonly used, and machine-readable format.',
+						subheading: 'Gegevensoverdraagbaarheid',
+						text: 'U heeft het recht om een kopie van uw persoonlijke informatie op te vragen in een gestructureerd, algemeen gebruikt en machinaal leesbaar formaat.',
 					},
 					{
-						subheading: 'Deletion',
-						text: 'You may request that we delete your personal information, subject to certain legal or contractual obligations.',
+						subheading: 'Verwijdering',
+						text: 'U kunt ons verzoeken uw persoonlijke informatie te verwijderen, behoudens bepaalde wettelijke of contractuele verplichtingen.',
 					},
 					{
-						subheading: 'Objection to Processing',
-						text: 'You have the right to object to the processing of your personal information for direct marketing purposes or when processing is based on legitimate interests.',
+						subheading: 'Bezwaar tegen verwerking',
+						text: 'U heeft het recht om bezwaar te maken tegen de verwerking van uw persoonlijke informatie voor directe marketingdoeleinden of wanneer de verwerking is gebaseerd op legitieme belangen.',
 					},
 					{
-						subheading: 'Withdrawal of Consent',
-						text: 'If you have provided consent for the processing of your personal information, you have the right to withdraw your consent at any time.',
+						subheading: 'Intrekking van toestemming',
+						text: 'Als u toestemming hebt gegeven voor de verwerking van uw persoonlijke informatie, heeft u het recht om uw toestemming op elk moment in te trekken.',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'To exercise any of these rights, please contact us using the contact information provided below.',
+				text: 'Om een van deze rechten uit te oefenen, neem contact met ons op via de onderstaande contactgegevens.',
 			},
 			{
-				heading: 'Data Security',
-				text: 'We implement appropriate technical and organizational measures to protect your personal information from unauthorized access, loss, or misuse. However, no method of transmission over the internet or electronic storage is completely secure, so we cannot guarantee absolute security.',
+				heading: 'Gegevensbeveiliging',
+				text: 'Wij implementeren passende technische en organisatorische maatregelen om uw persoonlijke informatie te beschermen tegen ongeautoriseerde toegang, verlies of misbruik. Geen enkele methode van overdracht via het internet of elektronische opslag is echter volledig veilig, dus we kunnen absolute beveiliging niet garanderen.',
 			},
 			{
-				heading: 'Retention of Information',
-				text: 'We will retain your personal information for as long as necessary to fulfill the purposes outlined in this Privacy Policy, comply with legal obligations, resolve disputes, and enforce our agreements.',
+				heading: 'Bewaring van informatie',
+				text: 'Wij bewaren uw persoonlijke informatie zolang als nodig is om de in dit Privacybeleid beschreven doeleinden te vervullen, te voldoen aan wettelijke verplichtingen, geschillen op te lossen en onze overeenkomsten te handhaven.',
 			},
 			{
-				heading: 'Third-Party Links',
-				text: 'Our website may contain links to third-party websites. This Privacy Policy does not apply to those websites, and we are not responsible for their privacy practices. We encourage you to review the privacy policies of any third-party sites you visit.',
+				heading: 'Links naar derden',
+				text: 'Onze website kan links bevatten naar websites van derden. Dit Privacybeleid is niet van toepassing op die websites, en wij zijn niet verantwoordelijk voor hun privacypraktijken. We raden u aan de privacyverklaringen van websites van derden die u bezoekt door te nemen.',
 			},
 			{
-				heading: "Children's Privacy",
-				text: 'Our website and services are not intended for children under the age of 13. We do not knowingly collect personal information from children under 13. If we become aware that we have collected personal information from a child under 13, we will take steps to delete such information.',
+				heading: "Privacy van kinderen",
+				text: 'Onze website en diensten zijn niet bedoeld voor kinderen onder de 13 jaar. Wij verzamelen niet bewust persoonlijke informatie van kinderen jonger dan 13 jaar. Als we ontdekken dat we persoonlijke informatie van een kind onder de 13 jaar hebben verzameld, zullen we stappen ondernemen om die informatie te verwijderen.',
 			},
 			{
-				heading: 'Changes to This Privacy Policy',
-				text: 'We may update this Privacy Policy from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
+				heading: 'Wijzigingen in dit privacybeleid',
+				text: 'We kunnen dit Privacybeleid van tijd tot tijd bijwerken om wijzigingen in onze praktijken of om andere operationele, juridische of regelgevende redenen weer te geven. Wanneer we dat doen, zullen we de bijgewerkte versie op onze website plaatsen en de datum "Laatst bijgewerkt" bovenaan deze pagina bijwerken.',
 			},
 			{
-				heading: 'Contact Us',
-				text: 'If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:',
+				heading: 'Neem contact met ons op',
+				text: 'Als u vragen of zorgen heeft over dit Privacybeleid of onze gegevenspraktijken, neem dan contact met ons op via:',
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
@@ -399,81 +400,82 @@ const nl = {
 			},
 		],
 	},
+
 	cookiePolicy: {
-		bannerTitle: 'Cookies for a Seamless Experience',
+		bannerTitle: 'Cookies voor een naadloze ervaring',
 		bannerSubtitle:
-			'Learn how we use cookies to enhance your browsing experience.',
-		title: 'Cookie Policy',
+			'Lees hoe we cookies gebruiken om uw browse-ervaring te verbeteren.',
+		title: 'Cookiebeleid',
 		content: [
 			{
 				heading: '',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
 						text: '',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'At Cash Vision Tax and Mortgage Advisors, we respect your privacy and are committed to being transparent about how we use cookies on our website. This Cookie Statement explains what cookies are, how we use them, and your options for managing them.',
+				text: 'Bij Cash Vision Tax and Mortgage Advisors respecteren we uw privacy en zijn we toegewijd aan transparantie over hoe we cookies op onze website gebruiken. Deze Cookieverklaring legt uit wat cookies zijn, hoe we ze gebruiken en welke opties u heeft om ze te beheren.',
 			},
 			{
-				heading: 'What Are Cookies',
-				text: 'Cookies are small text files that are stored on your device (computer, tablet, or mobile) when you visit websites. They are widely used to make websites work more efficiently, as well as to provide information to the site owners.',
+				heading: 'Wat zijn cookies',
+				text: 'Cookies zijn kleine tekstbestanden die op uw apparaat (computer, tablet of mobiel) worden opgeslagen wanneer u websites bezoekt. Ze worden veel gebruikt om websites efficiënter te laten werken en om informatie te verstrekken aan de eigenaren van de site.',
 			},
 			{
-				heading: 'How We Use Cookies',
-				text: 'We use cookies for the following purposes:',
+				heading: 'Hoe wij cookies gebruiken',
+				text: 'Wij gebruiken cookies voor de volgende doeleinden:',
 				subsections: [
 					{
-						subheading: 'Essential Cookies',
-						text: 'These cookies are necessary for the website to function correctly. They help with tasks such as page navigation, secure login, and enabling basic features. Without these cookies, some parts of the website may not function properly.',
+						subheading: 'Essentiële cookies',
+						text: 'Deze cookies zijn noodzakelijk voor de juiste werking van de website. Ze helpen bij taken zoals paginanavigatie, veilige inlogprocessen en het inschakelen van basisfuncties. Zonder deze cookies kunnen sommige delen van de website mogelijk niet goed functioneren.',
 					},
 					{
-						subheading: 'Performance and Analytics Cookies',
-						text: "We use these cookies to gather information about how visitors interact with our website. This helps us understand how users engage with our content, improve our website's performance, and enhance user experience. We use tools like Google Analytics to collect this information in an anonymous and aggregated form.",
+						subheading: 'Prestaties- en analysecookies',
+						text: 'Wij gebruiken deze cookies om informatie te verzamelen over hoe bezoekers met onze website omgaan. Dit helpt ons te begrijpen hoe gebruikers onze inhoud gebruiken, de prestaties van de website te verbeteren en de gebruikerservaring te verbeteren. We gebruiken tools zoals Google Analytics om deze informatie op anonieme en geaggregeerde wijze te verzamelen.',
 					},
 					{
-						subheading: 'Functional Cookies',
-						text: "These cookies allow our website to remember your preferences (such as your preferred language or region) and provide enhanced, personalized features. They may also be used to remember changes you've made to text size, fonts, and other customizable parts of the website.",
+						subheading: 'Functionele cookies',
+						text: 'Deze cookies stellen onze website in staat om uw voorkeuren te onthouden (zoals uw voorkeurstaal of regio) en verbeterde, gepersonaliseerde functies te bieden. Ze kunnen ook worden gebruikt om wijzigingen die u hebt aangebracht in tekstgrootte, lettertypen en andere aanpasbare delen van de website te onthouden.',
 					},
 					{
-						subheading: 'Advertising and Targeting Cookies',
-						text: 'We may use these cookies to deliver relevant advertisements to you based on your interests. They can also be used to limit the number of times you see an ad and measure the effectiveness of advertising campaigns. These cookies may track your browsing activities across different websites.',
+						subheading: 'Advertentie- en targetingcookies',
+						text: 'We kunnen deze cookies gebruiken om u relevante advertenties te tonen op basis van uw interesses. Ze kunnen ook worden gebruikt om het aantal keren dat u een advertentie ziet te beperken en de effectiviteit van advertentiecampagnes te meten. Deze cookies kunnen uw browseactiviteiten op verschillende websites volgen.',
 					},
 				],
 			},
 			{
-				heading: 'Third-Party Cookies',
-				text: 'In some cases, we may use third-party cookies provided by trusted partners. For example, we may embed videos from platforms like YouTube or share content on social media platforms. These third-party services may place cookies on your device, and we encourage you to review their cookie policies.',
+				heading: 'Cookies van derden',
+				text: 'In sommige gevallen kunnen we gebruik maken van cookies van derden die door vertrouwde partners worden geleverd. Bijvoorbeeld, we kunnen video\'s van platforms zoals YouTube insluiten of inhoud delen op sociale mediaplatforms. Deze derde diensten kunnen cookies op uw apparaat plaatsen en we raden u aan hun cookiebeleid te bekijken.',
 			},
 			{
-				heading: 'Managing Cookies',
-				text: 'You have the right to decide whether to accept or reject cookies. You can manage your cookie preferences through your browser settings:',
+				heading: 'Cookies beheren',
+				text: 'U heeft het recht om te beslissen of u cookies accepteert of weigert. U kunt uw cookievoorkeuren beheren via de instellingen van uw browser:',
 				subsections: [
 					{
-						subheading: 'Accepting Cookies',
-						text: 'Most web browsers automatically accept cookies, but you can modify your browser settings to decline cookies if you prefer. Please note that disabling cookies may impact your experience on our website.',
+						subheading: 'Cookies accepteren',
+						text: 'De meeste webbrowsers accepteren automatisch cookies, maar u kunt uw browserinstellingen aanpassen om cookies te weigeren als u dat liever hebt. Houd er rekening mee dat het uitschakelen van cookies uw ervaring op onze website kan beïnvloeden.',
 					},
 					{
-						subheading: 'Deleting Cookies',
-						text: "You can delete cookies that are already on your device by clearing your browser's cache and cookies.",
+						subheading: 'Cookies verwijderen',
+						text: "U kunt cookies die al op uw apparaat staan verwijderen door de cache en cookies van uw browser te wissen.",
 					},
 				],
 			},
 			{
 				heading: '',
-				text: "For more information on how to manage cookies in your browser, please refer to your browser's help documentation.",
+				text: "Voor meer informatie over het beheren van cookies in uw browser, raadpleegt u de helpdocumentatie van uw browser.",
 			},
 			{
-				heading: 'Changes to This Cookie Statement',
-				text: 'We may update this Cookie Statement from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we do, we will post the updated version on our website and update the "Last Updated" date at the top of this page.',
+				heading: 'Wijzigingen in deze cookieverklaring',
+				text: 'We kunnen deze Cookieverklaring van tijd tot tijd bijwerken om wijzigingen in onze praktijken of om andere operationele, juridische of regelgevende redenen weer te geven. Wanneer we dat doen, zullen we de bijgewerkte versie op onze website plaatsen en de datum "Laatst bijgewerkt" bovenaan deze pagina bijwerken.',
 			},
 			{
-				heading: 'Contact Us',
-				text: 'If you have any questions about our use of cookies or this Cookie Statement, please contact us at:',
+				heading: 'Neem contact met ons op',
+				text: 'Als u vragen heeft over ons gebruik van cookies of deze Cookieverklaring, neem dan contact met ons op via:',
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
@@ -492,52 +494,52 @@ const nl = {
 		],
 	},
 	disclaimer: {
-		bannerTitle: 'Important Information at a Glance',
+		bannerTitle: 'Belangrijke informatie in één oogopslag',
 		bannerSubtitle:
-			'Understand the scope and limitations of the advice and services we provide.',
-		title: 'Disclaimer for Cash Vision Tax and Mortgage Advisors',
+			'Begrijp de reikwijdte en beperkingen van het advies en de diensten die wij bieden.',
+		title: 'Disclaimer voor Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
 				heading: '',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
 						text: '',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'The information provided by Cash Vision Tax and Mortgage Advisors ("we," "us," or "our") on this website (www.cash-vision.com) is for general informational purposes only. While we strive to provide accurate, up-to-date information, we make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics contained on the website for any purpose.',
+				text: 'De informatie die door Cash Vision Tax and Mortgage Advisors ("wij," "ons," of "onze") op deze website (www.cash-vision.com) wordt verstrekt, is uitsluitend bedoeld voor algemene informatieve doeleinden. Hoewel we ernaar streven nauwkeurige, up-to-date informatie te verstrekken, doen we geen uitspraken of geven we geen garanties van welke aard dan ook, expliciet of impliciet, over de volledigheid, nauwkeurigheid, betrouwbaarheid, geschiktheid of beschikbaarheid van de website of de informatie, producten, diensten of gerelateerde grafische inhoud op de website voor enig doel.',
 			},
 			{
-				heading: 'No Professional Advice',
-				text: 'The content on this website is intended for general information only and should not be considered as professional tax, financial, or legal advice. Users are advised to consult with a qualified professional before making any decisions based on the information provided on this website. Your use of the information on this website is at your own risk.',
+				heading: 'Geen professioneel advies',
+				text: 'De inhoud op deze website is uitsluitend bedoeld voor algemene informatie en mag niet worden beschouwd als professioneel belasting-, financieel of juridisch advies. Gebruikers wordt geadviseerd een gekwalificeerde professional te raadplegen voordat zij beslissingen nemen op basis van de informatie op deze website. Uw gebruik van de informatie op deze website is op eigen risico.',
 			},
 			{
-				heading: 'No Guarantees or Warranties',
-				text: 'While we endeavor to keep the information on our website accurate and up-to-date, we do not guarantee that the content will be free from errors, omissions, or inaccuracies. We also do not guarantee that our website will be available at all times or free of viruses or other harmful components.',
+				heading: 'Geen garanties of waarborgen',
+				text: 'Hoewel we ons best doen om de informatie op onze website nauwkeurig en actueel te houden, garanderen we niet dat de inhoud vrij zal zijn van fouten, weglatingen of onnauwkeurigheden. We garanderen ook niet dat onze website altijd beschikbaar zal zijn of vrij zal zijn van virussen of andere schadelijke componenten.',
 			},
 			{
-				heading: 'Limitation of Liability',
-				text: 'In no event will Cash Vision Tax and Mortgage Advisors, its owners, employees, or affiliates be liable for any loss or damage, including without limitation, indirect or consequential loss or damage, or any loss or damage whatsoever arising from the use of this website or reliance on the information provided. This includes, but is not limited to, financial losses, business interruptions, or any other damages resulting from the use or inability to use the website.',
+				heading: 'Beperking van aansprakelijkheid',
+				text: 'Cash Vision Tax and Mortgage Advisors, haar eigenaren, werknemers of gelieerde ondernemingen zijn in geen geval aansprakelijk voor enig verlies of schade, inclusief maar niet beperkt tot indirecte of gevolgschade, of enig verlies of schade die voortvloeit uit het gebruik van deze website of het vertrouwen op de verstrekte informatie. Dit omvat, maar is niet beperkt tot, financiële verliezen, bedrijfsstoringen of enige andere schade die voortvloeit uit het gebruik of het onvermogen om de website te gebruiken.',
 			},
 			{
-				heading: 'External Links',
-				text: 'This website may contain links to third-party websites or resources. These links are provided for your convenience and do not signify that we endorse the content, products, services, or views expressed on those websites. We have no control over the nature, content, and availability of those sites, and we are not responsible for any loss or damage that may arise from your use of them.',
+				heading: 'Externe links',
+				text: 'Deze website kan links bevatten naar websites of bronnen van derden. Deze links worden voor uw gemak verstrekt en betekenen niet dat wij de inhoud, producten, diensten of meningen op die websites onderschrijven. Wij hebben geen controle over de aard, inhoud en beschikbaarheid van die sites en zijn niet verantwoordelijk voor enig verlies of schade die kan voortvloeien uit uw gebruik ervan.',
 			},
 			{
-				heading: 'Testimonials and Endorsements',
-				text: 'Any testimonials, endorsements, or reviews featured on this website are the personal opinions of the individuals providing them. They do not represent a guarantee, warranty, or prediction of the outcome of any specific services we provide. Results may vary, and your experience may differ from those mentioned in the testimonials.',
+				heading: 'Getuigenissen en aanbevelingen',
+				text: 'Alle getuigenissen, aanbevelingen of beoordelingen die op deze website worden weergegeven, zijn de persoonlijke meningen van de individuen die ze geven. Ze vormen geen garantie, waarborg of voorspelling van de uitkomst van specifieke diensten die wij leveren. Resultaten kunnen variëren en uw ervaring kan verschillen van die vermeld in de getuigenissen.',
 			},
 			{
-				heading: 'Changes to the Disclaimer',
-				text: 'We reserve the right to modify or update this Disclaimer at any time without prior notice. When we make changes, we will update the "Last Updated" date at the top of this page. Your continued use of the website after any changes constitutes your acceptance of the revised Disclaimer.',
+				heading: 'Wijzigingen in de disclaimer',
+				text: 'Wij behouden ons het recht voor om deze disclaimer op elk moment zonder voorafgaande kennisgeving te wijzigen of bij te werken. Wanneer we wijzigingen aanbrengen, zullen we de datum "Laatst bijgewerkt" bovenaan deze pagina bijwerken. Uw voortgezet gebruik van de website na wijzigingen betekent dat u akkoord gaat met de herziene disclaimer.',
 			},
 			{
-				heading: 'Contact Us',
-				text: 'If you have any questions or concerns about this Disclaimer or the content on our website, please contact us at:',
+				heading: 'Neem contact met ons op',
+				text: 'Als u vragen of opmerkingen heeft over deze disclaimer of de inhoud op onze website, neem dan contact met ons op via:',
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
@@ -555,6 +557,7 @@ const nl = {
 			},
 		],
 	},
+
 	copyright: {
 		title: 'Copyright Statement for Cash Vision Tax and Mortgage Advisors',
 		content: [
@@ -626,100 +629,100 @@ const nl = {
 		],
 	},
 	governance: {
-		bannerTitle: 'Governance That Ensures Integrity',
+		bannerTitle: 'Governance die integriteit waarborgt',
 		bannerSubtitle:
-			'Explore our commitment to ethical practices, transparency, and corporate governance.',
-		title: 'Governance Statement for www.cash-vision.nl',
+			'Ontdek onze inzet voor ethische praktijken, transparantie en goed ondernemingsbestuur.',
+		title: 'Governanceverklaring voor www.cash-vision.nl',
 		content: [
 			{
 				heading: '',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
 						text: '',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: 'At Cash Vision Tax and Mortgage Advisors, we are committed to maintaining high standards of governance, transparency, and accountability in the management of our website, www.cash-vision.nl. This Governance Statement outlines the principles and guidelines that govern our online presence, ensuring that our website operates in a manner consistent with our values and legal obligations.',
+				text: 'Bij Cash Vision Tax and Mortgage Advisors zijn we toegewijd aan het handhaven van hoge normen van governance, transparantie en verantwoordelijkheid in het beheer van onze website, www.cash-vision.nl. Deze Governanceverklaring schetst de principes en richtlijnen die ons online bestaan beheersen, zodat onze website in overeenstemming met onze waarden en wettelijke verplichtingen functioneert.',
 			},
 			{
-				heading: 'Purpose of the Website',
-				text: 'The primary purpose of www.cash-vision.nl is to provide information about our tax and mortgage advisory services, share insights, and serve as a point of contact for potential and existing clients. We aim to ensure that the information presented on our website is accurate, relevant, and up-to-date.',
+				heading: 'Doel van de website',
+				text: 'Het primaire doel van www.cash-vision.nl is het verstrekken van informatie over onze belasting- en hypotheekadviesdiensten, het delen van inzichten en het fungeren als contactpunt voor potentiële en bestaande klanten. Wij streven ernaar ervoor te zorgen dat de informatie die op onze website wordt gepresenteerd nauwkeurig, relevant en actueel is.',
 			},
 			{
-				heading: 'Content Management',
+				heading: 'Contentbeheer',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Accuracy and Reliability',
-						text: 'We strive to provide accurate and reliable content on our website. All information related to our services, including tax and mortgage advice, is reviewed and approved by qualified professionals within our organization.',
+						subheading: 'Nauwkeurigheid en betrouwbaarheid',
+						text: 'Wij streven ernaar nauwkeurige en betrouwbare inhoud op onze website te bieden. Alle informatie met betrekking tot onze diensten, inclusief belasting- en hypotheekadvies, wordt beoordeeld en goedgekeurd door gekwalificeerde professionals binnen onze organisatie.',
 					},
 					{
-						subheading: 'Content Updates',
-						text: 'We regularly update our website content to reflect the latest information, industry developments, and changes in our services. If you notice any outdated or inaccurate information, please contact us so we can address it promptly.',
+						subheading: 'Contentupdates',
+						text: 'Wij werken onze website regelmatig bij om de laatste informatie, ontwikkelingen in de branche en wijzigingen in onze diensten te weerspiegelen. Als u verouderde of onnauwkeurige informatie opmerkt, neem dan contact met ons op zodat we dit snel kunnen corrigeren.',
 					},
 					{
-						subheading: 'External Links',
-						text: 'Our website may contain links to third-party websites for informational purposes. These links do not signify our endorsement of the content or services provided by these external sites, and we are not responsible for their content or privacy practices.',
+						subheading: 'Externe links',
+						text: 'Onze website kan links bevatten naar websites van derden voor informatieve doeleinden. Deze links impliceren niet onze goedkeuring van de inhoud of diensten die door deze externe sites worden aangeboden, en wij zijn niet verantwoordelijk voor hun inhoud of privacypraktijken.',
 					},
 				],
 			},
 			{
-				heading: 'Compliance and Legal Standards',
+				heading: 'Naleving en wettelijke normen',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Data Protection and Privacy',
-						text: 'We are committed to protecting the privacy of our website users. Our data collection and processing practices comply with applicable data protection laws, including the General Data Protection Regulation (GDPR). For more information, please refer to our Privacy Policy.',
+						subheading: 'Gegevensbescherming en privacy',
+						text: 'Wij zetten ons in voor de bescherming van de privacy van onze websitegebruikers. Onze praktijken voor gegevensverzameling en -verwerking voldoen aan de toepasselijke wetgeving inzake gegevensbescherming, waaronder de Algemene Verordening Gegevensbescherming (AVG). Raadpleeg ons Privacybeleid voor meer informatie.',
 					},
 					{
-						subheading: 'Accessibility',
-						text: 'We are dedicated to ensuring that our website is accessible to all users, including those with disabilities. We continuously work to improve the accessibility of our site in line with recognized standards and guidelines.',
+						subheading: 'Toegankelijkheid',
+						text: 'Wij zetten ons in om ervoor te zorgen dat onze website toegankelijk is voor alle gebruikers, inclusief mensen met een handicap. We werken voortdurend aan het verbeteren van de toegankelijkheid van onze site in overeenstemming met erkende normen en richtlijnen.',
 					},
 					{
-						subheading: 'Copyright and Intellectual Property',
-						text: 'All content on our website, including text, graphics, logos, and images, is protected by copyright and intellectual property laws. Unauthorized use or reproduction of this content is prohibited.',
+						subheading: 'Auteursrecht en intellectueel eigendom',
+						text: 'Alle inhoud op onze website, inclusief tekst, afbeeldingen, logo\'s en afbeeldingen, is beschermd door auteursrecht en intellectuele eigendomswetten. Ongeoorloofd gebruik of reproductie van deze inhoud is verboden.',
 					},
 				],
 			},
 			{
-				heading: 'Website Security',
+				heading: 'Websitebeveiliging',
 				text: '',
 				subsections: [
 					{
-						subheading: 'Data Security',
-						text: "We implement robust security measures to protect our website and users' data from unauthorized access, cyberattacks, and other security threats. This includes using encryption, firewalls, and regular security audits.",
+						subheading: 'Gegevensbeveiliging',
+						text: "We implementeren robuuste beveiligingsmaatregelen om onze website en de gegevens van gebruikers te beschermen tegen ongeoorloofde toegang, cyberaanvallen en andere beveiligingsbedreigingen. Dit omvat het gebruik van encryptie, firewalls en regelmatige beveiligingsaudits.",
 					},
 					{
-						subheading: 'User Responsibilities',
-						text: 'Users are responsible for ensuring that they do not introduce viruses or other harmful components to the website. We recommend that users take appropriate precautions, such as using up-to-date antivirus software, when browsing the internet.',
+						subheading: 'Verantwoordelijkheden van gebruikers',
+						text: 'Gebruikers zijn verantwoordelijk voor ervoor te zorgen dat ze geen virussen of andere schadelijke componenten introduceren op de website. Wij raden gebruikers aan passende voorzorgsmaatregelen te nemen, zoals het gebruik van up-to-date antivirussoftware bij het surfen op internet.',
 					},
 				],
 			},
 			{
-				heading: 'User Engagement and Feedback',
+				heading: 'Betrokkenheid en feedback van gebruikers',
 				text: '',
 				subsections: [
 					{
-						subheading: 'User Feedback',
-						text: 'We value feedback from our website visitors and clients. If you have any comments, suggestions, or concerns regarding our website or services, please contact us through the provided channels.',
+						subheading: 'Gebruikersfeedback',
+						text: 'Wij waarderen feedback van bezoekers en klanten van onze website. Als u opmerkingen, suggesties of zorgen heeft over onze website of diensten, neem dan contact met ons op via de beschikbare kanalen.',
 					},
 					{
-						subheading: 'Comments and Contributions',
-						text: 'If our website includes any interactive features, such as comment sections or blogs, we expect users to engage respectfully and in line with our content guidelines. We reserve the right to moderate or remove any content that violates these guidelines.',
+						subheading: 'Opmerkingen en bijdragen',
+						text: 'Als onze website interactieve functies bevat, zoals commentaarsecties of blogs, verwachten wij dat gebruikers respectvol deelnemen en zich houden aan onze richtlijnen voor inhoud. Wij behouden ons het recht voor om inhoud te modereren of te verwijderen die deze richtlijnen schendt.',
 					},
 				],
 			},
 			{
-				heading: 'Continuous Improvement',
-				text: 'We are committed to the continuous improvement of our website. We regularly review and update our website governance practices to ensure they align with industry best practices, legal requirements, and the needs of our users. Feedback from stakeholders plays a crucial role in this ongoing process.',
+				heading: 'Continue verbetering',
+				text: 'Wij zetten ons in voor de continue verbetering van onze website. We evalueren en actualiseren onze governancepraktijken regelmatig om ervoor te zorgen dat ze in lijn zijn met de beste praktijken in de branche, wettelijke vereisten en de behoeften van onze gebruikers. Feedback van belanghebbenden speelt een cruciale rol in dit voortdurende proces.',
 			},
 			{
-				heading: 'Contact Information',
-				text: 'For any questions or concerns related to the governance of www.cash-vision.nl, or if you need further information, please contact us at:',
+				heading: 'Contactgegevens',
+				text: 'Voor vragen of opmerkingen met betrekking tot de governance van www.cash-vision.nl, of als u meer informatie nodig heeft, neem dan contact met ons op via:',
 				subsections: [
 					{
 						subheading: 'Cash Vision Tax and Mortgage Advisors',
@@ -737,6 +740,7 @@ const nl = {
 			},
 		],
 	},
+
 	downloads: {
 		title: 'Downloads',
 		content: {

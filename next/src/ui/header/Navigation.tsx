@@ -4,6 +4,7 @@ import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
 import { useState, useEffect, useRef } from 'react'
 import CustomButton from '../CustomButton'
+import LanguageSwitcher from "@/ui/LanguageSwitcher";
 
 export default function Menu() {
 	return (
@@ -31,7 +32,7 @@ function DesktopNavigation() {
 					href="/book-appointment"
 					className="rounded-lg"
 				/>
-				{/*<LanguageSwitcher />*/}
+				<LanguageSwitcher />
 			</ul>
 		</>
 	)
