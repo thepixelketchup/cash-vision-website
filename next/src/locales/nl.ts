@@ -221,6 +221,39 @@ const nl = {
 					link:"/blog/understanding-the-vat-period-after-starting-a-business"
 				},
 			]
+		},
+		faq:{
+			title:`Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
+			faqData:[
+				{
+					heading: 'Hoe kan ik mijn belastingteruggave maximaliseren?',
+					desc: 'Het maximaliseren van uw teruggave houdt in dat u gebruik maakt van alle in aanmerking komende aftrekken en\n' +
+						'kredieten, bijdraagt aan pensioenregelingen en effectief belastingplan. \n' +
+						'Wij kunnen helpen kansen te identificeren die specifiek zijn voor uw situatie.',
+				},
+				{
+					heading: 'Wat zijn veelvoorkomende belastingaftrekken die ik moet kennen?',
+					desc: 'Veelvoorkomende aftrekken zijn hypotheekrente, liefdadigheidsbijdragen, \n' +
+						'medische kosten en bedrijfskosten. Wij helpen u ervoor te zorgen dat \n' +
+						'u geen enkele aftrekpost mist.',
+				},
+				{
+					heading: 'Hoe kan ik belastingboetes voorkomen?',
+					desc: 'Blijf compliant door op tijd aangifte te doen, indien nodig geschatte belastingbetalingen te doen \n' +
+						'en nauwkeurige administratie bij te houden. Onze diensten omvatten begeleiding bij het \n' +
+						'voorkomen van boetes.',
+				},
+				{
+					heading: 'Hoe profiteer ik van belastingplanning?',
+					desc: 'Belastingplanning helpt u om uw belastingverplichting te minimaliseren, financiële beslissingen te optimaliseren \n' +
+						'en verrassingen te voorkomen. Het is een essentieel onderdeel van financieel beheer.',
+				},
+				{
+					heading: 'Wat moet ik doen als ik achterstallige belastingen verschuldigd ben?',
+					desc: 'Als u achterstallige belastingen verschuldigd bent, neem dan direct contact met ons op. Wij kunnen helpen bij \n' +
+						'het onderhandelen over betalingsplannen of het oplossen van geschillen met belastingautoriteiten.',
+				},
+			]
 		}
 	},
 	faq: {

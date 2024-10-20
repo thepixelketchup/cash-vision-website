@@ -202,3 +202,14 @@ type BlogDataType = {
 	text:string
 	link:string
 }
+
+export type FAQComponentType = {
+	title:string
+	category:"tax" | "mortgage"
+	faqData:FAQDataType[]
+}
+
+type FAQDataType = {
+	heading:string
+	desc:string
+}

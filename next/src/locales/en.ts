@@ -221,6 +221,39 @@ const en = {
 					link:"/blog/understanding-the-vat-period-after-starting-a-business"
 				},
 			]
+		},
+		faq:{
+			title:`Your questions <br class="lg:block hidden"/><span class="text-brown500">answered</span>`,
+			faqData:[
+				{
+					heading: 'How Can I Maximize My Tax Refund?',
+					desc: 'Maximizing your refund involves utilizing all eligible deductions and \n' +
+						'credits, contributing to retirement accounts, and effective tax planning. \n' +
+						'We can help identify opportunities specific to your situation.',
+				},
+				{
+					heading: 'What Are Common Tax Deductions I Should Know About?',
+					desc: 'Common deductions include mortgage interest, charitable contributions, \n' +
+						'medical expenses, and business-related costs. We’ll help you ensure \n' +
+						'you’re not missing any.',
+				},
+				{
+					heading: 'How Can I Avoid Tax Penalties?',
+					desc: 'Stay compliant by filing on time, making estimated tax payments if \n' +
+						'required, and keeping accurate records. Our services include guidance on \n' +
+						'avoiding penalties.',
+				},
+				{
+					heading: 'How Does Tax Planning Benefit Me?',
+					desc: 'Tax planning helps you minimize tax liability, optimize financial decisions, \n' +
+						'and avoid surprises. It’s an essential part of financial management.',
+				},
+				{
+					heading: 'What Should I Do If I Owe Back Taxes?',
+					desc: 'If you owe back taxes, contact us immediately. We can assist with \n' +
+						'negotiating payment plans or resolving disputes with tax authorities.',
+				},
+			]
 		}
 	},
 	faq: {
