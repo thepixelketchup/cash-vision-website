@@ -194,6 +194,9 @@ const nl = {
 					Icon: LuMessageSquare,
 				},
 			],
+		},
+		mortgageProviders: {
+			title:"Uitgebreide belastingoplossingen op maat voor u"
 		}
 	},
 	faq: {

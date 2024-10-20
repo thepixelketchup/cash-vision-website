@@ -29,7 +29,7 @@ const MortgageProvidersSection = ({
 	category
 }: {
 	title: string
-	desc: string
+	desc?: string
 	category:"tax" | "mortgage"
 }) => {
 	return (

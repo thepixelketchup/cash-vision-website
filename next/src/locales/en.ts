@@ -195,7 +195,9 @@ const en = {
 				},
 			],
 		},
-
+		mortgageProviders:{
+			title:"Comprehensive Tax Solutions Tailored for You"
+		}
 	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",

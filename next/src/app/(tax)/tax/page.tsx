@@ -29,8 +29,7 @@ const page = () => {
 			<Features title={translations.tax.features.title} featuresData={translations.tax.features.featureCards} />
 			<Services category="tax" />
 			<MortgageProvidersSection
-				title="Comprehensive Tax Solutions Tailored for You"
-				desc="Tools and providers"
+				title={translations.tax.mortgageProviders.title}
 				category="tax"
 			/>
 			{/*<Testimonials category="tax" />*/}
