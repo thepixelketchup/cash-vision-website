@@ -159,10 +159,14 @@ const nl = {
 				},
 			]
 		}
-
-
 	},
-
+	tax:{
+		banner:{
+			title:"Maximaliseer uw belastingteruggave, minimaliseer uw zorgen",
+			description:"Laat uw Indiase belastingadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.",
+			cta:"Begin nu!"
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:

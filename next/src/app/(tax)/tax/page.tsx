@@ -1,3 +1,5 @@
+"use client"
+
 import taxImage from '@/assets/taxImage.png'
 import Banner from '@/ui/Banner'
 import BottomBanner from '@/ui/modules/blog/BottomBanner'
@@ -7,16 +9,20 @@ import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection
 import Resources from '@/ui/tax-mortgage/Resources'
 import Services from '@/ui/tax-mortgage/Services'
 import Testimonials from '@/ui/tax-mortgage/Testimonials'
+import {useLanguage} from "@/context/LanguageContext";
 
 const page = () => {
+
+	const {translations} = useLanguage()
+
 	return (
 		<>
 			<Banner
-				heading="Maximize Your Tax Returns, Minimize Your Worries"
-				subheading="Let your Indian Tax Advisors handle the complexities, while you focus on your life in Netherlands."
+				heading={translations.tax.banner.title}
+				subheading={translations.tax.banner.description}
 				imgUrl={taxImage}
 				button
-				buttonText="Get Started Now!"
+				buttonText={translations.tax.banner.cta}
 				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
@@ -27,7 +33,7 @@ const page = () => {
 				desc="Tools and providers"
 				category="tax"
 			/>
-			<Testimonials category="tax" />
+			{/*<Testimonials category="tax" />*/}
 			<Resources category="tax" buttonURL="/knowledge-hub/tax" />
 			<FaqSection category="tax" />
 			<BottomBanner />

@@ -160,6 +160,13 @@ const en = {
 			]
 		}
 	},
+	tax:{
+		banner:{
+			title:"Maximize Your Tax Returns, Minimize Your Worries",
+			description:"Let your Indian Tax Advisors handle the complexities, while you focus on your life in Netherlands.",
+			cta:"Get Started Now!"
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:
