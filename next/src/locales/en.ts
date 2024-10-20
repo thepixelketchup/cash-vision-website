@@ -165,7 +165,37 @@ const en = {
 			title:"Maximize Your Tax Returns, Minimize Your Worries",
 			description:"Let your Indian Tax Advisors handle the complexities, while you focus on your life in Netherlands.",
 			cta:"Get Started Now!"
-		}
+		},
+		features:{
+			title:"Navigating Dutch Taxes: A Complex Landscape",
+			featureCards:[
+				{
+					title: 'Experienced Indian Professional',
+					description:
+						'We understand the unique needs of Indian expats in the Netherlands.',
+					Icon: IoShieldCheckmark,
+				},
+				{
+					title: 'Deep Knowledge of Dutch Regulations',
+					description:
+						'We stay up-to-date on the latest Dutch tax and mortgage laws to ensure you receive the most accurate advice.',
+					Icon: FaBriefcase,
+				},
+				{
+					title: 'Focus on What Matters',
+					description:
+						'Let us handle your finances so you can focus on building your life in the Netherlands.',
+					Icon: TfiTarget,
+				},
+				{
+					title: 'Transparent Communication',
+					description:
+						'We keep you informed and discuss details in every step. Our team is fluent in both Hindi and Dutch',
+					Icon: LuMessageSquare,
+				},
+			],
+		},
+
 	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",

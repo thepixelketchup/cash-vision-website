@@ -32,7 +32,7 @@ const featureData: FeaturesCardData = [
 	},
 ]
 
-const Features = ({ title }: FeaturesProps) => {
+const Features = ({ title, featuresData }: FeaturesProps) => {
 	return (
 		<div className="flex min-h-[60vh] w-full flex-col items-center gap-8 px-mobileSides py-20 xl:px-sides">
 			{title && (
@@ -44,7 +44,7 @@ const Features = ({ title }: FeaturesProps) => {
 				</h1>
 			)}
 			<div className="grid grid-cols-1 sm:grid-cols-2 gap-8 place-items-center xl:flex w-full xl:items-center xl:justify-between">
-				{featureData.map((feature, index) => (
+				{featuresData.map((feature, index) => (
 					<FeatureCard
 						key={index}
 						title={feature.title}

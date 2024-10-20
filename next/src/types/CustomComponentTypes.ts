@@ -83,6 +83,7 @@ export type BannerProps = {
 // Tax-Mortgage Features Component
 export type FeaturesProps = {
 	title?: string
+	featuresData:FeaturesCardType[]
 }
 
 // TabNavigation Component

@@ -26,7 +26,7 @@ const page = () => {
 				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
-			<Features title="Navigating Dutch Taxes: A Complex Landscape" />
+			<Features title={translations.tax.features.title} featuresData={translations.tax.features.featureCards} />
 			<Services category="tax" />
 			<MortgageProvidersSection
 				title="Comprehensive Tax Solutions Tailored for You"
