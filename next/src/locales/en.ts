@@ -1,3 +1,6 @@
+import services1 from '@/assets/services1.png'
+import services2 from '@/assets/services2.png'
+
 const en = {
 	headerMenu: [
 		{
@@ -39,6 +42,45 @@ const en = {
 			title:`Your Financial Journey, <br class="md:block hidden" /><span class="text-brown500">Our Expertise</span>`,
 			description: `<strong>You're not alone.</strong> At <strong>CashVision</strong>, we understand your unique challenges. As fellow Indians, we speak your language, both literally and culturally. Our deep understanding of Indian financial practices combined with our expertise in the Dutch system ensures you get the best possible advice.`,
 			buttons:[{text:"Mortgage Advice", link:"/mortgage"}, {text:"Tax Advice", link:"/tax"}]
+		},
+		services:{
+			title:`How can we <span class="text-brown500">Help?</span>`,
+			cardData:{
+				one:{
+					cardTitle:"Hassle-Free Mortgages",
+					cardDesc:"We guide you through the entire mortgage process, from finding the best rates to securing the right loan for your needs.",
+					image:services1,
+					buttons: [
+						{
+							text: 'Buy your first house',
+							href: '/blog/buying-a-house-in-the-netherlands',
+						},
+						{
+							text: 'Forward existing interest rate',
+							href: '/blog/new-house-mortgage',
+						},
+						{
+							text: 'Home Value Appreciation',
+							href: '/blog/home-value-appreciation-in-the-netherlands',
+						},
+					]
+				},
+				two:{
+					cardTitle:"Tax Filing and Optimization",
+					cardDesc:"We handle all aspects of tax filing, ensuring you meet all deadlines and claim all eligible deductions.",
+					image:services2,
+					buttons: [
+						{
+							text: 'Information on Tax',
+							href: '/blog/tax-deductions-for-sole-proprietorships-in-the-netherlands',
+						},
+						{
+							text: 'Filing Tax Returns',
+							href: '/blog/filing-tax-returns-in-the-netherlands',
+						},
+					]
+				}
+			}
 		}
 	},
 	faq: {

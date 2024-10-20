@@ -1,3 +1,6 @@
+import services1 from '@/assets/services1.png'
+import services2 from '@/assets/services2.png'
+
 const nl = {
 	headerMenu: [
 		{
@@ -39,8 +42,46 @@ const nl = {
 			title:`Uw financiële reis, <br class="md:block hidden" /><span class="text-brown500">Onze expertise</span>`,
 			description: `<strong>U staat er niet alleen voor.</strong> Bij <strong>CashVision</strong> begrijpen we uw unieke uitdagingen. Als mede-Indiërs spreken we uw taal, zowel letterlijk als cultureel. Onze diepgaande kennis van Indiase financiële praktijken, gecombineerd met onze expertise in het Nederlandse systeem, zorgt ervoor dat u het best mogelijke advies krijgt.`,
 			buttons:[{text:"Hypotheekadvies", link:"/mortgage"}, {text:"Belastingadvies", link:"/tax"}]
+		},
+		services:{
+			title:`Hoe kunnen wij <span class="text-brown500">Helpen?</span>`,
+			cardData:{
+				one:{
+					cardTitle:"Zorgeloze Hypotheken",
+					cardDesc:"Wij begeleiden u door het hele hypotheekproces, van het vinden van de beste tarieven tot het afsluiten van de juiste lening voor uw behoeften.",
+					image:services1,
+					buttons: [
+						{
+							text: 'Koop uw eerste huis',
+							href: '/blog/buying-a-house-in-the-netherlands',
+						},
+						{
+							text: 'Huidige rente vastzetten',
+							href: '/blog/new-house-mortgage',
+						},
+						{
+							text: 'Waardestijging van uw woning',
+							href: '/blog/home-value-appreciation-in-the-netherlands',
+						},
+					]
+				},
+				two:{
+					cardTitle:"Belastingaangifte en Optimalisatie",
+					cardDesc:"Wij verzorgen alle aspecten van de belastingaangifte, zorgen ervoor dat u alle deadlines haalt en alle in aanmerking komende aftrekposten claimt.",
+					image:services2,
+					buttons: [
+						{
+							text: 'Informatie over belastingen',
+							href: '/blog/tax-deductions-for-sole-proprietorships-in-the-netherlands',
+						},
+						{
+							text: 'Belastingaangiften indienen',
+							href: '/blog/filing-tax-returns-in-the-netherlands',
+						},
+					]
+				}
+			}
 		}
-
 	},
 
 	faq: {

@@ -140,3 +140,21 @@ type StatsButtonType = {
 	text: string
 	link: string
 }
+
+//Services Component
+export type ServicesComponentType = {
+	title: string;
+	cardData: {
+		[key: string]: CardDataType;
+	};
+};
+
+type CardDataType = {
+	cardTitle: string;
+	cardDesc: string;
+	image: StaticImageData;
+	buttons: {
+		text: string;
+		href: string;
+	}[];
+};
