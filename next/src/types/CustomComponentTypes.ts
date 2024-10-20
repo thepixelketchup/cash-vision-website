@@ -127,3 +127,16 @@ export type HeroPropTypes={
 	cta:string
 	features:string[]
 }
+
+// Stats Component
+export type StatsPropTypes={
+	stats:Record<string, string>
+	title:string
+	description:string
+	buttons:StatsButtonType[]
+}
+
+type StatsButtonType = {
+	text: string
+	link: string
+}

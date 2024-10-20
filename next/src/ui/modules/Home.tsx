@@ -15,7 +15,7 @@ export default function Home() {
 	return (
 		<>
 			<Hero title={translations.home.hero.title} subtitle={translations.home.hero.subtitle} description={translations.home.hero.description} cta={translations.home.hero.cta} features={translations.home.hero.features} />
-			<Stats />
+			<Stats stats={translations.home.stats.numbers} title={translations.home.stats.title} description={translations.home.stats.description} buttons={translations.home.stats.buttons} />
 			<Services />
 			<Features />
 			<Testimonials category="about" />

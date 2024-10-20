@@ -29,7 +29,18 @@ const nl = {
 			description:`Naadloze belastingaangifte en hypotheekoplossingen <br class="lg:block hidden" />door Indiase experts`,
 			cta:"Begin nu!",
 			features:["Betrouwbaar", "Persoonlijk", "Vriendelijk"]
+		},
+		stats:{
+			numbers:{
+				"Totaal aantal klanten": '150',
+				"Hypotheekaanvragen": '100+',
+				"Beoordeling": '5.0',
+			},
+			title:`Uw financiële reis, <br class="md:block hidden" /><span class="text-brown500">Onze expertise</span>`,
+			description: `<strong>U staat er niet alleen voor.</strong> Bij <strong>CashVision</strong> begrijpen we uw unieke uitdagingen. Als mede-Indiërs spreken we uw taal, zowel letterlijk als cultureel. Onze diepgaande kennis van Indiase financiële praktijken, gecombineerd met onze expertise in het Nederlandse systeem, zorgt ervoor dat u het best mogelijke advies krijgt.`,
+			buttons:[{text:"Hypotheekadvies", link:"/mortgage"}, {text:"Belastingadvies", link:"/tax"}]
 		}
+
 	},
 
 	faq: {
