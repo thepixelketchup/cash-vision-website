@@ -348,6 +348,31 @@ const nl = {
 					Icon: LuMessageSquare,
 				},
 			],
+		},
+		services:{
+			title:"Hoe kunnen wij u helpen?",
+			description:"Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.",
+			buttons:[
+				{ text: 'Bereken maximale hypotheek', href: '/mortgage/maximum-mortgage-calculator' },
+				{ text: 'Huidige rente', href: '/mortgage/mortgage-interest-rates' },
+				{ text: 'Koop uw eerste huis', href: '/blog/buying-a-house-in-the-netherlands' },
+				{ text: 'Een realistisch bod uitbrengen', href: '/blog/realistic-offer-on-a-house' },
+				{ text: 'Koop uw tweede huis', href: '/blog/new-house-mortgage' },
+				{ text: 'Waardestijging van uw woning', href: '/blog/home-value-appreciation-in-the-netherlands' },
+				{ text: 'Wijzigingen in NHG en hypotheeklimiet', href: '/blog/changes-to-nhg-and-the-mortgage-limit-for-2024-and-2025-what-homebuyers-need-to-know' },
+				{ text: 'Hypotheektypes', href: '/blog/mortgage-types-in-the-netherlands-a-guide-from-cash-vision' },
+			],
+			cardData:{
+				cardTitle:`Nog steeds verdwaald?<br/>Laat ons u helpen`,
+				cardDesc:`Navigeren door het hypotheekproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
+				image:services1,
+				buttons: [
+					{
+						text: 'Maak een afspraak',
+						href: '/book-appointment',
+					}
+				]
+			}
 		}
 	},
 	faq: {

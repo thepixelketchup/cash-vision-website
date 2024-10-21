@@ -348,6 +348,31 @@ const en = {
 					Icon: LuMessageSquare,
 				},
 			]
+		},
+		services:{
+			title:"How can we help you?",
+			description:"Just tell us what your situation is and leave the rest to Cash Vision.",
+			buttons:[
+				{ text: 'Calculate maximum Mortgage', href: '/mortgage/maximum-mortgage-calculator' },
+				{ text: 'Current Interest Rate', href: '/mortgage/mortgage-interest-rates' },
+				{ text: 'Buy your first house', href: '/blog/buying-a-house-in-the-netherlands' },
+				{ text: 'Making a realistic offer', href: '/blog/realistic-offer-on-a-house' },
+				{ text: 'Buy your second house', href: '/blog/new-house-mortgage' },
+				{ text: 'Home value appreciation', href: '/blog/home-value-appreciation-in-the-netherlands' },
+				{ text: 'Changes to NHG and Mortgage limit', href: '/blog/changes-to-nhg-and-the-mortgage-limit-for-2024-and-2025-what-homebuyers-need-to-know' },
+				{ text: 'Mortgage Types', href: '/blog/mortgage-types-in-the-netherlands-a-guide-from-cash-vision' },
+			],
+			cardData:{
+				cardTitle:`Are you still lost?<br/>Let us help you`,
+				cardDesc:`Navigating the mortgage process can be overwhelming, but we're here to guide you every step of the way.`,
+				image:services1,
+				buttons: [
+					{
+						text: 'Book Appointment',
+						href: '/book-appointment',
+					}
+				]
+			}
 		}
 	},
 	faq: {

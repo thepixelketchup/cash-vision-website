@@ -27,7 +27,7 @@ const page = () => {
 				className="min-h-[90vh]"
 			/>
 			<Features featuresData={translations.mortgage.features.featureCards} />
-			{/*<Services category="mortgage" />*/}
+			<Services category="mortgage" title={translations.mortgage.services.title} description={translations.mortgage.services.description} buttons={translations.mortgage.services.buttons} cardData={translations.mortgage.services.cardData} />
 			{/*<MortgageProvidersSection*/}
 			{/*	title="Tailored Mortgage Solutions for Your Needs"*/}
 			{/*	desc="We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."*/}
