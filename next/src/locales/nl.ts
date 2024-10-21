@@ -434,6 +434,31 @@ const nl = {
 					link:"/blog/realistic-offer-on-a-house"
 				},
 			]
+		},
+		faq:{
+			title:`Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
+			faqData:[
+				{
+					heading: 'Blijft de hypotheekrenteaftrek bestaan?',
+					desc: 'Hoewel de toekomst onzeker is, suggereren de huidige beleidsmaatregelen geen directe veranderingen. Het is echter verstandig om goed geïnformeerd te blijven.',
+				},
+				{
+					heading: 'Vergelijken jullie alleen rentetarieven?',
+					desc: 'Wij analyseren zowel de rentetarieven als de totale hypotheekvoorwaarden om ervoor te zorgen dat u de beste deal krijgt.',
+				},
+				{
+					heading: 'Hoe kan ik mijn maandelijkse betalingen berekenen?',
+					desc: 'Uw nettobetaling is uw brutobetaling minus belastingvoordelen. Wij bieden tools om dit te vereenvoudigen.',
+				},
+				{
+					heading: 'Kan ik mijn hypotheekrente behouden bij verhuizing?',
+					desc: 'Sommige geldverstrekkers staan onder bepaalde voorwaarden rentetransfers toe.',
+				},
+				{
+					heading: 'Wat zijn hypotheekrisicoklassen?',
+					desc: 'Risicoklassen, gebaseerd op de verhouding tussen lening en waarde, bepalen uw rente. Lagere risico\'s krijgen over het algemeen betere rentetarieven.',
+				},
+			]
 		}
 
 	},

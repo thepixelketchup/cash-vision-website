@@ -434,6 +434,35 @@ const en = {
 					link:"/blog/realistic-offer-on-a-house"
 				},
 			]
+		},
+		faq:{
+			title:`Your questions <br class="lg:block hidden"/><span class="text-brown500">answered</span>`,
+			faqData:[
+				{
+					heading: 'Will Mortgage Interest Deduction Remain?',
+					desc: 'While the future is uncertain, current policies suggest no immediate \n' +
+						'changes. However, it\'s wise to stay informed.',
+				},
+				{
+					heading: 'Do You Only Compare Interest Rates?',
+					desc: 'We analyze both interest rates and overall mortgage terms to ensure the \n' +
+						'best deal.',
+				},
+				{
+					heading: 'How Can I Calculate My Monthly Payments?',
+					desc: 'Your net payment is your gross payment minus tax benefits. We offer \n' +
+						'tools to simplify this.',
+				},
+				{
+					heading: 'Can I Keep My Mortgage Rate When Moving?',
+					desc: 'Some lenders allow rate transfers under certain conditions.',
+				},
+				{
+					heading: 'What Are Mortgage Risk Classes?',
+					desc: 'Risk classes, based on loan-to-value ratios, determine your interest rate, \n' +
+						'with lower risks generally getting better rates.',
+				},
+			]
 		}
 	},
 	faq: {
