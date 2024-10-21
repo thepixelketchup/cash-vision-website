@@ -320,6 +320,34 @@ const nl = {
 			title:"Navigeren door de Nederlandse hypotheekmarkt? Wij staan voor u klaar",
 			description:"Laat uw Indiase hypotheekadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.",
 			cta:"Maak een afspraak"
+		},
+		features:{
+			featureCards:[
+				{
+					title: 'Ervaren Indiase Professionals',
+					description:
+						'Wij begrijpen de unieke behoeften van Indiase expats in Nederland.',
+					Icon: IoShieldCheckmark,
+				},
+				{
+					title: 'Diepgaande Kennis van Nederlandse Regelgeving',
+					description:
+						'Wij blijven op de hoogte van de nieuwste Nederlandse belasting- en hypotheekwetten, zodat u altijd het meest accurate advies ontvangt.',
+					Icon: FaBriefcase,
+				},
+				{
+					title: 'Focus op wat belangrijk is',
+					description:
+						'Laat ons uw financiën regelen, zodat u zich kunt concentreren op het opbouwen van uw leven in Nederland.',
+					Icon: TfiTarget,
+				},
+				{
+					title: 'Transparante Communicatie',
+					description:
+						'Wij houden u op de hoogte en bespreken de details in elke stap. Ons team spreekt vloeiend zowel Hindi als Nederlands.',
+					Icon: LuMessageSquare,
+				},
+			],
 		}
 	},
 	faq: {

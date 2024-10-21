@@ -26,7 +26,7 @@ const page = () => {
 				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
-			{/*<Features />*/}
+			<Features featuresData={translations.mortgage.features.featureCards} />
 			{/*<Services category="mortgage" />*/}
 			{/*<MortgageProvidersSection*/}
 			{/*	title="Tailored Mortgage Solutions for Your Needs"*/}
