@@ -413,6 +413,27 @@ const nl = {
 					image: user,
 				}
 			]
+		},
+		resources:{
+			title:"Bronnen",
+			cta:"Bekijk alles",
+			blogs:[
+				{
+					image: blog1,
+					text: 'Nieuw huis: Gaat de hypotheekrente ook mee?',
+					link:"/blog/new-house-mortgage"
+				},
+				{
+					image: blog2,
+					text: 'Een huis kopen in Nederland.',
+					link:"/blog/buying-a-house-in-the-netherlands"
+				},
+				{
+					image: blog3,
+					text: 'Een realistisch bod uitbrengen op een huis',
+					link:"/blog/realistic-offer-on-a-house"
+				},
+			]
 		}
 
 	},

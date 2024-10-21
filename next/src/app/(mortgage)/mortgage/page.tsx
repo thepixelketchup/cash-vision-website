@@ -34,7 +34,7 @@ const page = () => {
 				category="mortgage"
 			/>
 			<Testimonials category="mortgage" title={translations.mortgage.testimonials.title} description={translations.mortgage.testimonials.description} testimonialData={translations.mortgage.testimonials.testimonialsData} />
-			{/*<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" />*/}
+			<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" title={translations.mortgage.resources.title} cta={translations.mortgage.resources.cta} blogs={translations.mortgage.resources.blogs} />
 			{/*<FaqSection category="mortgage" />*/}
 			<BottomBanner />
 		</>

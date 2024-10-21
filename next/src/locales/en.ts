@@ -413,6 +413,27 @@ const en = {
 					image: user,
 				}
 			]
+		},
+		resources:{
+			title:"Resources",
+			cta:"View All",
+			blogs:[
+				{
+					image: blog1,
+					text: 'New house: Will the mortgage interest also move?',
+					link:"/blog/new-house-mortgage"
+				},
+				{
+					image: blog2,
+					text: 'Buying a house in the Netherlands.',
+					link:"/blog/buying-a-house-in-the-netherlands"
+				},
+				{
+					image: blog3,
+					text: 'Making a realistic offer on a house',
+					link:"/blog/realistic-offer-on-a-house"
+				},
+			]
 		}
 	},
 	faq: {
