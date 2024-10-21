@@ -44,7 +44,7 @@ const Features = ({ title, featuresData }: FeaturesProps) => {
 				</h1>
 			)}
 			<div className="grid grid-cols-1 sm:grid-cols-2 gap-8 place-items-center xl:flex w-full xl:items-center xl:justify-between">
-				{featuresData.map((feature, index) => (
+				{featuresData!.map((feature, index) => (
 					<FeatureCard
 						key={index}
 						title={feature.title}

@@ -315,6 +315,13 @@ const nl = {
 			]
 		}
 	},
+	mortgage:{
+		banner:{
+			title:"Navigeren door de Nederlandse hypotheekmarkt? Wij staan voor u klaar",
+			description:"Laat uw Indiase hypotheekadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.",
+			cta:"Maak een afspraak"
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:

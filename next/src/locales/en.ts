@@ -315,6 +315,13 @@ const en = {
 			]
 		}
 	},
+	mortgage:{
+		banner:{
+			title:"Navigating the Dutch Mortgage Market? We've Got You Covered",
+			description:"Let your Indian Mortgage Advisors handle the complexities, while you focus on your life in Netherlands.",
+			cta:"Book an Appointment"
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:
