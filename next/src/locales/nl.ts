@@ -373,7 +373,48 @@ const nl = {
 					}
 				]
 			}
+		},
+		mortgageProviders:{
+			title:"Uitgebreide belastingoplossingen op maat voor u",
+			desc:"We vergelijken meer dan 40 banken, waaronder uw eigen bank, en vinden de beste deal voor u. Zowel nu als in de toekomst."
+		},
+		testimonials:{
+			title:"Wat onze klanten van ons vinden",
+			description:"Cash Vision biedt deskundig hypotheekadvies en helpt klanten bij het vinden van op maat gemaakte oplossingen voor hun financieringsbehoeften. Vertrouw op onze expertise om u moeiteloos door elke stap van het hypotheekproces te begeleiden.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'We hebben een geweldige ervaring gehad met Cash Vision. Ze waren vanaf het begin professioneel en ondersteunend. Ze begeleidden ons door elke stap van het hypotheekproces met duidelijke uitleg en snelle antwoorden op onze vragen. Hun deskundig advies en toewijding maakten het proces echt stressvrij. We bevelen Cash Vision ten zeerste aan aan iedereen die hypotheekdiensten nodig heeft.',
+					name: 'Sarbani Burman',
+					image: user,
+				},
+				{
+					id: 2,
+					text: "Soepel en professioneel. Alles werd duidelijk vanaf het eerste telefoongesprek. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanbevelen aan iedereen die op zoek is naar een hypotheekadviseur.",
+					name: 'Rahul Bhardwaj',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'Ik had de beste ervaring met Cash Vision voor hypotheekadvies. Cash Vision was een grote hulp bij het beantwoorden van zelfs de kleinste vragen en was altijd bereikbaar. Mijn leenproces verliep zeer soepel dankzij Cash Vision. Ik zou Cash Vision zeker aanbevelen voor hypotheekdiensten.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Radhika en het team van Cash Vision waren enorm behulpzaam bij onze inspanningen om een huis te kopen en gaven uitstekend en tijdig hypotheekadvies. Ik zou hen aanbevelen als je op zoek bent naar een eigen woning. Van rentetarieven tot soepele communicatie met de bank en notaris, je kunt op hen rekenen.',
+					name: 'Proma Nautiyal',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'Ik wil graag mijn ervaring delen met Cash Vision, een bedrijf dat mij hypotheekadvies heeft gegeven. Radhika, die mij gedurende het hele proces heeft begeleid, bood een gepersonaliseerde service met veel aandacht voor detail. Ze legde geduldig elke stap van het proces uit en beantwoordde vriendelijk al mijn vragen. Ik voelde me op mijn gemak om al mijn vragen met haar te bespreken en advies in te winnen over wat het beste paste bij mijn financiële situatie. Ik beveel Cash Vision sterk aan voor hypotheekadvies.',
+					name: 'Sudheer Yalla',
+					image: user,
+				}
+			]
 		}
+
 	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",

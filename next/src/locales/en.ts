@@ -373,6 +373,46 @@ const en = {
 					}
 				]
 			}
+		},
+		mortgageProviders:{
+			title:"Comprehensive Tax Solutions Tailored for You",
+			desc:"We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."
+		},
+		testimonials:{
+			title:"What our clients think of us",
+			description:"Cash Vision provides expert mortgage advice, helping clients find tailored solutions for their home financing needs. Trust our expertise to guide you through every step of the mortgage process with ease.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'We had a great experience working with Cash Vision. They were professional and supportive from the very beginning. They guided us through every step of the mortgage process with clear explanations and prompt responses to our queries. Their expert advice and dedication made the process really stress-free. We highly recommend Cash Vision to anyone in need of mortgage services.',
+					name: 'Sarbani Burman',
+					image: user,
+				},
+				{
+					id: 2,
+					text: "Smooth and professional. Everything was made clear from the first phone call. I didn't have to worry about anything and I got the best rate available in the market. I would definitely recommend Cash Vision to anyone who is looking out for a mortgage advisor.",
+					name: 'Rahul Bhardwaj',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'I had the best experience with Cash Vision for mortgage advice. Cash Vision was a great help with answering all the silliest questions and was reachable anytime. My loan process was very smooth because of Cash Vision. I would definitely recommend Cash Vision for mortgage services.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 4,
+					text: 'Radhika and the Cash Vision team were super helpful with our house buying efforts and provided excellent and timely mortgage advice. I would recommend them if you\'re looking to get your own place. Right from interest rates to smooth banking and notary communication, you can count on them.',
+					name: 'Proma Nautiyal',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'I would like to share my experience with Cash Vision, a firm that provided me with mortgage advice. Radhika, who assisted me throughout the process, offered a personalised service with great attention to detail. She patiently explained every step of the process and kindly answered all of my questions. I felt comfortable discussing all my queries with her and seeking guidance on what best suited my financial condition. I strongly recommend Cash Vision for mortgage advice.',
+					name: 'Sudheer Yalla',
+					image: user,
+				}
+			]
 		}
 	},
 	faq: {

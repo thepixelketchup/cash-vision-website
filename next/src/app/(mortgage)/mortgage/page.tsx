@@ -28,12 +28,12 @@ const page = () => {
 			/>
 			<Features featuresData={translations.mortgage.features.featureCards} />
 			<Services category="mortgage" title={translations.mortgage.services.title} description={translations.mortgage.services.description} buttons={translations.mortgage.services.buttons} cardData={translations.mortgage.services.cardData} />
-			{/*<MortgageProvidersSection*/}
-			{/*	title="Tailored Mortgage Solutions for Your Needs"*/}
-			{/*	desc="We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."*/}
-			{/*	category="mortgage"*/}
-			{/*/>*/}
-			{/*<Testimonials category="mortgage" />*/}
+			<MortgageProvidersSection
+				title={translations.mortgage.mortgageProviders.title}
+				desc={translations.mortgage.mortgageProviders.desc}
+				category="mortgage"
+			/>
+			<Testimonials category="mortgage" title={translations.mortgage.testimonials.title} description={translations.mortgage.testimonials.description} testimonialData={translations.mortgage.testimonials.testimonialsData} />
 			{/*<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" />*/}
 			{/*<FaqSection category="mortgage" />*/}
 			<BottomBanner />
