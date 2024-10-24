@@ -119,7 +119,8 @@ export function ServicesCard({
 			<Image
 				src={image}
 				alt="title"
-				className="hidden aspect-auto w-[40%] lg:block"
+				loading="eager"
+				className="hidden aspect-auto w-[30%] lg:block"
 			/>
 		</div>
 	)
