@@ -10,7 +10,7 @@ const page = () => {
 		<AboutBanner/>
 		<Team/>
 		<AboutServices/>
-		<Testimonials category="about"/>
+		{/*<Testimonials category="about"/>*/}
 		<BottomBanner/>
 	</>
 }

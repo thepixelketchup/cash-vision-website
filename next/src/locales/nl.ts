@@ -463,120 +463,117 @@ const nl = {
 
 	},
 	faq: {
-		title: "Have Questions? We've Got the Answers",
+		title: "Vragen? Wij Hebben de Antwoorden",
 		subtitle:
-			'Find answers to all your queries about mortgages and taxes in the Netherlands.',
+			'Vind antwoorden op al je vragen over hypotheken en belastingen in Nederland.',
 		tax: {
-			title: "Tax Questions? We've Got You Covered",
-			subtitle: 'Clear and simple answers to your most common tax questions.',
+			title: "Vragen over Belasting? Wij Hebben je Gedekt",
+			subtitle: 'Duidelijke en eenvoudige antwoorden op je meest voorkomende belastingvragen.',
 			'general-tax-questions': [
 				{
-					heading: 'What services do you offer for tax preparation?',
+					heading: 'Welke diensten bieden jullie voor belastingvoorbereiding?',
 					content:
-						'We offer comprehensive tax preparation services, including individual and business tax returns, tax planning, and advisory services to ensure compliance with the latest tax laws and regulations.',
+						'Wij bieden uitgebreide belastingvoorbereidingsdiensten, waaronder aangiftes voor particulieren en bedrijven, belastingplanning en adviesdiensten om ervoor te zorgen dat je voldoet aan de laatste belastingwetten en -regels.',
 				},
 				{
-					heading: 'How do I know which tax forms I need to file?',
+					heading: 'Hoe weet ik welke belastingformulieren ik moet invullen?',
 					content:
-						"The forms you need depend on your income sources, filing status, and specific deductions or credits. During our consultation, we'll determine the appropriate forms for your situation and handle the filing process for you.",
+						'De benodigde formulieren hangen af van je inkomstenbronnen, je aangiftestatus en specifieke aftrekken of kredieten. Tijdens ons consult bepalen we de juiste formulieren voor jouw situatie en regelen we het indieningsproces voor je.',
 				},
 				{
-					heading: 'When are taxes due?',
+					heading: 'Wanneer moeten de belastingen worden ingediend?',
 					content:
-						"The typical tax deadline for individuals and businesses is from the first of March till the first of June. We'll keep you informed about deadlines and ensure timely filing.",
+						'De gebruikelijke belastingtermijn voor particulieren en bedrijven is van 1 maart tot 1 juni. We houden je op de hoogte van deadlines en zorgen voor tijdige indiening.',
 				},
 				{
-					heading:
-						'Can you help with past due taxes or tax problems with the IRS?',
+					heading: 'Kunnen jullie helpen met achterstallige belastingen of belastingproblemen met de belastingdienst?',
 					content:
-						'Yes, we specialize in resolving tax issues, including past due taxes, IRS audits, and tax debt settlements. We can negotiate on your behalf to reach the best possible outcome.',
+						'Ja, wij zijn gespecialiseerd in het oplossen van belastingproblemen, inclusief achterstallige belastingen, belastingcontroles en schuldafspraken. We kunnen namens jou onderhandelen om de best mogelijke uitkomst te bereiken.',
 				},
 			],
 			'tax-planning-and-strategy': [
 				{
-					heading: 'Do you offer tax planning for businesses?',
+					heading: 'Bieden jullie belastingplanning voor bedrijven aan?',
 					content:
-						'Yes, we provide tailored tax planning services for businesses, including small businesses and corporations. Our goal is to optimize your tax position and align it with your business objectives.',
+						'Ja, we bieden op maat gemaakte belastingplanning voor bedrijven, inclusief kleine ondernemingen en vennootschappen. Ons doel is om je fiscale positie te optimaliseren en af te stemmen op je bedrijfsdoelstellingen.',
 				},
 				{
-					heading: 'What are the benefits of tax planning?',
+					heading: 'Wat zijn de voordelen van belastingplanning?',
 					content:
-						'Effective tax planning can help you save money, avoid surprises at tax time, and ensure compliance with tax laws. It also allows you to make informed financial decisions throughout the year.',
+						'Effectieve belastingplanning kan je helpen geld te besparen, verrassingen tijdens de belastingperiode te voorkomen en ervoor te zorgen dat je voldoet aan de belastingwetten. Het stelt je ook in staat om het hele jaar door weloverwogen financiële beslissingen te nemen.',
 				},
 			],
 			'tax-deductions-and-credits': [
 				{
-					heading: 'What deductions can I claim on my tax return?',
+					heading: 'Welke aftrekken kan ik claimen op mijn belastingaangifte?',
 					content:
-						"Common deductions include those for mortgage interest, charitable contributions, medical expenses, and student loan interest. We'll review your financial situation to identify all eligible deductions.",
+						'Veel voorkomende aftrekken zijn onder andere hypotheekrente, liefdadigheidsdonaties, medische kosten en rente op studieleningen. Wij bekijken je financiële situatie om alle in aanmerking komende aftrekken te identificeren.',
 				},
 				{
-					heading:
-						'What is the difference between a tax deduction and a tax credit?',
+					heading: 'Wat is het verschil tussen een belastingaftrek en een belastingkrediet?',
 					content:
-						'A tax deduction reduces your taxable income, while a tax credit directly reduces the amount of tax you owe. Both can lower your tax bill, but tax credits are generally more beneficial.',
+						'Een belastingaftrek vermindert je belastbaar inkomen, terwijl een belastingkrediet direct het bedrag aan belastingen dat je verschuldigd bent, vermindert. Beide kunnen je belastingaanslag verlagen, maar belastingkredieten zijn over het algemeen gunstiger.',
 				},
 				{
-					heading: 'Can I claim deductions for home office expenses?',
+					heading: 'Kan ik aftrekken claimen voor thuiswerkkosten?',
 					content:
-						"Yes, if you use part of your home exclusively for business purposes, you may be eligible for home office deductions. We'll help you determine if you qualify and calculate the appropriate deduction.",
+						'Ja, als je een deel van je huis uitsluitend voor zakelijke doeleinden gebruikt, kom je mogelijk in aanmerking voor thuiswerkaftrekken. Wij helpen je bepalen of je in aanmerking komt en berekenen de juiste aftrek.',
 				},
 			],
 		},
 		mortgage: {
-			title: 'Mortgage Queries? Let’s Simplify It',
+			title: 'Vragen over Hypotheken? Wij Maken het Simpel',
 			subtitle:
-				'Find answers to all your questions about getting a mortgage in the Netherlands.',
+				'Vind antwoorden op al je vragen over het verkrijgen van een hypotheek in Nederland.',
 			'mortgage-basics': [
 				{
-					heading: 'What types of mortgages do you offer?',
+					heading: 'Welke soorten hypotheken bieden jullie aan?',
 					content:
-						"We offer various mortgage options, including fixed-rate mortgages, adjustable-rate mortgages (ARMs), FHA loans, VA loans, and more. We'll help you choose the right mortgage based on your financial situation and goals.",
+						'Wij bieden verschillende hypotheekopties, waaronder hypotheken met een vaste rente, hypotheken met een variabele rente (ARMs), FHA-leningen, VA-leningen en meer. Wij helpen je de juiste hypotheek te kiezen op basis van je financiële situatie en doelen.',
 				},
 				{
-					heading: 'How do I qualify for a mortgage?',
+					heading: 'Hoe kom ik in aanmerking voor een hypotheek?',
 					content:
-						"Qualification depends on factors such as your credit score, income, debt-to-income ratio, and employment history. We'll guide you through the process, helping you understand the requirements and improve your chances of approval.",
+						'De kwalificatie hangt af van factoren zoals je kredietscore, inkomen, schuld-inkomensverhouding en arbeidsverleden. Wij begeleiden je door het proces en helpen je de vereisten te begrijpen en je kansen op goedkeuring te verbeteren.',
 				},
 				{
-					heading:
-						'What is the difference between a fixed-rate and adjustable-rate mortgage?',
+					heading: 'Wat is het verschil tussen een hypotheek met vaste rente en een hypotheek met variabele rente?',
 					content:
-						'A fixed-rate mortgage has a consistent interest rate and monthly payment throughout the loan term, while an adjustable-rate mortgage (ARM) has an interest rate that can change periodically based on market conditions.',
+						'Een hypotheek met vaste rente heeft een constante rente en maandelijkse betaling gedurende de looptijd van de lening, terwijl een hypotheek met variabele rente (ARM) een rente heeft die periodiek kan veranderen op basis van marktomstandigheden.',
 				},
 			],
 			'mortgage-application-process': [
 				{
-					heading: 'What documents do I need to apply for a mortgage?',
+					heading: 'Welke documenten heb ik nodig om een hypotheek aan te vragen?',
 					content:
-						"Common documents include proof of income (e.g., pay stubs, tax returns), proof of assets (e.g., bank statements), credit reports, and identification. We'll provide a detailed checklist during the application process.",
+						'Veelvoorkomende documenten zijn bewijs van inkomen (bijv. loonstrookjes, belastingaangiften), bewijs van activa (bijv. bankafschriften), kredietrapporten en identificatie. Wij verstrekken een gedetailleerde checklist tijdens het aanvraagproces.',
 				},
 				{
-					heading: 'How long does it take to get approved for a mortgage?',
+					heading: 'Hoe lang duurt het om goedgekeurd te worden voor een hypotheek?',
 					content:
-						"The approval process can take anywhere from a few days to a few weeks, depending on the complexity of your financial situation. We'll keep you informed every step of the way.",
+						'Het goedkeuringsproces kan variëren van enkele dagen tot enkele weken, afhankelijk van de complexiteit van je financiële situatie. Wij houden je op de hoogte tijdens elke stap van het proces.',
 				},
 				{
-					heading: 'Can I get pre-approved for a mortgage?',
+					heading: 'Kan ik vooraf goedgekeurd worden voor een hypotheek?',
 					content:
-						'Yes, we offer mortgage pre-approval services, which can give you a clearer idea of how much you can borrow and make you a more competitive buyer in the housing market.',
+						'Ja, wij bieden diensten voor hypotheekvoorafkeuring, waarmee je een duidelijker beeld krijgt van hoeveel je kunt lenen en waarmee je een concurrerender koper wordt op de huizenmarkt.',
 				},
 			],
 			'mortgage-refinancing': [
 				{
-					heading: 'What is mortgage refinancing?',
+					heading: 'Wat is het herfinancieren van een hypotheek?',
 					content:
-						'Refinancing involves replacing your current mortgage with a new one, often to secure a lower interest rate, reduce monthly payments, or change the loan term. We can help you determine if refinancing is a good option for you.',
+						'Herfinancieren houdt in dat je je huidige hypotheek vervangt door een nieuwe, vaak om een lagere rente te krijgen, maandelijkse betalingen te verlagen of de looptijd van de lening te wijzigen. Wij helpen je bepalen of herfinanciering een goede optie voor je is.',
 				},
 				{
-					heading: 'When should I consider refinancing my mortgage?',
+					heading: 'Wanneer moet ik overwegen om mijn hypotheek te herfinancieren?',
 					content:
-						"Consider refinancing if interest rates have dropped, your credit score has improved, or you need to access equity in your home. We'll evaluate your situation to see if refinancing makes financial sense.",
+						'Overweeg herfinanciering als de rentetarieven zijn gedaald, je kredietscore is verbeterd, of je toegang nodig hebt tot het eigen vermogen in je huis. Wij evalueren je situatie om te zien of herfinanciering financieel zinvol is.',
 				},
 				{
-					heading: 'What are the costs associated with refinancing?',
+					heading: 'Wat zijn de kosten die gepaard gaan met herfinanciering?',
 					content:
-						"Refinancing typically involves costs such as application fees, appraisal fees, and closing costs. We'll provide a breakdown of the expenses and help you weigh the benefits against the costs.",
+						'Herfinanciering brengt doorgaans kosten met zich mee, zoals aanvraagkosten, taxatiekosten en afsluitkosten. Wij geven een overzicht van de kosten en helpen je de voordelen af te wegen tegen de kosten.',
 				},
 			],
 		},
@@ -1213,10 +1210,10 @@ const nl = {
 			'Connect with your trusted Indian advisors for any mortgage or tax inquiries in the Netherlands.',
 	},
 	mortgageInterestProviders: {
-		title: 'Find the Right Mortgage Providers for Your Needs',
+		title: 'Vind de Juiste Hypotheekaanbieders voor Uw Behoeften',
 		subtitle:
-			'Browse our comprehensive list of mortgage interest providers tailored for your life in the Netherlands.',
-	},
+			'Blader door onze uitgebreide lijst van hypotheekrenteaanbieders, afgestemd op uw leven in Nederland.',
+	}
 }
 
 export default nl

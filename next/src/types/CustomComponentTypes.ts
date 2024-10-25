@@ -107,14 +107,19 @@ export type FAQItem = {
 }
 
 export type FAQCategory = {
-	[category: string]: FAQItem[]
+	title: string
+	subtitle: string
+	[section: string]: FAQItem[] | string // Allows both string types for 'title' and 'subtitle', and FAQItem[] for dynamic sections
 }
 
 export type FAQData = {
 	title: string
+	subtitle: string
 	tax: FAQCategory
 	mortgage: FAQCategory
 }
+
+
 
 export type FAQAccordionProps = {
 	category: 'all' | 'tax' | 'mortgage'
