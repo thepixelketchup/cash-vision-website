@@ -261,3 +261,44 @@ type AboutUsServiceData = {
 	title:string
 	description:string
 }
+
+//Contact Us
+
+export type ContactUsInfoType = {
+	title:string
+	contactData:ContactCardType[]
+	secondTitle:string
+	socials:{
+		icon:IconType
+		title:string
+		link:string
+	}[]
+	thirdTitle:string
+	description:string
+	cta:string
+}
+
+type ContactCardType = {
+	icon:IconType
+	content:{
+		heading:string
+		subheading:string
+	}[]
+}
+
+export type ContactFormType = {
+	title:string
+	fields:ContactFormField[]
+	cta:{
+		initial:string
+		loading:string
+		final:string
+	}
+}
+
+export type ContactFormField = {
+	type: string;
+	name: string;
+	placeholder: string;
+	ref?: any;
+}

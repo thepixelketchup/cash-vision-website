@@ -1,10 +1,11 @@
 'use client'
 
-import { FormEvent, forwardRef, useRef, useState } from 'react'
+import React, { FormEvent, forwardRef, useRef, useState } from 'react'
 import ClipLoader from 'react-spinners/ClipLoader'
 import CustomButton from './CustomButton'
+import {ContactFormField, ContactFormType} from "@/types/CustomComponentTypes";
 
-const ContactForm = () => {
+const ContactForm = ({title, fields, cta}:ContactFormType) => {
 	const emailRef = useRef<HTMLInputElement>(null)
 	const messageRef = useRef<HTMLTextAreaElement>(null)
 	const fNameRef = useRef<HTMLInputElement>(null)
@@ -12,23 +13,19 @@ const ContactForm = () => {
 	const phoneRef = useRef<HTMLInputElement>(null)
 	const [loading, setLoading] = useState<0|1|2>(0)
 
-	const contactFormFields = [
-		{ type: 'text', name: 'fName', placeholder: 'First Name', ref: fNameRef },
-		{ type: 'text', name: 'lName', placeholder: 'Last Name', ref: lNameRef },
-		{
-			type: 'number',
-			name: 'phone',
-			placeholder: 'Phone Number',
-			ref: phoneRef,
-		},
-		{ type: 'email', name: 'email', placeholder: 'Your email', ref: emailRef },
-		{
-			type: 'textarea',
-			name: 'message',
-			placeholder: 'How can we help?',
-			ref: messageRef,
-		},
-	]
+	function merge(fields:ContactFormField[], refs:React.RefObject<any>[]){
+		fields.forEach((field, i)=>{
+			field["ref"] = refs[i]
+		})
+
+		return fields
+	}
+
+	const refs = [fNameRef, lNameRef,phoneRef, emailRef, messageRef]
+
+	console.log("MERGED FIELDS: ", merge(fields, refs))
+
+	const contactFormFields = merge(fields, refs);
 
 	async function handleSubmit(e: FormEvent) {
 		e.preventDefault()
@@ -75,7 +72,7 @@ const ContactForm = () => {
 		<div className="flex flex-col gap-8">
 			<div>
 				<h1 className="pb-2 text-3xl font-medium text-darkBlue md:text-5xl">
-					Do you have any question or comments?
+					{title}
 				</h1>
 			</div>
 			<form
@@ -106,9 +103,9 @@ const ContactForm = () => {
 					variants="primary"
 					type="submit"
 					text={
-						loading === 0 ? "Send" :
-							loading === 1 ? "Sending" :
-								"Sent"
+						loading === 0 ? cta.initial :
+							loading === 1 ? cta.loading :
+								cta.final
 					}
 					className={`w-1/2 ${loading===2 && 'bg-green-600'}`}
 				/>

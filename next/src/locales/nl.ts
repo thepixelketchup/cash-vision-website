@@ -1,7 +1,7 @@
 import services1 from '@/assets/services1.png'
 import services2 from '@/assets/services2.png'
-import {IoShieldCheckmark} from "react-icons/io5";
-import {FaBriefcase} from "react-icons/fa6";
+import {IoCallOutline, IoShieldCheckmark} from "react-icons/io5";
+import {FaBriefcase, FaLinkedin, FaSquareInstagram} from "react-icons/fa6";
 import {TfiTarget} from "react-icons/tfi";
 import {LuMessageSquare} from "react-icons/lu";
 import user from '@/assets/user.png'
@@ -10,6 +10,10 @@ import blog2 from '@/assets/blog2.png'
 import blog3 from '@/assets/blog3.png'
 import pankaj from "@/assets/pankaj.jpg";
 import radhika from "@/assets/radhika.jpg";
+import {SlLocationPin} from "react-icons/sl";
+import {AiOutlineLock} from "react-icons/ai";
+import {MdOutlineEmail} from "react-icons/md";
+import {IoLogoFacebook} from "react-icons/io";
 
 const nl = {
 	headerMenu: [
@@ -1303,9 +1307,115 @@ const nl = {
 		},
 	},
 	contactus: {
-		title: "Got Questions? We're Here to Help",
-		subtitle:
-			'Connect with your trusted Indian advisors for any mortgage or tax inquiries in the Netherlands.',
+		banner:{
+			title: "Vragen? We zijn hier om te helpen",
+			subtitle: "Neem contact op met uw vertrouwde Indiase adviseurs voor vragen over hypotheken of belastingen in Nederland.",
+		},
+		contactUsInfo: {
+			title: "Kom langs of bel ons",
+			contactInfoData: [
+				{
+					icon: SlLocationPin,
+					content: [
+						{
+							heading: 'Amsterdam',
+							subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
+						},
+						{
+							heading: 'Eindhoven',
+							subheading: `Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`,
+						},
+						{
+							heading: 'Openingstijden',
+							subheading: `Ma - Vr 9:00 - 18:00 <br /> Za - Zo Gesloten`,
+						},
+					],
+				},
+				{
+					icon: IoCallOutline,
+					content: [
+						{
+							heading: 'Belasting & Hypotheek',
+							subheading: `020-3086761`,
+						},
+					],
+				},
+				{
+					icon: AiOutlineLock,
+					content: [
+						{
+							heading: 'KVK-nummer',
+							subheading: `87201151`,
+						},
+						{
+							heading: 'Kifid-nummer',
+							subheading: `300.018443`,
+						},
+						{
+							heading: 'AFM-vergunningnummer',
+							subheading: '12049095',
+						},
+					],
+				},
+				{
+					icon: MdOutlineEmail,
+					content: [
+						{
+							heading: 'Belasting',
+							subheading: `info@cash-vision.nl`,
+						},
+						{
+							heading: 'Hypotheek',
+							subheading: `mortgage@cash-vision.nl`,
+						},
+					],
+				},
+			],
+			secondTitle: "Volg ons op sociale media",
+			socials: [
+				{
+					icon: IoLogoFacebook,
+					title: "Facebook",
+					link: "https://www.facebook.com/Cashvisiontaxmortgage/"
+				},
+				{
+					icon: FaSquareInstagram,
+					title: "Instagram",
+					link: "https://www.instagram.com/cash_visionnl/"
+				},
+				{
+					icon: FaLinkedin,
+					title: "LinkedIn",
+					link: "https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl"
+				}
+			],
+			thirdTitle: "Liever een gesprek?",
+			description: "U kunt op elk moment een gesprek met ons inplannen op een tijdstip dat u uitkomt. We praten graag met u.",
+			cta: "Maak een afspraak",
+		},
+		contactForm:{
+			title: "Heeft u vragen of opmerkingen?",
+			fields: [
+				{ type: 'text', name: 'fName', placeholder: 'Voornaam' },
+				{ type: 'text', name: 'lName', placeholder: 'Achternaam' },
+				{
+					type: 'number',
+					name: 'phone',
+					placeholder: 'Telefoonnummer',
+				},
+				{ type: 'email', name: 'email', placeholder: 'Uw e-mailadres' },
+				{
+					type: 'textarea',
+					name: 'message',
+					placeholder: 'Hoe kunnen we u helpen?'
+				},
+			],
+			cta:{
+				initial:"Verzenden",
+				loading:"Bezig met verzenden",
+				final:"Verzonden"
+			}
+		}
 	},
 	mortgageInterestProviders: {
 		title: 'Vind de Juiste Hypotheekaanbieders voor Uw Behoeften',
