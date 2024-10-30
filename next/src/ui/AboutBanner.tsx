@@ -2,14 +2,15 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link"
 import aboutBanner from "@/assets/aboutBanner.jpg"
+import {AboutUsBanner} from "@/types/CustomComponentTypes";
 
-const AboutBanner = () => {
+const AboutBanner = ({heading, breadcrumbs}:AboutUsBanner) => {
 
     return (
         <header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides md:p-0">
             {/* Breadcrumbs at the top on all screen sizes */}
             <div className="flex items-center gap-2 md:hidden pt-8 pb-2">
-                <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
+                {breadcrumbs.map((crumb, index)=><><Link href={crumb.link}>{crumb.text}</Link>{index!==breadcrumbs.length-1 && ">"}</>)}
             </div>
                 <Image
                     src={aboutBanner}
@@ -32,21 +33,17 @@ const AboutBanner = () => {
             >
                 <div className="flex h-full w-full flex-col justify-between space-y-4 lg:w-[95%] xl:w-[80%]">
                     <div className="flex items-center gap-2">
-                        <Link href="/">Home</Link> {">"} <Link href="/about-us">About Us</Link>
+                        {breadcrumbs.map((crumb, index)=><><Link href={crumb.link}>{crumb.text}</Link>{index!==breadcrumbs.length-1 && ">"}</>)}
                     </div>
                     <div className="flex flex-col">
-                        <h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] text-darkBlue900 sm:text-[36px] md:text-[48px] lg:w-[75%]">
-                            It's not just about the numbers,<span className="text-brown500"> we know what your money needs</span>
-                        </h1>
+                        <h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] text-darkBlue900 sm:text-[36px] md:text-[48px] lg:w-[75%]" dangerouslySetInnerHTML={{__html:heading}} />
                     </div>
                 </div>
             </div>
 
             {/* Date and title for mobile screens */}
             <div className="flex w-full flex-col items-start space-y-2 md:hidden pb-8">
-                <h1 className="w-full text-[24px] sm:text-[28px] md:text-[20px] font-semibold leading-snug text-darkBlue900">
-                    It's not just about the numbers,<span className="text-brown500"> we know what your money needs</span>
-                </h1>
+                <h1 className="w-full text-[24px] sm:text-[28px] md:text-[20px] font-semibold leading-snug text-darkBlue900" dangerouslySetInnerHTML={{__html:heading}} />
             </div>
         </header>
     )

@@ -229,3 +229,13 @@ export type TaxServicesComponentType = {
 	}[]
 	cardData:CardDataType
 }
+
+//About Us Page
+export type AboutUsBanner = Pick<BannerProps, 'heading'> & {
+	breadcrumbs:Breadcrumb[]
+}
+
+type Breadcrumb = {
+	text:string,
+	link:string,
+}

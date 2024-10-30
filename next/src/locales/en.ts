@@ -465,6 +465,21 @@ const en = {
 			]
 		}
 	},
+	aboutUs:{
+		banner:{
+			heading:`It's not just about the numbers,<span class="text-brown500"> we know what your money needs</span>`,
+			breadcrumbs:[
+				{
+					text:"Home",
+					link:"/"
+				},
+				{
+					text:"About Us",
+					link:"/about-us"
+				}
+			]
+		}
+	},
 	faq: {
 		title: "Have Questions? We've Got the Answers",
 		subtitle:

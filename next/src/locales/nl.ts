@@ -462,6 +462,22 @@ const nl = {
 		}
 
 	},
+	aboutUs:{
+		banner: {
+			heading: `Het gaat niet alleen om de cijfers,<span class="text-brown500"> wij weten wat uw geld nodig heeft</span>`,
+			breadcrumbs: [
+				{
+					text: "Home",
+					link: "/"
+				},
+				{
+					text: "Over ons",
+					link: "/about-us"
+				}
+			]
+		}
+
+	},
 	faq: {
 		title: "Vragen? Wij Hebben de Antwoorden",
 		subtitle:
