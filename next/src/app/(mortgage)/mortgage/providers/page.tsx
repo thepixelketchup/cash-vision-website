@@ -14,8 +14,6 @@ const page = () => {
 		(require as any).context('@/assets/logos', false, /\.(png|jpe?g|svg)$/),
 	)
 
-	console.log(images)
-
 	return (
 		<div>
 			<Banner

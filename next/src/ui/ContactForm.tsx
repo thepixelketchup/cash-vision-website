@@ -23,8 +23,6 @@ const ContactForm = ({title, fields, cta}:ContactFormType) => {
 
 	const refs = [fNameRef, lNameRef,phoneRef, emailRef, messageRef]
 
-	console.log("MERGED FIELDS: ", merge(fields, refs))
-
 	const contactFormFields = merge(fields, refs);
 
 	async function handleSubmit(e: FormEvent) {

@@ -17,7 +17,6 @@ const LanguageSwitcher: React.FC = () => {
 	const handleLanguageChange = (language: Language) => {
 		switchLanguage(language)
 		setIsOpen(false)
-		console.log(language)
 		// Add logic to handle language switch (e.g., update URL, call API, etc.)
 	}
 
