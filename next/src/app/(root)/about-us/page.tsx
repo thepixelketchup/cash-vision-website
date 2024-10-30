@@ -14,7 +14,7 @@ const page = () => {
 
 	return <>
 		<AboutBanner heading={translations.aboutUs.banner.heading} breadcrumbs={translations.aboutUs.banner.breadcrumbs} />
-		<Team/>
+		<Team title={translations.aboutUs.team.title} teamData={translations.aboutUs.team.teamData} />
 		<AboutServices/>
 		{/*<Testimonials category="about"/>*/}
 		<BottomBanner/>

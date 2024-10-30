@@ -8,6 +8,8 @@ import user from '@/assets/user.png'
 import blog1 from '@/assets/blog1.png'
 import blog2 from '@/assets/blog2.png'
 import blog3 from '@/assets/blog3.png'
+import pankaj from "@/assets/pankaj.jpg";
+import radhika from "@/assets/radhika.jpg";
 
 const nl = {
 	headerMenu: [
@@ -475,8 +477,30 @@ const nl = {
 					link: "/about-us"
 				}
 			]
+		},
+		team: {
+			title: "Het Team",
+			teamData: [
+				{
+					name: "Pankaj Kumar Dhand, MSc",
+					image: pankaj,
+					description: [
+						"Geboren en getogen in Nederland, heb ik zowel een Bachelor als een Master in Accountancy van de Universiteit van Amsterdam, waar mijn academische reis diep geworteld was in het Nederlandse financiële landschap. Mijn professionele pad omvat vijf jaar bij een gerenommeerd Big Four-bedrijf, waar ik een sterke expertise ontwikkelde in belasting- en financieel advies, en inzicht kreeg in de complexiteit van wereldwijde financiële operaties.",
+						"Nu, als onderdeel van het Cash Vision-team, benut ik deze uitgebreide ervaring om diverse financiële landschappen te navigeren en cliënten te helpen hun financiële strategieën te optimaliseren, terwijl ik zorg voor naleving van de steeds veranderende regelgeving. Mijn werk omvat bedrijfsbelastingplanning, audits en financiële rapportage, waarbij ik oplossingen lever die zowel innovatief als praktisch zijn.",
+						"Vloeiend in Hindi, Punjabi, Engels en Nederlands, bied ik een wereldwijde visie op mijn werk, waarmee ik in staat ben om contact te maken met een breed scala aan klanten en hun unieke financiële behoeften aan te pakken.\n",
+					],
+				},
+				{
+					name: "Radhika Dhand, LL.B.",
+					image: radhika,
+					description: [
+						"Geboren en getogen in Nederland, heb ik een diploma in Rechten (LL.B.) en breng ik een schat aan ervaring mee op diverse juridische gebieden. Gedurende mijn carrière heb ik drie jaar gewerkt met woningcorporaties, waar ik diepgaande kennis heb opgedaan van vastgoedrecht, financiële regelgeving en woningkaders. Daarna heb ik vier jaar bij een notaris gewerkt, waar ik mijn vaardigheden heb verfijnd in contractenrecht, estate planning en financiële naleving, en ervoor zorgde dat juridische processen in lijn waren met financiële best practices.\n",
+						"Momenteel ben ik als onderdeel van het Cash Vision-team bezig met het leveren van op maat gemaakte juridische en financiële oplossingen. Mijn reis weerspiegelt een toewijding aan excellentie, probleemoplossing en een passie om een betekenisvolle impact te maken op onze cliënten en hun bedrijven.",
+						"Vloeiend in Hindi, Punjabi, Engels en Nederlands, breng ik een wereldwijde visie die mij in staat stelt effectief te communiceren met klanten uit verschillende achtergronden, zodat hun juridische en financiële behoeften worden vervuld in een steeds meer verbonden wereld.\n",
+					],
+				},
+			]
 		}
-
 	},
 	faq: {
 		title: "Vragen? Wij Hebben de Antwoorden",

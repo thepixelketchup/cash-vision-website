@@ -239,3 +239,14 @@ type Breadcrumb = {
 	text:string,
 	link:string,
 }
+
+export type TeamProps = {
+	title:string
+	teamData:TeamInfo[]
+}
+
+type TeamInfo = {
+	name:string
+	image:StaticImageData
+	description:string[]
+}
