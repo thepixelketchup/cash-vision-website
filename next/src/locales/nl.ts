@@ -500,6 +500,28 @@ const nl = {
 					],
 				},
 			]
+		},
+		services: {
+			title: `Uw Financiële&nbsp;<br class="lg:block hidden" />Kompas`,
+			description: "Ons uitgebreide scala aan diensten om uw dromen waar te maken met onze op maat gemaakte oplossingen.",
+			servicesDesc: [
+				{
+					title: "Boekhouding",
+					description: "Wij bieden een breed scala aan boekhoudkundige diensten die op uw behoeften zijn afgestemd.",
+				},
+				{
+					title: "Loonadministratie",
+					description: "Volledige loonadministratiediensten voor kleine en grote bedrijven.",
+				},
+				{
+					title: "Inkomstenbelastingaangifte",
+					description: "Professionele belastingaangifteservice om naleving en nauwkeurigheid te waarborgen.",
+				},
+				{
+					title: "Hypotheekadvies",
+					description: "Deskundig hypotheekadvies om u te helpen de beste deals te bemachtigen.",
+				},
+			]
 		}
 	},
 	faq: {

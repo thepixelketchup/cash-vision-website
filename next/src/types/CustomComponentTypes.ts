@@ -250,3 +250,14 @@ type TeamInfo = {
 	image:StaticImageData
 	description:string[]
 }
+
+export type AboutServicesType = {
+	title:string
+	description:string
+	servicesDesc:AboutUsServiceData[]
+}
+
+type AboutUsServiceData = {
+	title:string
+	description:string
+}

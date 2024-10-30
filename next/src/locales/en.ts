@@ -503,6 +503,28 @@ const en = {
 					],
 				},
 			]
+		},
+		services:{
+			title:`Your Financial&nbsp;<br class="lg:block hidden" />Compass`,
+			description:"Our comprehensive range of services to turn your dreams into reality with our tailored solutions.",
+			servicesDesc:[
+				{
+					title: "Accounting",
+					description: "We provide a wide range of accounting services tailored to your needs.",
+				},
+				{
+					title: "Payrolling",
+					description: "Complete payroll services for small and large businesses.",
+				},
+				{
+					title: "Income Tax Filing",
+					description: "Professional tax filing services to ensure compliance and accuracy.",
+				},
+				{
+					title: "Mortgage Advice",
+					description: "Expert mortgage advice to help you secure the best deals.",
+				},
+			]
 		}
 	},
 	faq: {
