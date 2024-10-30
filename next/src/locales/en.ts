@@ -525,6 +525,42 @@ const en = {
 					description: "Expert mortgage advice to help you secure the best deals.",
 				},
 			]
+		},
+		testimonials:{
+			title:"What our clients think of us",
+			description:"Cash Vision delivers expert financial advice, offering personalized solutions to help clients achieve their goals. Trust their experience to guide you through every step of your financial journey.",
+			testimonialsData:[
+				{
+					id: 1,
+					text: 'We had a great experience working with Cash Vision. They were professional and supportive from the very beginning. They guided us through every step of the mortgage process with clear explanations and prompt responses to our queries. Their expert advice and dedication made the process really stress-free. We highly recommend Cash Vision to anyone in need of mortgage services.',
+					name: 'Sarbani Burman',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'I had the best experience with Cash Vision for mortgage advice. Cash Vision was a great help with answering all the silliest questions and was reachable anytime. My loan process was very smooth because of Cash Vision. I would definitely recommend Cash Vision for mortgage services.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'Cash Vision helped me in filing my Income tax return. They are very knowledgeable on the Dutch taxation system and their service was quick and efficient. Overall my experience with Cash Vision is good.',
+					name: 'Sujeev Kumar',
+					image: user,
+				},
+				{
+					id: 4,
+					text: "Smooth and professional. Everything was made clear from the first phone call. I didn't have to worry about anything and I got the best rate available in the market. I would definitely recommend Cash Vision to anyone who is looking out for a mortgage advisor.",
+					name: 'Rahul Bhardwaj',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'I have filed my income tax return with the help of Cash Vision and I will definitely recommend their service. They were patient enough to answer all my questions and also provided suggestions to help me save tax.',
+					name: 'Laxmikanth',
+					image: user,
+				}
+			]
 		}
 	},
 	faq: {

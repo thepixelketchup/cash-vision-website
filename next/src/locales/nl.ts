@@ -522,6 +522,42 @@ const nl = {
 					description: "Deskundig hypotheekadvies om u te helpen de beste deals te bemachtigen.",
 				},
 			]
+		},
+		testimonials: {
+			title: "Wat onze klanten van ons vinden",
+			description: "Cash Vision levert deskundig financieel advies en biedt persoonlijke oplossingen om cliënten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u door elke stap van uw financiële reis te begeleiden.",
+			testimonialsData: [
+				{
+					id: 1,
+					text: 'We hadden een geweldige ervaring met Cash Vision. Ze waren vanaf het begin professioneel en ondersteunend. Ze hebben ons door elke stap van het hypotheekproces begeleid met duidelijke uitleg en snelle antwoorden op onze vragen. Hun deskundig advies en toewijding maakten het proces echt stressvrij. Wij raden Cash Vision ten zeerste aan voor iedereen die hypotheekdiensten nodig heeft.',
+					name: 'Sarbani Burman',
+					image: user,
+				},
+				{
+					id: 2,
+					text: 'Ik had de beste ervaring met Cash Vision voor hypotheekadvies. Cash Vision was een grote hulp bij het beantwoorden van al mijn vragen, hoe eenvoudig ook, en was altijd bereikbaar. Dankzij Cash Vision verliep mijn leningproces zeer soepel. Ik zou Cash Vision zeker aanraden voor hypotheekdiensten.',
+					name: 'Narayan Reddy',
+					image: user,
+				},
+				{
+					id: 3,
+					text: 'Cash Vision heeft mij geholpen bij het indienen van mijn aangifte inkomstenbelasting. Ze zijn zeer deskundig op het gebied van het Nederlandse belastingstelsel en hun service was snel en efficiënt. Mijn ervaring met Cash Vision is over het algemeen goed.',
+					name: 'Sujeev Kumar',
+					image: user,
+				},
+				{
+					id: 4,
+					text: "Soepel en professioneel. Alles werd vanaf het eerste telefoontje duidelijk uitgelegd. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanraden aan iedereen die op zoek is naar een hypotheekadviseur.",
+					name: 'Rahul Bhardwaj',
+					image: user,
+				},
+				{
+					id: 5,
+					text: 'Ik heb mijn aangifte inkomstenbelasting ingediend met de hulp van Cash Vision en ik zou hun service zeker aanbevelen. Ze waren geduldig genoeg om al mijn vragen te beantwoorden en gaven ook suggesties om belasting te besparen.',
+					name: 'Laxmikanth',
+					image: user,
+				}
+			]
 		}
 	},
 	faq: {
