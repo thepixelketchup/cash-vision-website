@@ -1,5 +1,4 @@
-const { createClient } = require('next-sanity')
-const groq = require('groq')
+import {createClient, groq} from "next-sanity";
 
 const client = createClient({
 	projectId: process.env.NEXT_PUBLIC_SANITY_PROJECT_ID,
