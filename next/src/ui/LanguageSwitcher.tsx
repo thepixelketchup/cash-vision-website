@@ -39,7 +39,7 @@ const LanguageSwitcher: React.FC = () => {
 	}, [])
 
 	return (
-		<div className="relative z-20 inline-block w-[118px]" ref={dropdownRef}>
+		<div className="relative z-50 inline-block w-[118px]" ref={dropdownRef}>
 			<button
 				onClick={() => setIsOpen(!isOpen)}
 				className="flex items-center space-x-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
