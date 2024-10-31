@@ -1,5 +1,4 @@
 import { PortableText } from '@portabletext/react'
-import AnchoredHeading from './AnchoredHeading'
 import Image from './Image'
 import Code from './Code'
 import { cn } from '@/lib/utils'
@@ -9,6 +8,7 @@ export default function Content({
 	className,
 	children,
 }: { value: any } & React.HTMLProps<HTMLDivElement>) {
+
 	return (
 		<div className={cn('space-y-[1em] [&>:first-child]:!mt-0', className)}>
 			<PortableText

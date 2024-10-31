@@ -6,9 +6,11 @@ import Date from '@/ui/Date'
 import { cn } from '@/lib/utils'
 import {useRouter} from 'next/navigation'
 import {useEffect} from "react";
+import {useLanguage} from "@/context/LanguageContext";
 
 export default function PostPreview({ post, pathname }: { post: Sanity.BlogPost, pathname:string }) {
 	const router = useRouter();
+	const {language} = useLanguage();
 
 	useEffect(()=>{
 		window.localStorage.setItem("pathname", pathname)
@@ -32,9 +34,13 @@ export default function PostPreview({ post, pathname }: { post: Sanity.BlogPost,
 				/>
 			</figure>
 			<PreviewCategories categories={post.categories} />
-			<div className="font-semibold md:text-lg group-hover:underline">{post.metadata.title}</div>
+			<div className="font-semibold md:text-lg group-hover:underline">
+				{language === "en"
+					? post.metadata.title
+					: (post.metadata as { title_dutch?: string }).title_dutch || post.metadata.title}
+			</div>
 			<div className="flex flex-wrap gap-x-4">
-				<Date value={post.publishDate} />
+				<Date language={language} value={post.publishDate} />
 			</div>
 		</div>
 	)

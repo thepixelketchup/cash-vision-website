@@ -1,11 +1,11 @@
 import { fetchSanity, groq } from '@/lib/sanity/fetch'
 import TableOfContents from '@/ui/modules/RichtextModule/TableOfContents'
-import Content from '../RichtextModule/Content'
 import { cn } from '@/lib/utils'
 import css from './Post.module.css'
 import BlogBanner from './BlogBanner'
 import BottomBanner from './BottomBanner'
 import ProgressBar from '@/ui/ProgressBar'
+import LanguageContent from "@/ui/modules/RichtextModule/LanguageContent";
 
 export default async function Post({
 	post,
@@ -29,12 +29,12 @@ export default async function Post({
 				<aside className="lg:sticky-below-header mx-auto hidden self-start [--offset:1rem] lg:order-1 lg:block lg:w-[350px]">
 					<TableOfContents blogs={allBlogs} />
 				</aside>
-				<Content
-					value={post.body}
+				<LanguageContent
+					value={post as unknown as string}
 					className={cn(css.body, 'min-h-screen w-full')}
 				>
 					<hr />
-				</Content>
+				</LanguageContent>
 			</div>
 			<BottomBanner />
 		</article>
