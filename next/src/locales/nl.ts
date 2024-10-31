@@ -1421,6 +1421,76 @@ const nl = {
 		title: 'Vind de Juiste Hypotheekaanbieders voor Uw Behoeften',
 		subtitle:
 			'Blader door onze uitgebreide lijst van hypotheekrenteaanbieders, afgestemd op uw leven in Nederland.',
+	},
+	footer:{
+		'About Us': [
+			{
+				link: 'Ons Team',
+				href: '/about-us',
+			},
+			{
+				link: 'Contact',
+				href: '/contact-us',
+			},
+		],
+		'Mortgage': [
+			{
+				link: 'Rekenmachine',
+				href: '/mortgage/maximum-mortgage-calculator',
+			},
+			{
+				link: 'Rentepercentages',
+				href: '/mortgage/mortgage-interest-rates',
+			},
+			{
+				link: 'Rente Aanbieders',
+				href: '/mortgage/providers',
+			},
+			{
+				link: 'Inloggen voor Klanten',
+				href: 'https://clientportal.cash-vision.nl/login',
+			},
+			{
+				link: 'Kenniscentrum',
+				href: '/knowledge-hub/mortgage',
+			},
+			{
+				link: 'Hypotheek FAQs',
+				href: '/faq/mortgage',
+			},
+		],
+		'Tax': [
+			{
+				link: 'Kenniscentrum',
+				href: '/knowledge-hub/tax',
+			},
+			{
+				link: 'Belasting FAQs',
+				href: '/faq/tax',
+			},
+		],
+		'Legalities': [
+			{
+				link: 'Privacybeleid',
+				href: '/privacy-policy',
+			},
+			{
+				link: 'Algemene Voorwaarden',
+				href: '/tnc',
+			},
+			{
+				link: 'Disclaimer',
+				href: '/disclaimer',
+			},
+			{
+				link: 'Cookiebeleid',
+				href: 'cookie-policy',
+			},
+			{
+				link: 'Governance',
+				href:'/governance'
+			}
+		],
 	}
 }
 

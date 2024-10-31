@@ -1425,6 +1425,76 @@ const en = {
 		subtitle:
 			'Browse our comprehensive list of mortgage interest providers tailored for your life in the Netherlands.',
 	},
+	footer:{
+		'About Us': [
+			{
+				link: 'Team',
+				href: '/about-us',
+			},
+			{
+				link: 'Contact Us',
+				href: '/contact-us',
+			},
+		],
+		Mortgage: [
+			{
+				link: 'Calculator',
+				href: '/mortgage/maximum-mortgage-calculator',
+			},
+			{
+				link: 'Interest Rates',
+				href: '/mortgage/mortgage-interest-rates',
+			},
+			{
+				link: 'Interest Providers',
+				href: '/mortgage/providers',
+			},
+			{
+				link: 'Client Login',
+				href: 'https://clientportal.cash-vision.nl/login',
+			},
+			{
+				link: 'Knowledge Hub',
+				href: '/knowledge-hub/mortgage',
+			},
+			{
+				link: 'Mortgage FAQs',
+				href: '/faq/mortgage',
+			},
+		],
+		Tax: [
+			{
+				link: 'Knowledge Hub',
+				href: '/knowledge-hub/tax',
+			},
+			{
+				link: 'Tax FAQs',
+				href: '/faq/tax',
+			},
+		],
+		Legalities: [
+			{
+				link: 'Privacy Policy',
+				href: '/privacy-policy',
+			},
+			{
+				link: 'Terms & Conditions',
+				href: '/tnc',
+			},
+			{
+				link: 'Disclaimer',
+				href: '/disclaimer',
+			},
+			{
+				link: 'Cookie Policy',
+				href: 'cookie-policy',
+			},
+			{
+				link: 'Governance',
+				href:'/governance'
+			}
+		],
+	}
 }
 
 export default en
