@@ -2,43 +2,12 @@ import featuresBanner from '@/assets/miscBanner.jpg'
 import Image from 'next/image'
 import couple from '@/assets/hero.jpg'
 import {
-	FeaturesCardData,
+	FeaturesComponentType,
 } from '@/types/CustomComponentTypes'
 import CustomButton from '../CustomButton'
-import { IoShieldCheckmark } from 'react-icons/io5'
-import { FaBriefcase } from 'react-icons/fa6'
-import { TfiTarget } from 'react-icons/tfi'
-import { LuMessageSquare } from 'react-icons/lu'
 import FeatureCard from '../FeatureCard'
 
-const featureData: FeaturesCardData = [
-	{
-		title: 'Experienced Indian Professional',
-		description:
-			'We understand the unique needs of Indian expats in the Netherlands.',
-		Icon: IoShieldCheckmark,
-	},
-	{
-		title: 'Deep Knowledge of Dutch Regulations',
-		description:
-			'We stay up-to-date on the latest Dutch tax and mortgage laws to ensure you receive the most accurate advice.',
-		Icon: FaBriefcase,
-	},
-	{
-		title: 'Focus on What Matters',
-		description:
-			'Let us handle your finances so you can focus on building your life in the Netherlands.',
-		Icon: TfiTarget,
-	},
-	{
-		title: 'Transparent Communication',
-		description:
-			'We keep you informed and discuss details in every step. Our team is fluent in both Hindi and Dutch',
-		Icon: LuMessageSquare,
-	},
-]
-
-const Features = () => {
+const Features = ({desc1, desc2, featureCards, cta}:FeaturesComponentType) => {
 	return (
 		<>
 			<FeatureBanner />
@@ -53,21 +22,16 @@ const Features = () => {
 					</div>
 					<div className="relative lg:right-28 flex w-full lg:w-2/5 flex-col justify-center gap-5 text-darkBlue900">
 						<p className="text-xl font-medium">
-							Simplify your financial life in the Netherlands with our expert
-							tax and mortgage services. Our team of Indian professionals is
-							well-versed in Dutch regulations and committed to finding the most
-							suitable solutions for you. From tax filing and optimization to
-							securing the best mortgage deal, we've got you covered.
+							{desc1}
 						</p>
 						<p className="text-2xl font-semibold">
-							Contact us today for a free consultation and take the first step
-							towards financial freedom.
+							{desc2}
 						</p>
 					</div>
 				</div>
 				<div
 					className="grid grid-cols-1 sm:grid-cols-2 gap-8 place-items-center xl:flex w-full xl:items-center xl:justify-between pb-8">
-					{featureData.map((feature, index) => (
+					{featureCards.map((feature, index) => (
 						<FeatureCard
 							key={index}
 							title={feature.title}
@@ -78,7 +42,7 @@ const Features = () => {
 				</div>
 				<CustomButton
 					type="button"
-					text="Talk to us!"
+					text={cta}
 					className="md:w-1/4 lg:w-1/5 rounded-lg mb-8"
 					href="/book-appointment"
 				/>

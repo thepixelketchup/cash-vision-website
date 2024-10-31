@@ -7,71 +7,7 @@ import ContactForm from '@/ui/ContactForm'
 import CustomButton from '@/ui/CustomButton'
 import Link from 'next/link'
 import { IconType } from 'react-icons'
-import { AiOutlineLock } from 'react-icons/ai'
-import { FaLinkedin, FaSquareInstagram } from 'react-icons/fa6'
-import { IoLogoFacebook } from 'react-icons/io'
-import { IoCallOutline } from 'react-icons/io5'
-import { MdOutlineEmail } from 'react-icons/md'
-import { SlLocationPin } from 'react-icons/sl'
-
-const contactInfoData = [
-	{
-		icon: SlLocationPin,
-		content: [
-			{
-				heading: 'Amsterdam',
-				subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
-			},
-			{
-				heading: 'Eindhoven',
-				subheading: `Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`,
-			},
-			{
-				heading: 'Opening Hours',
-				subheading: `Mon - Fri 9:00 am - 6:00 pm <br /> Sat - Sun Closed`,
-			},
-		],
-	},
-	{
-		icon: IoCallOutline,
-		content: [
-			{
-				heading: 'Tax & Mortgage',
-				subheading: `020-3086761`,
-			},
-		],
-	},
-	{
-		icon: AiOutlineLock,
-		content: [
-			{
-				heading: 'KVK Number',
-				subheading: `87201151`,
-			},
-			{
-				heading: 'Kifid Number',
-				subheading: `300.018443`,
-			},
-			{
-				heading: 'AFM License Number',
-				subheading: '12049095',
-			},
-		],
-	},
-	{
-		icon: MdOutlineEmail,
-		content: [
-			{
-				heading: 'Tax',
-				subheading: `info@cash-vision.nl`,
-			},
-			{
-				heading: 'Mortgage',
-				subheading: `mortgage@cash-vision.nl`,
-			},
-		],
-	},
-]
+import {ContactUsInfoType} from "@/types/CustomComponentTypes";
 
 export default function Page() {
 	const { translations } = useLanguage()
@@ -79,76 +15,62 @@ export default function Page() {
 		<>
 			<Banner
 				imgUrl={staticBannerImg}
-				heading={translations.contactus.title}
-				subheading={translations.contactus.subtitle}
+				heading={translations.contactus.banner.title}
+				subheading={translations.contactus.banner.subtitle}
 			/>
 			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 px-mobileSides py-10 sm:items-start lg:flex-row xl:px-sides">
 				<div className="w-full xl:w-[40%]">
-					<ContactUsInfo />
+					<ContactUsInfo title={translations.contactus.contactUsInfo.title} contactData={translations.contactus.contactUsInfo.contactInfoData} secondTitle={translations.contactus.contactUsInfo.secondTitle} socials={translations.contactus.contactUsInfo.socials} thirdTitle={translations.contactus.contactUsInfo.thirdTitle} description={translations.contactus.contactUsInfo.description} cta={translations.contactus.contactUsInfo.cta} />
 				</div>
 				<div className="w-full xl:m-0 xl:w-[40%]">
-					<ContactForm />
+					<ContactForm title={translations.contactus.contactForm.title} fields={translations.contactus.contactForm.fields} cta={translations.contactus.contactForm.cta} />
 				</div>
 			</div>
 		</>
 	)
 }
 
-function ContactUsInfo() {
+function ContactUsInfo({title, contactData, secondTitle, socials, thirdTitle, description, cta}:ContactUsInfoType) {
 	return (
 		<div>
 			<h1 className="pb-3 font-medium text-darkBlue text-5xl">
-				Come visit us or call us
+				{title}
 			</h1>
 			<div className="flex flex-col gap-5 text-sm text-gray-700 md:text-base">
-				{contactInfoData.map((data, index) => (
+				{contactData.map((data, index) => (
 					<ContactCard key={index} Icon={data.icon} content={data.content} />
 				))}
 				<div className="pt-3">
 					<hr className="h-[1px] border-none bg-darkBlue" />
 					<h2 className="pt-4 text-lg font-semibold lg:text-2xl">
-						Follow us on Socials
+						{secondTitle}
 					</h2>
 					<div className="flex flex-wrap items-center gap-5 pl-1 pt-4">
-						<Link
-							href="https://www.facebook.com/Cashvisiontaxmortgage/"
-							target="_blank"
-							className="flex gap-1"
-						>
-							<IoLogoFacebook className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
-							<p className="text-sm">Facebook</p>
-						</Link>
-						<Link
-							href="https://www.instagram.com/cash_visionnl/"
-							target="_blank"
-							className="flex gap-1"
-						>
-							<FaSquareInstagram className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
-							<p className="text-sm">Instagram</p>
-						</Link>
-						<Link
-							href="https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl"
-							target="_blank"
-							className="flex gap-1"
-						>
-							<FaLinkedin className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
-							<p className="text-sm">Linkedin</p>
-						</Link>
+						{socials.map((social, index)=>(
+							<Link
+								key={index}
+								href={social.link}
+								target="_blank"
+								className="flex gap-1"
+							>
+								<social.icon className="h-[18px] w-[18px] sm:h-[21px] sm:w-[21px]" />
+								<p className="text-sm">{social.title}</p>
+							</Link>
+						))}
 					</div>
 				</div>
 				<div className="pt-3">
 					<hr className="h-[1px] border-none bg-darkBlue" />
 					<h2 className="pt-4 text-3xl font-semibold lg:text-5xl">
-						Prefer a call?
+						{thirdTitle}
 					</h2>
 					<p className="pb-4 pt-2 text-sm text-lightGray">
-						You can schedule a call with us at anytime at your preferred time
-						slot. We would love to talk to you.
+						{description}
 					</p>
 					<CustomButton
 						variants="primary"
 						type="button"
-						text="Book an Appointment"
+						text={cta}
 						href="/book-appointment"
 					/>
 				</div>
@@ -178,9 +100,9 @@ function ContactCard({
 							{data.heading}
 						</h2>
 						{data.subheading.includes('@') ? (
-							<Link href={`mailto:${data.subheading}`} className="inline">
+							<a href={`mailto:${data.subheading}`} className="inline">
 								{data.subheading}
-							</Link>
+							</a>
 						) : (
 							<p dangerouslySetInnerHTML={{ __html: data.subheading }} />
 						)}

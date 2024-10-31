@@ -1,40 +1,40 @@
-export default function ({ value }: { value: string }) {
-	if (!value) return null
+export default function ({ language, value }: { language: String; value: string }) {
+	if (!value) return null;
 
 	const months: Record<string, string> = {
-		'01': 'January',
-		'02': 'February',
-		'03': 'March',
-		'04': 'April',
-		'05': 'May',
-		'06': 'June',
-		'07': 'July',
-		'08': 'August',
-		'09': 'September',
-		'10': 'October',
-		'11': 'November',
-		'12': 'December',
-	}
+		'01': language === 'en' ? 'January' : 'Januari',
+		'02': language === 'en' ? 'February' : 'Februari',
+		'03': language === 'en' ? 'March' : 'Maart',
+		'04': language === 'en' ? 'April' : 'April',
+		'05': language === 'en' ? 'May' : 'Mei',
+		'06': language === 'en' ? 'June' : 'Juni',
+		'07': language === 'en' ? 'July' : 'Juli',
+		'08': language === 'en' ? 'August' : 'Augustus',
+		'09': language === 'en' ? 'September' : 'September',
+		'10': language === 'en' ? 'October' : 'Oktober',
+		'11': language === 'en' ? 'November' : 'November',
+		'12': language === 'en' ? 'December' : 'December',
+	};
 
-	const date = value.split('-')
+	const date = value.split('-');
+	const day = date[2].startsWith('0') ? date[2][1] : date[2];
 
-	const ending: Record<string, string> = {
+	const endings: Record<string, string> = {
 		'1': 'st',
 		'2': 'nd',
 		'3': 'rd',
-	}
+	};
+
+	const suffix =
+		language === 'en' && endings[day] ? endings[day] : language === 'en' ? 'th' : '';
 
 	return (
 		<div>
 			<span>
-				{JSON.stringify(date[2]).split('')[1] === '0'
-					? JSON.stringify(date[2]).split('')[2]
-					: date[2]}
-				{Object.keys(ending).includes(JSON.stringify(date[2]).split('')[2])
-					? ending[JSON.stringify(date[2]).split('')[1]]
-					: 'th'}
+				{day}
+				{suffix}
 			</span>{' '}
 			<span>{months[date[1]]}</span> <span>{date[0]}</span>
 		</div>
-	)
+	);
 }

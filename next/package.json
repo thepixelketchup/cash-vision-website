@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"private": true,
 	"scripts": {
-		"dev": "next dev",
+		"dev": "cross-env HOST=0.0.0.0 PORT=3000 next dev",
 		"build": "next build",
 		"start": "next start",
 		"lint": "next lint",
@@ -21,6 +21,7 @@
 		"axios": "^1.7.2",
 		"clsx": "^2.1.1",
 		"cookies-next": "^4.2.1",
+		"cross-env": "^7.0.3",
 		"feed": "^4.2.2",
 		"firebase": "^10.12.4",
 		"groq": "^3.48.1",

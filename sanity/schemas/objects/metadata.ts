@@ -19,7 +19,18 @@ export default defineType({
 			validation: (Rule) => Rule.max(60).warning(),
 		}),
 		defineField({
+			name: 'title_dutch',
+			type: 'string',
+			validation: (Rule) => Rule.max(60).warning(),
+		}),
+		defineField({
 			name: 'description',
+			type: 'text',
+			rows: 3,
+			validation: (Rule) => Rule.max(160).warning(),
+		}),
+		defineField({
+			name: 'description_dutch',
 			type: 'text',
 			rows: 3,
 			validation: (Rule) => Rule.max(160).warning(),

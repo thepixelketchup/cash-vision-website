@@ -1,30 +1,34 @@
+"use client"
+
 import Img from '@/ui/Img'
 import Categories from '../blog/Categories'
 import Link from 'next/link'
+import {useLanguage} from "@/context/LanguageContext";
 
 export default function TableOfContents({
 	blogs,
 }: {
 	blogs: Sanity.BlogPost[]
 }) {
+
+	const {language} = useLanguage()
+
 	return (
 		<div className="accordion rounded-lg bg-[#FCF6ED] px-4 py-7 font-dm_Sans">
 			<h5 className="text-sm font-black uppercase leading-[1.5em] tracking-[2px] text-[rgba(21,20,57,0.3)]">
-				You might Also find
-				<br /> these interesting
+				{language==="en"?<span>You might Also find<br /> these interesting</span>:<span>Je vindt<br />deze misschien ook interessant</span>}
 			</h5>
 
 			<ol className="anim-fade-to-b mt-2 flex flex-col items-center justify-center gap-5 leading-tight">
 				{blogs.map((blog, index) => (
-					<AsideBlogCard key={index} blog={blog} />
+					<AsideBlogCard key={index} language={language} blog={blog} />
 				))}
 			</ol>
 		</div>
 	)
 }
 
-function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
-
+function AsideBlogCard({ language, blog }: { language:String, blog: Sanity.BlogPost }) {
 
 	return (
 		<Link
@@ -39,7 +43,9 @@ function AsideBlogCard({ blog }: { blog: Sanity.BlogPost }) {
 			</div>
 			<div className="flex h-full w-1/2 flex-col justify-between gap-2 py-2">
 				<h3 className="line-clamp-3 text-[14px] leading-relaxed text-darkBlue">
-					{blog.metadata.title}
+					{language === "en"
+						? blog.metadata.title
+						: (blog.metadata as { title_dutch?: string }).title_dutch || blog.metadata.title}
 				</h3>
 				<Categories
 					className="rounded-sm bg-beige550 px-2 py-[3px] text-[12px] text-black"

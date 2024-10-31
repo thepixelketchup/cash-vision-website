@@ -1,5 +1,5 @@
-import { defineArrayMember, defineField, defineType } from 'sanity'
 import { VscEdit } from 'react-icons/vsc'
+import { defineArrayMember, defineField, defineType } from 'sanity'
 import imageBlock from '../fragments/image-block'
 
 export default defineType({
@@ -10,6 +10,20 @@ export default defineType({
 	fields: [
 		defineField({
 			name: 'body',
+			type: 'array',
+			of: [
+				{ type: 'block' },
+				imageBlock,
+				defineArrayMember({
+					type: 'code',
+					options: {
+						withFilename: true,
+					},
+				}),
+			],
+		}),
+		defineField({
+			name: 'body_dutch',
 			type: 'array',
 			of: [
 				{ type: 'block' },

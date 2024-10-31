@@ -4,14 +4,9 @@ import Image from 'next/image'
 import CustomButton from '../CustomButton'
 import { CgArrowRight } from 'react-icons/cg'
 import waveImg from '@/assets/wave.png'
+import {StatsPropTypes} from "@/types/CustomComponentTypes";
 
-const stats: Record<string, string> = {
-	"Total Clients": '150',
-	"Mortgage Applications": '100+',
-	Rated: '5.0',
-}
-
-const Stats = () => {
+const Stats = ({stats, title, description, buttons}:StatsPropTypes) => {
 	return (
 		<section className="min-h-screen w-full pb-10">
 			<div className="relative flex h-full w-full flex-col">
@@ -27,31 +22,17 @@ const Stats = () => {
 				/>
 				<div className="flex flex-col-reverse md:flex-row min-h-[80vh] lg:bg-transparent w-full items-center justify-between px-mobileSides xl:px-sides py-10 md:py-0">
 					<div className="flex w-full md:w-1/2 lg:w-3/5 xl:w-[45%] flex-col items-center lg:items-start gap-5 text-darkBlue">
-						<h2 className="text-[24px] sm:text-[28px] lg:text-[36px] xl:text-[42px] font-bold self-start">
-							Your Financial Journey, <br className="md:block hidden" />
-							<span className="text-brown500">Our Expertise</span>
-						</h2>
-						<p className="text-[18px] lg:text-[20px] text-darkBlue900">
-							<strong>You're not alone.</strong> At <strong>CashVision</strong>,
-							we understand your unique challenges. As fellow Indians, we speak
-							your language, both literally and culturally. Our deep
-							understanding of Indian financial practices combined with our
-							expertise in the Dutch system ensures you get the best possible
-							advice.
-						</p>
-
+						<h2 className="text-[24px] sm:text-[28px] lg:text-[36px] xl:text-[42px] font-bold self-start" dangerouslySetInnerHTML={{__html:title}} />
+						<p className="text-[18px] lg:text-[20px] text-darkBlue900" dangerouslySetInnerHTML={{__html:description}} />
 						<div className="flex w-full flex-col gap-5">
-							{[
-								{ title: 'Mortgage Advice', href: '/mortgage' },
-								{ title: 'Tax Advice', href: '/tax' },
-							].map((button, index) => (
+							{buttons.map((button, index) => (
 								<CustomButton
 									key={index}
 									type="button"
 									variants="icon"
-									text={button.title}
+									text={button.text}
 									Icon={CgArrowRight}
-									href={button.href}
+									href={button.link}
 									iconPos="right"
 									className="h-16 rounded-lg text-[16px] md:text-[20px] font-medium"
 								/>

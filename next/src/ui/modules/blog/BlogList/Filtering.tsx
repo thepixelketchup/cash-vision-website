@@ -24,7 +24,6 @@ export default async function Filtering({
 	)
 
 	filtered.reverse()
-	console.log('FILTERS: ', filtered)
 
 	return (
 		<>

@@ -4,6 +4,7 @@ import { useLanguage } from '@/context/LanguageContext'
 import Link from 'next/link'
 import { useState, useEffect, useRef } from 'react'
 import CustomButton from '../CustomButton'
+import LanguageSwitcher from "@/ui/LanguageSwitcher";
 
 export default function Menu() {
 	return (
@@ -18,7 +19,7 @@ function DesktopNavigation() {
 	const { translations } = useLanguage()
 	return (
 		<>
-			<ul className="z-20 hidden list-none items-center justify-center gap-7 text-sm lg:flex xl:text-base">
+			<ul className="z-20 hidden list-none items-center justify-center gap-7 text-sm xl:flex xl:text-base">
 				{translations.headerMenu.map((link, index) => (
 					<li key={index} className="relative group">
 						<Link href={link.href}>{link.text}</Link>
@@ -31,7 +32,7 @@ function DesktopNavigation() {
 					href="/book-appointment"
 					className="rounded-lg"
 				/>
-				{/*<LanguageSwitcher />*/}
+				<LanguageSwitcher />
 			</ul>
 		</>
 	)
@@ -69,7 +70,7 @@ function MobileNavigation() {
 	}, [])
 
 	return (
-		<div ref={menuRef} className="z-20 flex items-center gap-4 text-right text-sm lg:hidden xl:text-base">
+		<div ref={menuRef} className="z-20 flex items-center gap-4 text-right text-sm xl:hidden xl:text-base">
 			<div>
 				{showLinks ? (
 					<>
@@ -82,7 +83,7 @@ function MobileNavigation() {
 						>
 							<MenuIcon clicked={clicked} />
 						</button>
-						<ul className="absolute left-0 right-0 top-24 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
+						<ul className="absolute left-1/4 right-1/4 md:left-0 md:right-0 top-24 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
 							{translations.headerMenu.map((link, index) => (
 								<li
 									key={index}
@@ -120,6 +121,7 @@ function MobileNavigation() {
 					</button>
 				)}
 			</div>
+			<LanguageSwitcher />
 		</div>
 	)
 }

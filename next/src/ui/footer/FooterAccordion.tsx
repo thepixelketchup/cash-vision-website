@@ -2,9 +2,9 @@
 
 import React, { useState, useRef, useEffect } from 'react'
 import { CgChevronDown, CgChevronUp } from 'react-icons/cg'
-import { footerLinks } from './footerData'
 import { FooterLinksProps } from '@/types/CustomComponentTypes'
 import Link from 'next/link'
+import {useLanguage} from "@/context/LanguageContext";
 
 const AccordionItem = ({
 	title,
@@ -64,6 +64,9 @@ const AccordionItem = ({
 
 const FooterAccordion = () => {
 	const [openIndex, setOpenIndex] = useState<number | null>(null)
+	const {translations} = useLanguage()
+
+	const footerLinks = translations.footer as Record<string, { link: string; href: string }[]>;
 
 	const handleToggle = (index: number) => {
 		setOpenIndex(openIndex === index ? null : index)

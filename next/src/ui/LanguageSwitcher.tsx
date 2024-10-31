@@ -17,7 +17,6 @@ const LanguageSwitcher: React.FC = () => {
 	const handleLanguageChange = (language: Language) => {
 		switchLanguage(language)
 		setIsOpen(false)
-		console.log(language)
 		// Add logic to handle language switch (e.g., update URL, call API, etc.)
 	}
 
@@ -40,7 +39,7 @@ const LanguageSwitcher: React.FC = () => {
 	}, [])
 
 	return (
-		<div className="relative z-20 inline-block w-[118px]" ref={dropdownRef}>
+		<div className="relative z-50 inline-block w-[95px] sm:w-[118px]" ref={dropdownRef}>
 			<button
 				onClick={() => setIsOpen(!isOpen)}
 				className="flex items-center space-x-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
@@ -50,7 +49,6 @@ const LanguageSwitcher: React.FC = () => {
 					alt={language === 'en' ? 'English' : 'Dutch'}
 					width={24}
 					height={16}
-					className="mr-2"
 				/>
 				<span>{language.toUpperCase()}</span>
 				{isOpen ? <CgChevronUp /> : <CgChevronDown />}

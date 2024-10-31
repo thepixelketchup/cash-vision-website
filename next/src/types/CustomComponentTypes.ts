@@ -83,6 +83,7 @@ export type BannerProps = {
 // Tax-Mortgage Features Component
 export type FeaturesProps = {
 	title?: string
+	featuresData:FeaturesCardType[]
 }
 
 // TabNavigation Component
@@ -106,15 +107,198 @@ export type FAQItem = {
 }
 
 export type FAQCategory = {
-	[category: string]: FAQItem[]
+	title: string
+	subtitle: string
+	[section: string]: FAQItem[] | string // Allows both string types for 'title' and 'subtitle', and FAQItem[] for dynamic sections
 }
 
 export type FAQData = {
 	title: string
+	subtitle: string
 	tax: FAQCategory
 	mortgage: FAQCategory
 }
 
+
+
 export type FAQAccordionProps = {
 	category: 'all' | 'tax' | 'mortgage'
+}
+
+// Hero Component
+export type HeroPropTypes={
+	title:string
+	subtitle:string
+	description:string
+	cta:string
+	features:string[]
+}
+
+// Stats Component
+export type StatsPropTypes={
+	stats:Record<string, string>
+	title:string
+	description:string
+	buttons:StatsButtonType[]
+}
+
+type StatsButtonType = {
+	text: string
+	link: string
+}
+
+//Services Component
+export type ServicesComponentType = {
+	title: string;
+	cardData: {
+		[key: string]: CardDataType;
+	};
+};
+
+type CardDataType = {
+	cardTitle: string;
+	cardDesc: string;
+	image: StaticImageData;
+	buttons: {
+		text: string;
+		href: string;
+	}[];
+};
+
+//Features Component
+export type FeaturesComponentType = {
+	desc1:string
+	desc2:string
+	featureCards:FeaturesCardType[]
+	cta:string
+}
+
+type FeaturesCardType = {
+	title:string
+	description:string
+	Icon:IconType
+}
+
+//Testimonials Component
+export type TestimonialsComponentType = {
+	title:string
+	description:string
+	category:"about" | "tax" | "mortgage"
+	testimonialData:TestimonialsDataType[]
+}
+
+export type TestimonialsDataType = {
+	id:number
+	text:string
+	name:string
+	image:StaticImageData
+}
+
+export type ResourcesComponentType = {
+	buttonURL:string
+	category?:"tax"|"mortgage"
+	blogs:BlogDataType[]
+	title:string
+	cta:string
+}
+
+type BlogDataType = {
+	image:StaticImageData
+	text:string
+	link:string
+}
+
+export type FAQComponentType = {
+	title:string
+	category:"tax" | "mortgage"
+	faqData:FAQDataType[]
+}
+
+type FAQDataType = {
+	heading:string
+	desc:string
+}
+
+export type TaxServicesComponentType = {
+	title:string
+	category:"tax" | "mortgage"
+	description:string
+	buttons:{
+		text:string
+		href:string
+	}[]
+	cardData:CardDataType
+}
+
+//About Us Page
+export type AboutUsBanner = Pick<BannerProps, 'heading'> & {
+	breadcrumbs:Breadcrumb[]
+}
+
+type Breadcrumb = {
+	text:string,
+	link:string,
+}
+
+export type TeamProps = {
+	title:string
+	teamData:TeamInfo[]
+}
+
+type TeamInfo = {
+	name:string
+	image:StaticImageData
+	description:string[]
+}
+
+export type AboutServicesType = {
+	title:string
+	description:string
+	servicesDesc:AboutUsServiceData[]
+}
+
+type AboutUsServiceData = {
+	title:string
+	description:string
+}
+
+//Contact Us
+
+export type ContactUsInfoType = {
+	title:string
+	contactData:ContactCardType[]
+	secondTitle:string
+	socials:{
+		icon:IconType
+		title:string
+		link:string
+	}[]
+	thirdTitle:string
+	description:string
+	cta:string
+}
+
+type ContactCardType = {
+	icon:IconType
+	content:{
+		heading:string
+		subheading:string
+	}[]
+}
+
+export type ContactFormType = {
+	title:string
+	fields:ContactFormField[]
+	cta:{
+		initial:string
+		loading:string
+		final:string
+	}
+}
+
+export type ContactFormField = {
+	type: string;
+	name: string;
+	placeholder: string;
+	ref?: any;
 }

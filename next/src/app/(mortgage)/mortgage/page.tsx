@@ -1,3 +1,5 @@
+"use client"
+
 import mortgageImage from '@/assets/blog_bottom_banner.png'
 import Banner from '@/ui/Banner'
 import BottomBanner from '@/ui/modules/blog/BottomBanner'
@@ -7,29 +9,33 @@ import MortgageProvidersSection from '@/ui/tax-mortgage/MortgageProvidersSection
 import Resources from '@/ui/tax-mortgage/Resources'
 import Services from '@/ui/tax-mortgage/Services'
 import Testimonials from '@/ui/tax-mortgage/Testimonials'
+import {useLanguage} from "@/context/LanguageContext";
 
 const page = () => {
+
+	const {translations} = useLanguage()
+
 	return (
 		<>
 			<Banner
-				heading="Navigating the Dutch Mortgage Market? We've Got You Covered"
-				subheading="Let your Indian Mortgage Advisors handle the complexities, while you focus on your life in Netherlands."
+				heading={translations.mortgage.banner.title}
+				subheading={translations.mortgage.banner.description}
 				imgUrl={mortgageImage}
 				button
-				buttonText="Book an Appointment"
+				buttonText={translations.mortgage.banner.cta}
 				buttonLink="/book-appointment"
 				className="min-h-[90vh]"
 			/>
-			<Features />
-			<Services category="mortgage" />
+			<Features featuresData={translations.mortgage.features.featureCards} />
+			<Services category="mortgage" title={translations.mortgage.services.title} description={translations.mortgage.services.description} buttons={translations.mortgage.services.buttons} cardData={translations.mortgage.services.cardData} />
 			<MortgageProvidersSection
-				title="Tailored Mortgage Solutions for Your Needs"
-				desc="We compare more than 40 banks, including your bank, and find the best deal for you. Now and in the future."
+				title={translations.mortgage.mortgageProviders.title}
+				desc={translations.mortgage.mortgageProviders.desc}
 				category="mortgage"
 			/>
-			<Testimonials category="mortgage" />
-			<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" />
-			<FaqSection category="mortgage" />
+			<Testimonials category="mortgage" title={translations.mortgage.testimonials.title} description={translations.mortgage.testimonials.description} testimonialData={translations.mortgage.testimonials.testimonialsData} />
+			<Resources category="mortgage" buttonURL="/knowledge-hub/mortgage" title={translations.mortgage.resources.title} cta={translations.mortgage.resources.cta} blogs={translations.mortgage.resources.blogs} />
+			<FaqSection category="mortgage" title={translations.mortgage.faq.title} faqData={translations.mortgage.faq.faqData} />
 			<BottomBanner />
 		</>
 	)

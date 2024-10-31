@@ -6,6 +6,7 @@ import client from '@/lib/sanity/client'
 import { useNextSanityImage } from 'next-sanity-image'
 import Breadcrumbs from '../Breadcrumbs'
 import Image from 'next/image'
+import {useLanguage} from "@/context/LanguageContext";
 
 const BlogBanner = ({
 	post,
@@ -16,6 +17,7 @@ const BlogBanner = ({
 }) => {
 	const imageProps = useNextSanityImage(client, post.metadata.image ?? null)
 	crumbs.reverse()
+	const {language} = useLanguage()
 
 	return (
 		<header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-4 md:p-0">
@@ -34,7 +36,9 @@ const BlogBanner = ({
 			{imageProps?.src && (
 				<Image
 					{...imageProps}
-					alt={post.metadata.title}
+					alt={language === "en"
+						? post.metadata.title
+						: (post.metadata as { title_dutch?: string }).title_dutch || post.metadata.title}
 					className="mb-4 block w-full object-cover md:hidden"
 				/>
 			)}
@@ -64,9 +68,11 @@ const BlogBanner = ({
 						className="mb-4 hidden md:mb-0 md:flex"
 					/>
 					<div className="flex flex-col">
-						<Date value={post.publishDate} />
+						<Date language={language} value={post.publishDate} />
 						<h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] sm:text-[36px] md:text-[48px] lg:w-[70%]">
-							{post.metadata.title}
+							{language === "en"
+								? post.metadata.title
+								: (post.metadata as { title_dutch?: string }).title_dutch || post.metadata.title}
 						</h1>
 						<Categories categories={post.categories} />
 					</div>
@@ -75,9 +81,11 @@ const BlogBanner = ({
 
 			{/* Date and title for mobile screens */}
 			<div className="flex w-full flex-col items-start space-y-2 md:hidden">
-				<Date value={post.publishDate} />
+				<Date language={language} value={post.publishDate} />
 				<h1 className="w-full text-[20px] font-semibold leading-snug">
-					{post.metadata.title}
+					{language === "en"
+						? post.metadata.title
+						: (post.metadata as { title_dutch?: string }).title_dutch || post.metadata.title}
 				</h1>
 				<Categories categories={post.categories} />
 			</div>
