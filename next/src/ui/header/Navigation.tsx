@@ -121,6 +121,7 @@ function MobileNavigation() {
 					</button>
 				)}
 			</div>
+			<LanguageSwitcher />
 		</div>
 	)
 }
