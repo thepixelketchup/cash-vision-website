@@ -41,7 +41,7 @@
 		"react-spinners": "^0.14.1",
 		"rss": "^1.2.2",
 		"sharp": "^0.33.4",
-		"shiki": "^1.10.0",
+		"shiki": "^1.15.13",
 		"tailwind-merge": "^2.3.0",
 		"zustand": "^4.5.4"
 	},

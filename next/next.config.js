@@ -18,7 +18,11 @@ const nextConfig = {
 			},
 		],
 	},
-
+	experimental: {
+		optimizePackageImports: [
+			'shiki',
+		],
+	},
 	async redirects() {
 		return await client.fetch(groq`*[_type == 'redirect']{
 			source,
