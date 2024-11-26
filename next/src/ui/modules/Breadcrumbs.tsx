@@ -7,6 +7,7 @@ import { stegaClean } from '@sanity/client/stega'
 import { CgChevronRight } from 'react-icons/cg'
 import Link from "next/link";
 import {splitNCapitalize} from "@/ui/modules/blog/Category";
+import {useLanguage} from "@/context/LanguageContext";
 
 export default function Breadcrumbs({
 	crumbs,
@@ -18,13 +19,31 @@ export default function Breadcrumbs({
 	className: string
 }>) {
 
-	const [blogLink, setBlogLink] = useState<string>("Blogs");
+	const {language} = useLanguage();
+
+	const [blogLink, setBlogLink] = useState<string>(language==="nl"?"Blogs":"Blogs");
 	const [link, setLink] = useState<string>("");
 
 	function handleBlogPageName(){
 		const linkName:string | null = window.localStorage.getItem("pathname")
 		setLink(linkName!)
 		setBlogLink(linkName!.slice(1));
+	}
+
+	function changeLanguage(text:string){
+		if(text.toLowerCase()==="news"){
+			if(language==="en"){
+				return "News"
+			}else{
+				return "Nieuws"
+			}
+		}else{
+			if(language==="en"){
+				return "Knowledge Hub"
+			}else{
+				return "Kennishub"
+			}
+		}
 	}
 
 	useEffect(()=>{
@@ -40,7 +59,7 @@ export default function Breadcrumbs({
 			>
 				<Link href="/" className="hover:underline font-medium">Cash Vision</Link>
 				<CgChevronRight/>
-				<Link href={link} className="hover:underline font-medium">{splitNCapitalize(blogLink,"-")}</Link>
+				<Link href={link} className="hover:underline font-medium">{changeLanguage(splitNCapitalize(blogLink,"-"))}</Link>
 			</ol>
 		</nav>
 	)
