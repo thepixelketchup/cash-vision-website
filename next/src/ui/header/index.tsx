@@ -12,11 +12,11 @@ export default async function Header() {
 			<div
 				className={cn(
 					css.header,
-					'mx-auto flex items-center justify-between gap-x-6 p-3 px-mobileSides',
+					'flex items-center justify-between gap-x-6 py-3 px-5 sm:px-mobileSides',
 				)}
 			>
 				<div className="[grid-area:logo]">
-					<Link className={cn('h3 md:h2 inline-block w-[250px]')} href="/">
+					<Link className={cn('inline-block w-[250px]')} href="/">
 						<Image
 							src={logo}
 							className="inline-block w-[120px] invert md:w-[250px] xl:w-[350px]"
