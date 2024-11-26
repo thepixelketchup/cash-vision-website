@@ -9,6 +9,7 @@ import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { useEffect, useState } from 'react'
 import { IoChevronDownOutline, IoChevronUp } from 'react-icons/io5'
+import {useLanguage} from "@/context/LanguageContext";
 
 const TabListItem: React.FC<TabListItemProps> = ({ baseUrl, path, label }) => {
 	const currentPath = usePathname()
@@ -29,6 +30,9 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 	baseUrl,
 	className,
 }) => {
+
+	const {translations, language} = useLanguage();
+
 	const [isOpen, setIsOpen] = useState(false)
 	const [currentTabName, setCurrentTabName] = useState('Menu')
 	const currentPath = usePathname()
@@ -37,14 +41,14 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 
 	useEffect(() => {
 		const updateTabName = () => {
-			if (currentPath === `${baseUrl}`) setCurrentTabName('All')
-			else if (currentPath === `${baseUrl}/tax`) setCurrentTabName('Tax')
+			if (currentPath === `${baseUrl}`) setCurrentTabName(translations.tabNavigationLabels.All)
+			else if (currentPath === `${baseUrl}/tax`) setCurrentTabName(translations.tabNavigationLabels.Tax)
 			else if (currentPath === `${baseUrl}/mortgage`)
-				setCurrentTabName('Mortgage')
+				setCurrentTabName(translations.tabNavigationLabels.Mortgage)
 			else setCurrentTabName('Menu')
 		}
 		updateTabName()
-	}, [currentPath, baseUrl])
+	}, [currentPath, baseUrl, language])
 
 	return (
 		<div
@@ -68,12 +72,12 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 				{isOpen && (
 					<div className="absolute left-0 right-0 mt-2 w-[200px] rounded-lg bg-lightBrown shadow-lg">
 						<ul className="flex flex-col space-y-2 p-4">
-							<TabListItem baseUrl={baseUrl} path="" label="All" />
-							<TabListItem baseUrl={baseUrl} path="/tax" label="Tax" />
+							<TabListItem baseUrl={baseUrl} path="" label={translations.tabNavigationLabels.All} />
+							<TabListItem baseUrl={baseUrl} path="/tax" label={translations.tabNavigationLabels.Tax} />
 							<TabListItem
 								baseUrl={baseUrl}
 								path="/mortgage"
-								label="Mortgage"
+								label={translations.tabNavigationLabels.Mortgage}
 							/>
 						</ul>
 					</div>
@@ -81,9 +85,9 @@ const TabNavigation: React.FC<TabNavigationProps> = ({
 			</div>
 			<div className="hidden rounded-lg bg-lightBrown md:flex md:items-center">
 				<ul className="flex space-x-4">
-					<TabListItem baseUrl={baseUrl} path="" label="All" />
-					<TabListItem baseUrl={baseUrl} path="/tax" label="Tax" />
-					<TabListItem baseUrl={baseUrl} path="/mortgage" label="Mortgage" />
+					<TabListItem baseUrl={baseUrl} path="" label={translations.tabNavigationLabels.All} />
+					<TabListItem baseUrl={baseUrl} path="/tax" label={translations.tabNavigationLabels.Tax} />
+					<TabListItem baseUrl={baseUrl} path="/mortgage" label={translations.tabNavigationLabels.Mortgage} />
 				</ul>
 			</div>
 		</div>

@@ -52,6 +52,7 @@ declare global {
 
 		type BlogCategory = SanityDocument<{
 			title: string
+			title_dutch: string
 		}>
 
 		// miscellaneous
