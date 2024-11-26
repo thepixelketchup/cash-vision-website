@@ -19,7 +19,9 @@ const page = () => {
 		<>
 			<Banner
 				heading={translations.mortgage.banner.title}
+				dutchHeading={translations.mortgage.banner.title}
 				subheading={translations.mortgage.banner.description}
+				dutchSubHeading={translations.mortgage.banner.description}
 				imgUrl={mortgageImage}
 				button
 				buttonText={translations.mortgage.banner.cta}
