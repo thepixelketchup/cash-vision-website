@@ -28,7 +28,7 @@ export default function BottomFooter({
 						? 'All rights reserved.'
 						: 'Alle rechten voorbehouden.'}
 				</div>
-				<div className="hidden items-center justify-center gap-2 text-[12px] text-darkBlue md:flex lg:gap-5 xl:text-sm">
+				<div className="hidden items-center justify-center gap-2 text-[12px] text-darkBlue lg:flex lg:gap-5 xl:text-sm">
 					{translations.bottomFooter['Legalities'].map((link, index) => (
 						<Link key={index} href={link.href}>
 							{link.link}

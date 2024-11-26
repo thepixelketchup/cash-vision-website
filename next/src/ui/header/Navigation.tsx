@@ -83,7 +83,7 @@ function MobileNavigation() {
 						>
 							<MenuIcon clicked={clicked} />
 						</button>
-						<ul className="absolute left-1/4 right-1/4 md:left-0 md:right-0 top-24 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
+						<ul className="absolute left-[10px] right-[10px] sm:left-[50px] sm:right-[50px] md:left-0 md:right-0 top-20 md:top-28 z-10 mx-5 flex list-none flex-col items-center justify-center rounded border border-gray-100 bg-white p-3 shadow-xl">
 							{translations.headerMenu.map((link, index) => (
 								<li
 									key={index}
