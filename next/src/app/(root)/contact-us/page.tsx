@@ -16,7 +16,9 @@ export default function Page() {
 			<Banner
 				imgUrl={staticBannerImg}
 				heading={translations.contactus.banner.title}
+				dutchHeading={translations.contactus.banner.title}
 				subheading={translations.contactus.banner.subtitle}
+				dutchSubHeading={translations.contactus.banner.subtitle}
 			/>
 			<div className="flex min-h-screen w-full flex-col items-center justify-between gap-8 px-mobileSides py-10 sm:items-start lg:flex-row xl:px-sides">
 				<div className="w-full xl:w-[40%]">
