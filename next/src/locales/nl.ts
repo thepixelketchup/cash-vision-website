@@ -1588,6 +1588,11 @@ const nl = {
 			},
 		],
 	},
+	tabNavigationLabels: {
+		All: 'Alle',
+		Tax: 'Belasting',
+		Mortgage: 'Hypotheek',
+	},
 }
 
 export default nl

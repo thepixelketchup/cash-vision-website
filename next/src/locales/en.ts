@@ -1588,6 +1588,11 @@ const en = {
 			},
 		],
 	},
+	tabNavigationLabels: {
+		All: 'All',
+		Tax: 'Tax',
+		Mortgage: 'Mortgage',
+	},
 }
 
 export default en
