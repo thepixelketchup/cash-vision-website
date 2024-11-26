@@ -33,7 +33,7 @@ export default async function Footer({ className }: { className?: string }) {
 			</div>
 			<footer className="relative flex min-h-[30vh] w-full flex-col items-center justify-center gap-10 bg-white pt-7 text-center text-black shadow-footer">
 				<div className="flex h-full w-full items-center justify-center pb-16 pt-10">
-					<div className="flex h-full w-full flex-col items-start justify-between gap-5 px-mobileSides sm:gap-0 md:flex-row xl:px-sides">
+					<div className="flex h-full w-full flex-col items-start justify-between gap-5 px-mobileSides sm:gap-0 lg:flex-row xl:px-sides">
 						<div className="flex w-full flex-col justify-between gap-5 md:w-auto">
 							<div className="flex flex-col gap-3">
 								<Link href="/">
