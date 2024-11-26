@@ -77,7 +77,7 @@ const FooterAccordion = () => {
 	}
 
 	return (
-		<div className="w-full pt-5 md:hidden">
+		<div className="w-full pt-5 lg:hidden">
 			<div className="flex w-full flex-col gap-4">
 				{Object.keys(footerLinks).map((key, index) => (
 					<AccordionItem

@@ -17,10 +17,8 @@ const LanguageSwitcher: React.FC = () => {
 	const handleLanguageChange = (language: Language) => {
 		switchLanguage(language)
 		setIsOpen(false)
-		// Add logic to handle language switch (e.g., update URL, call API, etc.)
 	}
 
-	// Close the dropdown if clicked outside
 	useEffect(() => {
 		const handleClickOutside = (event: MouseEvent) => {
 			if (
@@ -39,47 +37,57 @@ const LanguageSwitcher: React.FC = () => {
 	}, [])
 
 	return (
-		<div className="relative z-50 inline-block w-[95px] sm:w-[118px]" ref={dropdownRef}>
+		<div
+			className="relative z-50 inline-block w-full sm:w-[95px] md:w-[118px] max-sm:w-[120px]"
+			ref={dropdownRef}
+		>
+			{/* Button */}
 			<button
 				onClick={() => setIsOpen(!isOpen)}
-				className="flex items-center space-x-2 rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
+				className="flex w-full items-center justify-between rounded-lg border border-gray-300 bg-white px-4 py-2 text-black"
 			>
 				<Image
 					src={language === 'en' ? englishFlag : dutchFlag}
 					alt={language === 'en' ? 'English' : 'Dutch'}
 					width={24}
 					height={16}
+					className="hidden sm:block"
 				/>
-				<span>{language.toUpperCase()}</span>
+				<span className="truncate">{language.toUpperCase()}</span>
 				{isOpen ? <CgChevronUp /> : <CgChevronDown />}
 			</button>
+
+			{/* Dropdown */}
 			{isOpen && (
-				<div className="absolute right-0 mt-2 w-full rounded-lg border border-gray-300 bg-white shadow-lg">
+				<div className="absolute right-0 mt-2 w-full max-w-[150px] rounded-lg border border-gray-300 bg-white shadow-lg">
+					{/* English Option */}
 					<button
 						onClick={() => handleLanguageChange('en')}
-						className="flex w-full items-center space-x-2 rounded-t-lg px-4 py-2 text-left text-black hover:bg-gray-100"
+						className="flex w-full items-center space-x-2 px-4 py-2 text-left text-black hover:bg-gray-100"
 					>
 						<Image
 							src={englishFlag}
 							alt="English"
 							width={24}
 							height={16}
-							className="mr-2"
+							className="hidden sm:block"
 						/>
-						<span>EN</span>
+						<span className="truncate">EN</span>
 					</button>
+
+					{/* Dutch Option */}
 					<button
 						onClick={() => handleLanguageChange('nl')}
-						className="flex w-full items-center space-x-2 overflow-hidden rounded-b-lg px-4 py-2 text-left text-black hover:bg-gray-100"
+						className="flex w-full items-center space-x-2 px-4 py-2 text-left text-black hover:bg-gray-100"
 					>
 						<Image
 							src={dutchFlag}
 							alt="Dutch"
 							width={24}
 							height={16}
-							className="mr-2"
+							className="hidden sm:block"
 						/>
-						<span>NL</span>
+						<span className="truncate">NL</span>
 					</button>
 				</div>
 			)}

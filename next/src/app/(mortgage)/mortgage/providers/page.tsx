@@ -19,7 +19,9 @@ const page = () => {
 			<Banner
 				imgUrl={staticBannerImg}
 				heading={translations.mortgageInterestProviders.title}
+				dutchHeading={translations.mortgageInterestProviders.title}
 				subheading={translations.mortgageInterestProviders.subtitle}
+				dutchSubHeading={translations.mortgageInterestProviders.subtitle}
 			/>
 			<div className="flex w-full items-center justify-center px-mobileSides py-10 xl:px-sides">
 				<div className="flex w-full flex-wrap justify-center gap-5">

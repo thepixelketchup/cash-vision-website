@@ -19,7 +19,9 @@ const page = () => {
 		<>
 			<Banner
 				heading={translations.tax.banner.title}
+				dutchHeading={translations.tax.banner.title}
 				subheading={translations.tax.banner.description}
+				dutchSubHeading={translations.tax.banner.description}
 				imgUrl={taxImage}
 				button
 				buttonText={translations.tax.banner.cta}

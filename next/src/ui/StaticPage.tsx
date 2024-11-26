@@ -26,6 +26,8 @@ const StaticPage: React.FC<StaticPageProps> = ({
 			<Banner
 				imgUrl={staticBannerImg}
 				heading={bannerTitle || title}
+				dutchHeading={bannerSubtitle || title}
+				dutchSubHeading={bannerSubtitle}
 				subheading={bannerSubtitle}
 			/>
 			<div className="mx-auto mt-8 px-mobileSides py-4 xl:px-sides">

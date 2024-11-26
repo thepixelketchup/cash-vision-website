@@ -15,7 +15,9 @@ const FAQPage: React.FC = () => {
 			<Banner
 				imgUrl={staticBannerImg}
 				heading={translations.faq.mortgage.title}
+				dutchHeading={translations.faq.mortgage.title}
 				subheading={translations.faq.mortgage.subtitle}
+				dutchSubHeading={translations.faq.mortgage.subtitle}
 			/>
 			<TabNavigation baseUrl="/faq" className="relative bottom-5" />
 			<div className="p-4">
