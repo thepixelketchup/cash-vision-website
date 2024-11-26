@@ -1,19 +1,19 @@
-import services1 from '@/assets/services1.png'
-import services2 from '@/assets/services2.png'
-import {IoCallOutline, IoShieldCheckmark} from "react-icons/io5";
-import {FaBriefcase, FaLinkedin, FaSquareInstagram} from "react-icons/fa6";
-import {TfiTarget} from "react-icons/tfi";
-import {LuMessageSquare} from "react-icons/lu";
-import user from '@/assets/user.png'
 import blog1 from '@/assets/blog1.png'
 import blog2 from '@/assets/blog2.png'
 import blog3 from '@/assets/blog3.png'
-import pankaj from "@/assets/pankaj.jpg";
-import radhika from "@/assets/radhika.jpg";
-import {SlLocationPin} from "react-icons/sl";
-import {AiOutlineLock} from "react-icons/ai";
-import {MdOutlineEmail} from "react-icons/md";
-import {IoLogoFacebook} from "react-icons/io";
+import pankaj from '@/assets/pankaj.jpg'
+import radhika from '@/assets/radhika.jpg'
+import services1 from '@/assets/services1.png'
+import services2 from '@/assets/services2.png'
+import user from '@/assets/user.png'
+import { AiOutlineLock } from 'react-icons/ai'
+import { FaBriefcase, FaLinkedin, FaSquareInstagram } from 'react-icons/fa6'
+import { IoLogoFacebook } from 'react-icons/io'
+import { IoCallOutline, IoShieldCheckmark } from 'react-icons/io5'
+import { LuMessageSquare } from 'react-icons/lu'
+import { MdOutlineEmail } from 'react-icons/md'
+import { SlLocationPin } from 'react-icons/sl'
+import { TfiTarget } from 'react-icons/tfi'
 
 const nl = {
 	headerMenu: [
@@ -39,36 +39,40 @@ const nl = {
 		},
 	],
 	headerCTA: 'Maak Een Afspraak',
-	bottomBanner:{
-		title:"Wilt u persoonlijk advies krijgen?",
-		description:`Er zijn geen kosten verbonden aan dit gesprek. U kunt <br class="hidden sm:block" /> gerust een afspraak inplannen op een moment dat u uitkomt.`,
-		cta:"Maak een afspraak"
+	bottomBanner: {
+		title: 'Wilt u persoonlijk advies krijgen?',
+		description: `Er zijn geen kosten verbonden aan dit gesprek. U kunt <br class="hidden sm:block" /> gerust een afspraak inplannen op een moment dat u uitkomt.`,
+		cta: 'Maak een afspraak',
 	},
-	home:{
-		hero:{
-			title:`Navigeren door Nederlandse <span class="text-brown500">Belastingen en <br class="lg:block hidden" />Hypotheken?</span>`,
-			subtitle:'"Wij zijn uw Indiase adviseurs"',
-			description:`Naadloze belastingaangifte en hypotheekoplossingen <br class="lg:block hidden" />door Indiase experts`,
-			cta:"Begin nu!",
-			features:["Betrouwbaar", "Persoonlijk", "Vriendelijk"]
+	home: {
+		hero: {
+			title: `Navigeren door Nederlandse <span class="text-brown500">Belastingen en <br class="lg:block hidden" />Hypotheken?</span>`,
+			subtitle: '"Wij zijn uw Indiase adviseurs"',
+			description: `Naadloze belastingaangifte en hypotheekoplossingen <br class="lg:block hidden" />door Indiase experts`,
+			cta: 'Begin nu!',
+			features: ['Betrouwbaar', 'Persoonlijk', 'Vriendelijk'],
 		},
-		stats:{
-			numbers:{
-				"Totaal aantal klanten": '150',
-				"Hypotheekaanvragen": '100+',
-				"Beoordeling": '5.0',
+		stats: {
+			numbers: {
+				'Totaal aantal klanten': '150',
+				Hypotheekaanvragen: '100+',
+				Beoordeling: '5.0',
 			},
-			title:`Uw financiële reis, <br class="md:block hidden" /><span class="text-brown500">Onze expertise</span>`,
+			title: `Uw financiële reis, <br class="md:block hidden" /><span class="text-brown500">Onze expertise</span>`,
 			description: `<strong>U staat er niet alleen voor.</strong> Bij <strong>CashVision</strong> begrijpen we uw unieke uitdagingen. Als mede-Indiërs spreken we uw taal, zowel letterlijk als cultureel. Onze diepgaande kennis van Indiase financiële praktijken, gecombineerd met onze expertise in het Nederlandse systeem, zorgt ervoor dat u het best mogelijke advies krijgt.`,
-			buttons:[{text:"Hypotheekadvies", link:"/mortgage"}, {text:"Belastingadvies", link:"/tax"}]
+			buttons: [
+				{ text: 'Hypotheekadvies', link: '/mortgage' },
+				{ text: 'Belastingadvies', link: '/tax' },
+			],
 		},
-		services:{
-			title:`Hoe kunnen wij <span class="text-brown500">Helpen?</span>`,
-			cardData:{
-				one:{
-					cardTitle:"Zorgeloze Hypotheken",
-					cardDesc:"Wij begeleiden u door het hele hypotheekproces, van het vinden van de beste tarieven tot het afsluiten van de juiste lening voor uw behoeften.",
-					image:services1,
+		services: {
+			title: `Hoe kunnen wij <span class="text-brown500">Helpen?</span>`,
+			cardData: {
+				one: {
+					cardTitle: 'Zorgeloze Hypotheken',
+					cardDesc:
+						'Wij begeleiden u door het hele hypotheekproces, van het vinden van de beste tarieven tot het afsluiten van de juiste lening voor uw behoeften.',
+					image: services1,
 					buttons: [
 						{
 							text: 'Koop uw eerste huis',
@@ -82,12 +86,13 @@ const nl = {
 							text: 'Waardestijging van uw woning',
 							href: '/blog/home-value-appreciation-in-the-netherlands',
 						},
-					]
+					],
 				},
-				two:{
-					cardTitle:"Belastingaangifte en Optimalisatie",
-					cardDesc:"Wij verzorgen alle aspecten van de belastingaangifte, zorgen ervoor dat u alle deadlines haalt en alle in aanmerking komende aftrekposten claimt.",
-					image:services2,
+				two: {
+					cardTitle: 'Belastingaangifte en Optimalisatie',
+					cardDesc:
+						'Wij verzorgen alle aspecten van de belastingaangifte, zorgen ervoor dat u alle deadlines haalt en alle in aanmerking komende aftrekposten claimt.',
+					image: services2,
 					buttons: [
 						{
 							text: 'Informatie over belastingen',
@@ -97,14 +102,16 @@ const nl = {
 							text: 'Belastingaangiften indienen',
 							href: '/blog/filing-tax-returns-in-the-netherlands',
 						},
-					]
-				}
-			}
+					],
+				},
+			},
 		},
-		features:{
-			desc1:"Vereenvoudig uw financiële leven in Nederland met onze deskundige belasting- en hypotheekdiensten. Ons team van Indiase professionals is goed op de hoogte van de Nederlandse regelgeving en zet zich in om de meest geschikte oplossingen voor u te vinden. Van belastingaangifte en optimalisatie tot het verkrijgen van de beste hypotheekdeal, wij staan voor u klaar.",
-			desc2:"Neem vandaag nog contact met ons op voor een gratis consult en zet de eerste stap naar financiële vrijheid.",
-			featureCards:[
+		features: {
+			desc1:
+				'Vereenvoudig uw financiële leven in Nederland met onze deskundige belasting- en hypotheekdiensten. Ons team van Indiase professionals is goed op de hoogte van de Nederlandse regelgeving en zet zich in om de meest geschikte oplossingen voor u te vinden. Van belastingaangifte en optimalisatie tot het verkrijgen van de beste hypotheekdeal, wij staan voor u klaar.',
+			desc2:
+				'Neem vandaag nog contact met ons op voor een gratis consult en zet de eerste stap naar financiële vrijheid.',
+			featureCards: [
 				{
 					title: 'Ervaren Indiase Professionals',
 					description:
@@ -130,12 +137,13 @@ const nl = {
 					Icon: LuMessageSquare,
 				},
 			],
-			cta: "Praat met ons!"
+			cta: 'Praat met ons!',
 		},
-		testimonials:{
-			title:"Wat onze klanten van ons vinden",
-			description:"Cash Vision levert deskundig financieel advies en biedt gepersonaliseerde oplossingen om klanten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u te begeleiden bij elke stap van uw financiële reis.",
-			testimonialsData:[
+		testimonials: {
+			title: 'Wat onze klanten van ons vinden',
+			description:
+				'Cash Vision levert deskundig financieel advies en biedt gepersonaliseerde oplossingen om klanten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u te begeleiden bij elke stap van uw financiële reis.',
+			testimonialsData: [
 				{
 					id: 1,
 					text: 'Radhika en het team van Cash Vision waren enorm behulpzaam bij onze pogingen om een huis te kopen en gaven uitstekend en tijdig hypotheekadvies. Ik zou hen zeker aanraden als je op zoek bent naar een eigen woning. Van rentetarieven tot soepele communicatie met de bank en notaris, je kunt op hen rekenen.',
@@ -166,18 +174,19 @@ const nl = {
 					name: 'Praveen gk',
 					image: user,
 				},
-			]
-		}
-	},
-	tax:{
-		banner:{
-			title:"Maximaliseer uw belastingteruggave, minimaliseer uw zorgen",
-			description:"Laat uw Indiase belastingadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.",
-			cta:"Begin nu!"
+			],
 		},
-		features:{
-			title:"Navigeren door Nederlandse belastingen: Een complex landschap",
-			featureCards:[
+	},
+	tax: {
+		banner: {
+			title: 'Maximaliseer uw belastingteruggave, minimaliseer uw zorgen',
+			description:
+				'Laat uw Indiase belastingadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.',
+			cta: 'Begin nu!',
+		},
+		features: {
+			title: 'Navigeren door Nederlandse belastingen: Een complex landschap',
+			featureCards: [
 				{
 					title: 'Ervaren Indiase Professionals',
 					description:
@@ -204,36 +213,56 @@ const nl = {
 				},
 			],
 		},
-		services:{
-			title:"Hoe kunnen wij u helpen?",
-			description:"Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.",
-			buttons:[
-				{ text: 'Wijziging in Wet DBA', href: '/blog/wet-dba-what-it-means-for-freelancers-and-clients-in-the-netherlands' },
-				{ text: 'DGA-salaris', href: '/blog/dga-salary-current-norm-and-changes-in-2025' },
-				{ text: 'Belastingaftrekbare kosten', href: '/blog/tax-deductible-costs-after-purchasing-a-home-in-the-netherlands' },
-				{ text: 'Belastingaangifte', href: '/blog/filing-tax-returns-in-the-netherlands' },
-				{ text: 'Overdrachtsbelasting bij het kopen van een huis', href: '/blog/transfer-tax-on-purchasing-your-own-home-in-the-netherlands' },
-				{ text: 'De btw-periode begrijpen', href: '/blog/understanding-the-vat-period-after-starting-a-business' },
+		services: {
+			title: 'Hoe kunnen wij u helpen?',
+			description:
+				'Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.',
+			buttons: [
+				{
+					text: 'Wijziging in Wet DBA',
+					href: '/blog/wet-dba-what-it-means-for-freelancers-and-clients-in-the-netherlands',
+				},
+				{
+					text: 'DGA-salaris',
+					href: '/blog/dga-salary-current-norm-and-changes-in-2025',
+				},
+				{
+					text: 'Belastingaftrekbare kosten',
+					href: '/blog/tax-deductible-costs-after-purchasing-a-home-in-the-netherlands',
+				},
+				{
+					text: 'Belastingaangifte',
+					href: '/blog/filing-tax-returns-in-the-netherlands',
+				},
+				{
+					text: 'Overdrachtsbelasting bij het kopen van een huis',
+					href: '/blog/transfer-tax-on-purchasing-your-own-home-in-the-netherlands',
+				},
+				{
+					text: 'De btw-periode begrijpen',
+					href: '/blog/understanding-the-vat-period-after-starting-a-business',
+				},
 			],
-			cardData:{
-				cardTitle:`Nog steeds verdwaald?<br/>Laat ons u helpen`,
-				cardDesc:`Navigeren door het belastingproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
-				image:services1,
+			cardData: {
+				cardTitle: `Nog steeds verdwaald?<br/>Laat ons u helpen`,
+				cardDesc: `Navigeren door het belastingproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
+				image: services1,
 				buttons: [
 					{
 						text: 'Maak een afspraak',
 						href: '/book-appointment',
-					}
-				]
-			}
+					},
+				],
+			},
 		},
 		mortgageProviders: {
-			title:"Uitgebreide belastingoplossingen op maat voor u"
+			title: 'Uitgebreide belastingoplossingen op maat voor u',
 		},
-		testimonials:{
-			title:"Wat onze klanten van ons vinden",
-			description:"Bij Cash Vision bieden we deskundige belastingbegeleiding en helpen we klanten de complexiteit te vereenvoudigen en hun financiële resultaten te optimaliseren. Vertrouw op onze ervaring om uw belastingplanning naadloos en zonder stress te laten verlopen.",
-			testimonialsData:[
+		testimonials: {
+			title: 'Wat onze klanten van ons vinden',
+			description:
+				'Bij Cash Vision bieden we deskundige belastingbegeleiding en helpen we klanten de complexiteit te vereenvoudigen en hun financiële resultaten te optimaliseren. Vertrouw op onze ervaring om uw belastingplanning naadloos en zonder stress te laten verlopen.',
+			testimonialsData: [
 				{
 					id: 1,
 					text: 'Pankaj, Cash Vision is de beste belastingadviseur die je in Nederland zult tegenkomen. Hij is enorm deskundig en biedt diepgaande inzichten in hoe je complexe zaken kunt aanpakken. Zeer kalm en zal geduldig naar je luisteren en je vragen oplossen. Sterk aanbevolen. Het was geweldig om met hem samen te werken voor het indienen van mijn jaarlijkse aangifte voor mijn eenmanszaak.',
@@ -263,72 +292,81 @@ const nl = {
 					text: 'Ik heb mijn aangifte inkomstenbelasting gedaan met de hulp van Cash Vision en ik zal hun service zeker aanbevelen. Ze waren geduldig genoeg om al mijn vragen te beantwoorden en gaven ook suggesties om mij te helpen belasting te besparen.',
 					name: 'Laxmikanth',
 					image: user,
-				}
-			]
+				},
+			],
 		},
-		resources:{
-			title:"Bronnen",
-			cta:"Bekijk alles",
-			blogs:[
+		resources: {
+			title: 'Bronnen',
+			cta: 'Bekijk alles',
+			blogs: [
 				{
 					image: blog1,
 					text: 'Waardestijging van woningen in Nederland.',
-					link:"/blog/home-value-appreciation-in-the-netherlands"
+					link: '/blog/home-value-appreciation-in-the-netherlands',
 				},
 				{
 					image: blog2,
 					text: 'DGA-salaris: Huidige norm en veranderingen in 2025.',
-					link:"/blog/dga-salary-current-norm-and-changes-in-2025"
+					link: '/blog/dga-salary-current-norm-and-changes-in-2025',
 				},
 				{
 					image: blog3,
 					text: 'De btw-periode begrijpen na het starten van een bedrijf.',
-					link:"/blog/understanding-the-vat-period-after-starting-a-business"
+					link: '/blog/understanding-the-vat-period-after-starting-a-business',
 				},
-			]
+			],
 		},
-		faq:{
-			title:`Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
-			faqData:[
+		faq: {
+			title: `Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
+			faqData: [
 				{
 					heading: 'Hoe kan ik mijn belastingteruggave maximaliseren?',
-					desc: 'Het maximaliseren van uw teruggave houdt in dat u gebruik maakt van alle in aanmerking komende aftrekken en\n' +
+					desc:
+						'Het maximaliseren van uw teruggave houdt in dat u gebruik maakt van alle in aanmerking komende aftrekken en\n' +
 						'kredieten, bijdraagt aan pensioenregelingen en effectief belastingplan. \n' +
 						'Wij kunnen helpen kansen te identificeren die specifiek zijn voor uw situatie.',
 				},
 				{
-					heading: 'Wat zijn veelvoorkomende belastingaftrekken die ik moet kennen?',
-					desc: 'Veelvoorkomende aftrekken zijn hypotheekrente, liefdadigheidsbijdragen, \n' +
+					heading:
+						'Wat zijn veelvoorkomende belastingaftrekken die ik moet kennen?',
+					desc:
+						'Veelvoorkomende aftrekken zijn hypotheekrente, liefdadigheidsbijdragen, \n' +
 						'medische kosten en bedrijfskosten. Wij helpen u ervoor te zorgen dat \n' +
 						'u geen enkele aftrekpost mist.',
 				},
 				{
 					heading: 'Hoe kan ik belastingboetes voorkomen?',
-					desc: 'Blijf compliant door op tijd aangifte te doen, indien nodig geschatte belastingbetalingen te doen \n' +
+					desc:
+						'Blijf compliant door op tijd aangifte te doen, indien nodig geschatte belastingbetalingen te doen \n' +
 						'en nauwkeurige administratie bij te houden. Onze diensten omvatten begeleiding bij het \n' +
 						'voorkomen van boetes.',
 				},
 				{
 					heading: 'Hoe profiteer ik van belastingplanning?',
-					desc: 'Belastingplanning helpt u om uw belastingverplichting te minimaliseren, financiële beslissingen te optimaliseren \n' +
+					desc:
+						'Belastingplanning helpt u om uw belastingverplichting te minimaliseren, financiële beslissingen te optimaliseren \n' +
 						'en verrassingen te voorkomen. Het is een essentieel onderdeel van financieel beheer.',
 				},
 				{
-					heading: 'Wat moet ik doen als ik achterstallige belastingen verschuldigd ben?',
-					desc: 'Als u achterstallige belastingen verschuldigd bent, neem dan direct contact met ons op. Wij kunnen helpen bij \n' +
+					heading:
+						'Wat moet ik doen als ik achterstallige belastingen verschuldigd ben?',
+					desc:
+						'Als u achterstallige belastingen verschuldigd bent, neem dan direct contact met ons op. Wij kunnen helpen bij \n' +
 						'het onderhandelen over betalingsplannen of het oplossen van geschillen met belastingautoriteiten.',
 				},
-			]
-		}
-	},
-	mortgage:{
-		banner:{
-			title:"Navigeren door de Nederlandse hypotheekmarkt? Wij staan voor u klaar",
-			description:"Laat uw Indiase hypotheekadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.",
-			cta:"Maak een afspraak"
+			],
 		},
-		features:{
-			featureCards:[
+	},
+	mortgage: {
+		banner: {
+			title:
+				'Navigeren door de Nederlandse hypotheekmarkt? Wij staan voor u klaar',
+			description:
+				'Laat uw Indiase hypotheekadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.',
+			cta: 'Maak een afspraak',
+		},
+		features: {
+			featureCards: [
 				{
 					title: 'Ervaren Indiase Professionals',
 					description:
@@ -355,39 +393,59 @@ const nl = {
 				},
 			],
 		},
-		services:{
-			title:"Hoe kunnen wij u helpen?",
-			description:"Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.",
-			buttons:[
-				{ text: 'Bereken maximale hypotheek', href: '/mortgage/maximum-mortgage-calculator' },
+		services: {
+			title: 'Hoe kunnen wij u helpen?',
+			description:
+				'Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.',
+			buttons: [
+				{
+					text: 'Bereken maximale hypotheek',
+					href: '/mortgage/maximum-mortgage-calculator',
+				},
 				{ text: 'Huidige rente', href: '/mortgage/mortgage-interest-rates' },
-				{ text: 'Koop uw eerste huis', href: '/blog/buying-a-house-in-the-netherlands' },
-				{ text: 'Een realistisch bod uitbrengen', href: '/blog/realistic-offer-on-a-house' },
+				{
+					text: 'Koop uw eerste huis',
+					href: '/blog/buying-a-house-in-the-netherlands',
+				},
+				{
+					text: 'Een realistisch bod uitbrengen',
+					href: '/blog/realistic-offer-on-a-house',
+				},
 				{ text: 'Koop uw tweede huis', href: '/blog/new-house-mortgage' },
-				{ text: 'Waardestijging van uw woning', href: '/blog/home-value-appreciation-in-the-netherlands' },
-				{ text: 'Wijzigingen in NHG en hypotheeklimiet', href: '/blog/changes-to-nhg-and-the-mortgage-limit-for-2024-and-2025-what-homebuyers-need-to-know' },
-				{ text: 'Hypotheektypes', href: '/blog/mortgage-types-in-the-netherlands-a-guide-from-cash-vision' },
+				{
+					text: 'Waardestijging van uw woning',
+					href: '/blog/home-value-appreciation-in-the-netherlands',
+				},
+				{
+					text: 'Wijzigingen in NHG en hypotheeklimiet',
+					href: '/blog/changes-to-nhg-and-the-mortgage-limit-for-2024-and-2025-what-homebuyers-need-to-know',
+				},
+				{
+					text: 'Hypotheektypes',
+					href: '/blog/mortgage-types-in-the-netherlands-a-guide-from-cash-vision',
+				},
 			],
-			cardData:{
-				cardTitle:`Nog steeds verdwaald?<br/>Laat ons u helpen`,
-				cardDesc:`Navigeren door het hypotheekproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
-				image:services1,
+			cardData: {
+				cardTitle: `Nog steeds verdwaald?<br/>Laat ons u helpen`,
+				cardDesc: `Navigeren door het hypotheekproces kan overweldigend zijn, maar wij staan klaar om u bij elke stap te begeleiden.`,
+				image: services1,
 				buttons: [
 					{
 						text: 'Maak een afspraak',
 						href: '/book-appointment',
-					}
-				]
-			}
+					},
+				],
+			},
 		},
-		mortgageProviders:{
-			title:"Uitgebreide belastingoplossingen op maat voor u",
-			desc:"We vergelijken meer dan 40 banken, waaronder uw eigen bank, en vinden de beste deal voor u. Zowel nu als in de toekomst."
+		mortgageProviders: {
+			title: 'Uitgebreide belastingoplossingen op maat voor u',
+			desc: 'We vergelijken meer dan 40 banken, waaronder uw eigen bank, en vinden de beste deal voor u. Zowel nu als in de toekomst.',
 		},
-		testimonials:{
-			title:"Wat onze klanten van ons vinden",
-			description:"Cash Vision biedt deskundig hypotheekadvies en helpt klanten bij het vinden van op maat gemaakte oplossingen voor hun financieringsbehoeften. Vertrouw op onze expertise om u moeiteloos door elke stap van het hypotheekproces te begeleiden.",
-			testimonialsData:[
+		testimonials: {
+			title: 'Wat onze klanten van ons vinden',
+			description:
+				'Cash Vision biedt deskundig hypotheekadvies en helpt klanten bij het vinden van op maat gemaakte oplossingen voor hun financieringsbehoeften. Vertrouw op onze expertise om u moeiteloos door elke stap van het hypotheekproces te begeleiden.',
+			testimonialsData: [
 				{
 					id: 1,
 					text: 'We hebben een geweldige ervaring gehad met Cash Vision. Ze waren vanaf het begin professioneel en ondersteunend. Ze begeleidden ons door elke stap van het hypotheekproces met duidelijke uitleg en snelle antwoorden op onze vragen. Hun deskundig advies en toewijding maakten het proces echt stressvrij. We bevelen Cash Vision ten zeerste aan aan iedereen die hypotheekdiensten nodig heeft.',
@@ -396,7 +454,7 @@ const nl = {
 				},
 				{
 					id: 2,
-					text: "Soepel en professioneel. Alles werd duidelijk vanaf het eerste telefoongesprek. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanbevelen aan iedereen die op zoek is naar een hypotheekadviseur.",
+					text: 'Soepel en professioneel. Alles werd duidelijk vanaf het eerste telefoongesprek. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanbevelen aan iedereen die op zoek is naar een hypotheekadviseur.',
 					name: 'Rahul Bhardwaj',
 					image: user,
 				},
@@ -417,33 +475,33 @@ const nl = {
 					text: 'Ik wil graag mijn ervaring delen met Cash Vision, een bedrijf dat mij hypotheekadvies heeft gegeven. Radhika, die mij gedurende het hele proces heeft begeleid, bood een gepersonaliseerde service met veel aandacht voor detail. Ze legde geduldig elke stap van het proces uit en beantwoordde vriendelijk al mijn vragen. Ik voelde me op mijn gemak om al mijn vragen met haar te bespreken en advies in te winnen over wat het beste paste bij mijn financiële situatie. Ik beveel Cash Vision sterk aan voor hypotheekadvies.',
 					name: 'Sudheer Yalla',
 					image: user,
-				}
-			]
+				},
+			],
 		},
-		resources:{
-			title:"Bronnen",
-			cta:"Bekijk alles",
-			blogs:[
+		resources: {
+			title: 'Bronnen',
+			cta: 'Bekijk alles',
+			blogs: [
 				{
 					image: blog1,
 					text: 'Nieuw huis: Gaat de hypotheekrente ook mee?',
-					link:"/blog/new-house-mortgage"
+					link: '/blog/new-house-mortgage',
 				},
 				{
 					image: blog2,
 					text: 'Een huis kopen in Nederland.',
-					link:"/blog/buying-a-house-in-the-netherlands"
+					link: '/blog/buying-a-house-in-the-netherlands',
 				},
 				{
 					image: blog3,
 					text: 'Een realistisch bod uitbrengen op een huis',
-					link:"/blog/realistic-offer-on-a-house"
+					link: '/blog/realistic-offer-on-a-house',
 				},
-			]
+			],
 		},
-		faq:{
-			title:`Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
-			faqData:[
+		faq: {
+			title: `Uw vragen <br class="lg:block hidden"/><span class="text-brown500">beantwoord</span>`,
+			faqData: [
 				{
 					heading: 'Blijft de hypotheekrenteaftrek bestaan?',
 					desc: 'Hoewel de toekomst onzeker is, suggereren de huidige beleidsmaatregelen geen directe veranderingen. Het is echter verstandig om goed geïnformeerd te blijven.',
@@ -462,74 +520,79 @@ const nl = {
 				},
 				{
 					heading: 'Wat zijn hypotheekrisicoklassen?',
-					desc: 'Risicoklassen, gebaseerd op de verhouding tussen lening en waarde, bepalen uw rente. Lagere risico\'s krijgen over het algemeen betere rentetarieven.',
+					desc: "Risicoklassen, gebaseerd op de verhouding tussen lening en waarde, bepalen uw rente. Lagere risico's krijgen over het algemeen betere rentetarieven.",
 				},
-			]
-		}
-
+			],
+		},
 	},
-	aboutUs:{
+	aboutUs: {
 		banner: {
 			heading: `Het gaat niet alleen om de cijfers,<span class="text-brown500"> wij weten wat uw geld nodig heeft</span>`,
 			breadcrumbs: [
 				{
-					text: "Home",
-					link: "/"
+					text: 'Home',
+					link: '/',
 				},
 				{
-					text: "Over ons",
-					link: "/about-us"
-				}
-			]
+					text: 'Over ons',
+					link: '/about-us',
+				},
+			],
 		},
 		team: {
-			title: "Het Team",
+			title: 'Het Team',
 			teamData: [
 				{
-					name: "Pankaj Kumar Dhand, MSc",
+					name: 'Pankaj Kumar Dhand, MSc',
 					image: pankaj,
 					description: [
-						"Geboren en getogen in Nederland, heb ik zowel een Bachelor als een Master in Accountancy van de Universiteit van Amsterdam, waar mijn academische reis diep geworteld was in het Nederlandse financiële landschap. Mijn professionele pad omvat vijf jaar bij een gerenommeerd Big Four-bedrijf, waar ik een sterke expertise ontwikkelde in belasting- en financieel advies, en inzicht kreeg in de complexiteit van wereldwijde financiële operaties.",
-						"Nu, als onderdeel van het Cash Vision-team, benut ik deze uitgebreide ervaring om diverse financiële landschappen te navigeren en cliënten te helpen hun financiële strategieën te optimaliseren, terwijl ik zorg voor naleving van de steeds veranderende regelgeving. Mijn werk omvat bedrijfsbelastingplanning, audits en financiële rapportage, waarbij ik oplossingen lever die zowel innovatief als praktisch zijn.",
-						"Vloeiend in Hindi, Punjabi, Engels en Nederlands, bied ik een wereldwijde visie op mijn werk, waarmee ik in staat ben om contact te maken met een breed scala aan klanten en hun unieke financiële behoeften aan te pakken.\n",
+						'Geboren en getogen in Nederland, heb ik zowel een Bachelor als een Master in Accountancy van de Universiteit van Amsterdam, waar mijn academische reis diep geworteld was in het Nederlandse financiële landschap. Mijn professionele pad omvat vijf jaar bij een gerenommeerd Big Four-bedrijf, waar ik een sterke expertise ontwikkelde in belasting- en financieel advies, en inzicht kreeg in de complexiteit van wereldwijde financiële operaties.',
+						'Nu, als onderdeel van het Cash Vision-team, benut ik deze uitgebreide ervaring om diverse financiële landschappen te navigeren en cliënten te helpen hun financiële strategieën te optimaliseren, terwijl ik zorg voor naleving van de steeds veranderende regelgeving. Mijn werk omvat bedrijfsbelastingplanning, audits en financiële rapportage, waarbij ik oplossingen lever die zowel innovatief als praktisch zijn.',
+						'Vloeiend in Hindi, Punjabi, Engels en Nederlands, bied ik een wereldwijde visie op mijn werk, waarmee ik in staat ben om contact te maken met een breed scala aan klanten en hun unieke financiële behoeften aan te pakken.\n',
 					],
 				},
 				{
-					name: "Radhika Dhand, LL.B.",
+					name: 'Radhika Dhand, LL.B.',
 					image: radhika,
 					description: [
-						"Geboren en getogen in Nederland, heb ik een diploma in Rechten (LL.B.) en breng ik een schat aan ervaring mee op diverse juridische gebieden. Gedurende mijn carrière heb ik drie jaar gewerkt met woningcorporaties, waar ik diepgaande kennis heb opgedaan van vastgoedrecht, financiële regelgeving en woningkaders. Daarna heb ik vier jaar bij een notaris gewerkt, waar ik mijn vaardigheden heb verfijnd in contractenrecht, estate planning en financiële naleving, en ervoor zorgde dat juridische processen in lijn waren met financiële best practices.\n",
-						"Momenteel ben ik als onderdeel van het Cash Vision-team bezig met het leveren van op maat gemaakte juridische en financiële oplossingen. Mijn reis weerspiegelt een toewijding aan excellentie, probleemoplossing en een passie om een betekenisvolle impact te maken op onze cliënten en hun bedrijven.",
-						"Vloeiend in Hindi, Punjabi, Engels en Nederlands, breng ik een wereldwijde visie die mij in staat stelt effectief te communiceren met klanten uit verschillende achtergronden, zodat hun juridische en financiële behoeften worden vervuld in een steeds meer verbonden wereld.\n",
+						'Geboren en getogen in Nederland, heb ik een diploma in Rechten (LL.B.) en breng ik een schat aan ervaring mee op diverse juridische gebieden. Gedurende mijn carrière heb ik drie jaar gewerkt met woningcorporaties, waar ik diepgaande kennis heb opgedaan van vastgoedrecht, financiële regelgeving en woningkaders. Daarna heb ik vier jaar bij een notaris gewerkt, waar ik mijn vaardigheden heb verfijnd in contractenrecht, estate planning en financiële naleving, en ervoor zorgde dat juridische processen in lijn waren met financiële best practices.\n',
+						'Momenteel ben ik als onderdeel van het Cash Vision-team bezig met het leveren van op maat gemaakte juridische en financiële oplossingen. Mijn reis weerspiegelt een toewijding aan excellentie, probleemoplossing en een passie om een betekenisvolle impact te maken op onze cliënten en hun bedrijven.',
+						'Vloeiend in Hindi, Punjabi, Engels en Nederlands, breng ik een wereldwijde visie die mij in staat stelt effectief te communiceren met klanten uit verschillende achtergronden, zodat hun juridische en financiële behoeften worden vervuld in een steeds meer verbonden wereld.\n',
 					],
 				},
-			]
+			],
 		},
 		services: {
 			title: `Uw Financiële&nbsp;<br class="lg:block hidden" />Kompas`,
-			description: "Ons uitgebreide scala aan diensten om uw dromen waar te maken met onze op maat gemaakte oplossingen.",
+			description:
+				'Ons uitgebreide scala aan diensten om uw dromen waar te maken met onze op maat gemaakte oplossingen.',
 			servicesDesc: [
 				{
-					title: "Boekhouding",
-					description: "Wij bieden een breed scala aan boekhoudkundige diensten die op uw behoeften zijn afgestemd.",
+					title: 'Boekhouding',
+					description:
+						'Wij bieden een breed scala aan boekhoudkundige diensten die op uw behoeften zijn afgestemd.',
 				},
 				{
-					title: "Loonadministratie",
-					description: "Volledige loonadministratiediensten voor kleine en grote bedrijven.",
+					title: 'Loonadministratie',
+					description:
+						'Volledige loonadministratiediensten voor kleine en grote bedrijven.',
 				},
 				{
-					title: "Inkomstenbelastingaangifte",
-					description: "Professionele belastingaangifteservice om naleving en nauwkeurigheid te waarborgen.",
+					title: 'Inkomstenbelastingaangifte',
+					description:
+						'Professionele belastingaangifteservice om naleving en nauwkeurigheid te waarborgen.',
 				},
 				{
-					title: "Hypotheekadvies",
-					description: "Deskundig hypotheekadvies om u te helpen de beste deals te bemachtigen.",
+					title: 'Hypotheekadvies',
+					description:
+						'Deskundig hypotheekadvies om u te helpen de beste deals te bemachtigen.',
 				},
-			]
+			],
 		},
 		testimonials: {
-			title: "Wat onze klanten van ons vinden",
-			description: "Cash Vision levert deskundig financieel advies en biedt persoonlijke oplossingen om cliënten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u door elke stap van uw financiële reis te begeleiden.",
+			title: 'Wat onze klanten van ons vinden',
+			description:
+				'Cash Vision levert deskundig financieel advies en biedt persoonlijke oplossingen om cliënten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u door elke stap van uw financiële reis te begeleiden.',
 			testimonialsData: [
 				{
 					id: 1,
@@ -551,7 +614,7 @@ const nl = {
 				},
 				{
 					id: 4,
-					text: "Soepel en professioneel. Alles werd vanaf het eerste telefoontje duidelijk uitgelegd. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanraden aan iedereen die op zoek is naar een hypotheekadviseur.",
+					text: 'Soepel en professioneel. Alles werd vanaf het eerste telefoontje duidelijk uitgelegd. Ik hoefde me nergens zorgen over te maken en ik kreeg het beste tarief dat op de markt beschikbaar was. Ik zou Cash Vision zeker aanraden aan iedereen die op zoek is naar een hypotheekadviseur.',
 					name: 'Rahul Bhardwaj',
 					image: user,
 				},
@@ -560,17 +623,18 @@ const nl = {
 					text: 'Ik heb mijn aangifte inkomstenbelasting ingediend met de hulp van Cash Vision en ik zou hun service zeker aanbevelen. Ze waren geduldig genoeg om al mijn vragen te beantwoorden en gaven ook suggesties om belasting te besparen.',
 					name: 'Laxmikanth',
 					image: user,
-				}
-			]
-		}
+				},
+			],
+		},
 	},
 	faq: {
-		title: "Vragen? Wij Hebben de Antwoorden",
+		title: 'Vragen? Wij Hebben de Antwoorden',
 		subtitle:
 			'Vind antwoorden op al je vragen over hypotheken en belastingen in Nederland.',
 		tax: {
-			title: "Vragen over Belasting? Wij Hebben je Gedekt",
-			subtitle: 'Duidelijke en eenvoudige antwoorden op je meest voorkomende belastingvragen.',
+			title: 'Vragen over Belasting? Wij Hebben je Gedekt',
+			subtitle:
+				'Duidelijke en eenvoudige antwoorden op je meest voorkomende belastingvragen.',
 			'general-tax-questions': [
 				{
 					heading: 'Welke diensten bieden jullie voor belastingvoorbereiding?',
@@ -588,7 +652,8 @@ const nl = {
 						'De gebruikelijke belastingtermijn voor particulieren en bedrijven is van 1 maart tot 1 juni. We houden je op de hoogte van deadlines en zorgen voor tijdige indiening.',
 				},
 				{
-					heading: 'Kunnen jullie helpen met achterstallige belastingen of belastingproblemen met de belastingdienst?',
+					heading:
+						'Kunnen jullie helpen met achterstallige belastingen of belastingproblemen met de belastingdienst?',
 					content:
 						'Ja, wij zijn gespecialiseerd in het oplossen van belastingproblemen, inclusief achterstallige belastingen, belastingcontroles en schuldafspraken. We kunnen namens jou onderhandelen om de best mogelijke uitkomst te bereiken.',
 				},
@@ -612,7 +677,8 @@ const nl = {
 						'Veel voorkomende aftrekken zijn onder andere hypotheekrente, liefdadigheidsdonaties, medische kosten en rente op studieleningen. Wij bekijken je financiële situatie om alle in aanmerking komende aftrekken te identificeren.',
 				},
 				{
-					heading: 'Wat is het verschil tussen een belastingaftrek en een belastingkrediet?',
+					heading:
+						'Wat is het verschil tussen een belastingaftrek en een belastingkrediet?',
 					content:
 						'Een belastingaftrek vermindert je belastbaar inkomen, terwijl een belastingkrediet direct het bedrag aan belastingen dat je verschuldigd bent, vermindert. Beide kunnen je belastingaanslag verlagen, maar belastingkredieten zijn over het algemeen gunstiger.',
 				},
@@ -639,19 +705,22 @@ const nl = {
 						'De kwalificatie hangt af van factoren zoals je kredietscore, inkomen, schuld-inkomensverhouding en arbeidsverleden. Wij begeleiden je door het proces en helpen je de vereisten te begrijpen en je kansen op goedkeuring te verbeteren.',
 				},
 				{
-					heading: 'Wat is het verschil tussen een hypotheek met vaste rente en een hypotheek met variabele rente?',
+					heading:
+						'Wat is het verschil tussen een hypotheek met vaste rente en een hypotheek met variabele rente?',
 					content:
 						'Een hypotheek met vaste rente heeft een constante rente en maandelijkse betaling gedurende de looptijd van de lening, terwijl een hypotheek met variabele rente (ARM) een rente heeft die periodiek kan veranderen op basis van marktomstandigheden.',
 				},
 			],
 			'mortgage-application-process': [
 				{
-					heading: 'Welke documenten heb ik nodig om een hypotheek aan te vragen?',
+					heading:
+						'Welke documenten heb ik nodig om een hypotheek aan te vragen?',
 					content:
 						'Veelvoorkomende documenten zijn bewijs van inkomen (bijv. loonstrookjes, belastingaangiften), bewijs van activa (bijv. bankafschriften), kredietrapporten en identificatie. Wij verstrekken een gedetailleerde checklist tijdens het aanvraagproces.',
 				},
 				{
-					heading: 'Hoe lang duurt het om goedgekeurd te worden voor een hypotheek?',
+					heading:
+						'Hoe lang duurt het om goedgekeurd te worden voor een hypotheek?',
 					content:
 						'Het goedkeuringsproces kan variëren van enkele dagen tot enkele weken, afhankelijk van de complexiteit van je financiële situatie. Wij houden je op de hoogte tijdens elke stap van het proces.',
 				},
@@ -668,7 +737,8 @@ const nl = {
 						'Herfinancieren houdt in dat je je huidige hypotheek vervangt door een nieuwe, vaak om een lagere rente te krijgen, maandelijkse betalingen te verlagen of de looptijd van de lening te wijzigen. Wij helpen je bepalen of herfinanciering een goede optie voor je is.',
 				},
 				{
-					heading: 'Wanneer moet ik overwegen om mijn hypotheek te herfinancieren?',
+					heading:
+						'Wanneer moet ik overwegen om mijn hypotheek te herfinancieren?',
 					content:
 						'Overweeg herfinanciering als de rentetarieven zijn gedaald, je kredietscore is verbeterd, of je toegang nodig hebt tot het eigen vermogen in je huis. Wij evalueren je situatie om te zien of herfinanciering financieel zinvol is.',
 				},
@@ -732,7 +802,7 @@ const nl = {
 			},
 			{
 				heading: 'Intellectuele eigendomsrechten',
-				text: 'Alle inhoud, functies en functionaliteit (inclusief maar niet beperkt tot tekst, afbeeldingen, logo\'s, pictogrammen, afbeeldingen en software) op de website zijn eigendom van Cash Vision Tax and Mortgage Advisors of zijn licentiegevers en zijn beschermd door internationale auteursrechten, handelsmerken, octrooien, handelsgeheimen en andere intellectuele eigendomswetten. U mag geen inhoud van onze website reproduceren, verspreiden, wijzigen, afgeleide werken maken, openbaar weergeven, openbaar uitvoeren, herpubliceren, downloaden, opslaan of verzenden zonder onze voorafgaande schriftelijke toestemming.',
+				text: "Alle inhoud, functies en functionaliteit (inclusief maar niet beperkt tot tekst, afbeeldingen, logo's, pictogrammen, afbeeldingen en software) op de website zijn eigendom van Cash Vision Tax and Mortgage Advisors of zijn licentiegevers en zijn beschermd door internationale auteursrechten, handelsmerken, octrooien, handelsgeheimen en andere intellectuele eigendomswetten. U mag geen inhoud van onze website reproduceren, verspreiden, wijzigen, afgeleide werken maken, openbaar weergeven, openbaar uitvoeren, herpubliceren, downloaden, opslaan of verzenden zonder onze voorafgaande schriftelijke toestemming.",
 			},
 			{
 				heading: 'Gebruikersaccounts',
@@ -912,7 +982,7 @@ const nl = {
 				text: 'Onze website kan links bevatten naar websites van derden. Dit Privacybeleid is niet van toepassing op die websites, en wij zijn niet verantwoordelijk voor hun privacypraktijken. We raden u aan de privacyverklaringen van websites van derden die u bezoekt door te nemen.',
 			},
 			{
-				heading: "Privacy van kinderen",
+				heading: 'Privacy van kinderen',
 				text: 'Onze website en diensten zijn niet bedoeld voor kinderen onder de 13 jaar. Wij verzamelen niet bewust persoonlijke informatie van kinderen jonger dan 13 jaar. Als we ontdekken dat we persoonlijke informatie van een kind onder de 13 jaar hebben verzameld, zullen we stappen ondernemen om die informatie te verwijderen.',
 			},
 			{
@@ -988,7 +1058,7 @@ const nl = {
 			},
 			{
 				heading: 'Cookies van derden',
-				text: 'In sommige gevallen kunnen we gebruik maken van cookies van derden die door vertrouwde partners worden geleverd. Bijvoorbeeld, we kunnen video\'s van platforms zoals YouTube insluiten of inhoud delen op sociale mediaplatforms. Deze derde diensten kunnen cookies op uw apparaat plaatsen en we raden u aan hun cookiebeleid te bekijken.',
+				text: "In sommige gevallen kunnen we gebruik maken van cookies van derden die door vertrouwde partners worden geleverd. Bijvoorbeeld, we kunnen video's van platforms zoals YouTube insluiten of inhoud delen op sociale mediaplatforms. Deze derde diensten kunnen cookies op uw apparaat plaatsen en we raden u aan hun cookiebeleid te bekijken.",
 			},
 			{
 				heading: 'Cookies beheren',
@@ -1000,13 +1070,13 @@ const nl = {
 					},
 					{
 						subheading: 'Cookies verwijderen',
-						text: "U kunt cookies die al op uw apparaat staan verwijderen door de cache en cookies van uw browser te wissen.",
+						text: 'U kunt cookies die al op uw apparaat staan verwijderen door de cache en cookies van uw browser te wissen.',
 					},
 				],
 			},
 			{
 				heading: '',
-				text: "Voor meer informatie over het beheren van cookies in uw browser, raadpleegt u de helpdocumentatie van uw browser.",
+				text: 'Voor meer informatie over het beheren van cookies in uw browser, raadpleegt u de helpdocumentatie van uw browser.',
 			},
 			{
 				heading: 'Wijzigingen in deze cookieverklaring',
@@ -1223,7 +1293,7 @@ const nl = {
 					},
 					{
 						subheading: 'Auteursrecht en intellectueel eigendom',
-						text: 'Alle inhoud op onze website, inclusief tekst, afbeeldingen, logo\'s en afbeeldingen, is beschermd door auteursrecht en intellectuele eigendomswetten. Ongeoorloofd gebruik of reproductie van deze inhoud is verboden.',
+						text: "Alle inhoud op onze website, inclusief tekst, afbeeldingen, logo's en afbeeldingen, is beschermd door auteursrecht en intellectuele eigendomswetten. Ongeoorloofd gebruik of reproductie van deze inhoud is verboden.",
 					},
 				],
 			},
@@ -1233,7 +1303,7 @@ const nl = {
 				subsections: [
 					{
 						subheading: 'Gegevensbeveiliging',
-						text: "We implementeren robuuste beveiligingsmaatregelen om onze website en de gegevens van gebruikers te beschermen tegen ongeoorloofde toegang, cyberaanvallen en andere beveiligingsbedreigingen. Dit omvat het gebruik van encryptie, firewalls en regelmatige beveiligingsaudits.",
+						text: 'We implementeren robuuste beveiligingsmaatregelen om onze website en de gegevens van gebruikers te beschermen tegen ongeoorloofde toegang, cyberaanvallen en andere beveiligingsbedreigingen. Dit omvat het gebruik van encryptie, firewalls en regelmatige beveiligingsaudits.',
 					},
 					{
 						subheading: 'Verantwoordelijkheden van gebruikers',
@@ -1307,12 +1377,13 @@ const nl = {
 		},
 	},
 	contactus: {
-		banner:{
-			title: "Vragen? We zijn hier om te helpen",
-			subtitle: "Neem contact op met uw vertrouwde Indiase adviseurs voor vragen over hypotheken of belastingen in Nederland.",
+		banner: {
+			title: 'Vragen? We zijn hier om te helpen',
+			subtitle:
+				'Neem contact op met uw vertrouwde Indiase adviseurs voor vragen over hypotheken of belastingen in Nederland.',
 		},
 		contactUsInfo: {
-			title: "Kom langs of bel ons",
+			title: 'Kom langs of bel ons',
 			contactInfoData: [
 				{
 					icon: SlLocationPin,
@@ -1371,30 +1442,31 @@ const nl = {
 					],
 				},
 			],
-			secondTitle: "Volg ons op sociale media",
+			secondTitle: 'Volg ons op sociale media',
 			socials: [
 				{
 					icon: IoLogoFacebook,
-					title: "Facebook",
-					link: "https://www.facebook.com/Cashvisiontaxmortgage/"
+					title: 'Facebook',
+					link: 'https://www.facebook.com/Cashvisiontaxmortgage/',
 				},
 				{
 					icon: FaSquareInstagram,
-					title: "Instagram",
-					link: "https://www.instagram.com/cash_visionnl/"
+					title: 'Instagram',
+					link: 'https://www.instagram.com/cash_visionnl/',
 				},
 				{
 					icon: FaLinkedin,
-					title: "LinkedIn",
-					link: "https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl"
-				}
+					title: 'LinkedIn',
+					link: 'https://www.linkedin.com/company/cash-vision-tax-mortgage-advisors?originalSubdomain=nl',
+				},
 			],
-			thirdTitle: "Liever een gesprek?",
-			description: "U kunt op elk moment een gesprek met ons inplannen op een tijdstip dat u uitkomt. We praten graag met u.",
-			cta: "Maak een afspraak",
+			thirdTitle: 'Liever een gesprek?',
+			description:
+				'U kunt op elk moment een gesprek met ons inplannen op een tijdstip dat u uitkomt. We praten graag met u.',
+			cta: 'Maak een afspraak',
 		},
-		contactForm:{
-			title: "Heeft u vragen of opmerkingen?",
+		contactForm: {
+			title: 'Heeft u vragen of opmerkingen?',
 			fields: [
 				{ type: 'text', name: 'fName', placeholder: 'Voornaam' },
 				{ type: 'text', name: 'lName', placeholder: 'Achternaam' },
@@ -1407,23 +1479,23 @@ const nl = {
 				{
 					type: 'textarea',
 					name: 'message',
-					placeholder: 'Hoe kunnen we u helpen?'
+					placeholder: 'Hoe kunnen we u helpen?',
 				},
 			],
-			cta:{
-				initial:"Verzenden",
-				loading:"Bezig met verzenden",
-				final:"Verzonden"
-			}
-		}
+			cta: {
+				initial: 'Verzenden',
+				loading: 'Bezig met verzenden',
+				final: 'Verzonden',
+			},
+		},
 	},
 	mortgageInterestProviders: {
 		title: 'Vind de Juiste Hypotheekaanbieders voor Uw Behoeften',
 		subtitle:
 			'Blader door onze uitgebreide lijst van hypotheekrenteaanbieders, afgestemd op uw leven in Nederland.',
 	},
-	footer:{
-		'About Us': [
+	footer: {
+		'Over Ons': [
 			{
 				link: 'Ons Team',
 				href: '/about-us',
@@ -1433,7 +1505,7 @@ const nl = {
 				href: '/contact-us',
 			},
 		],
-		'Mortgage': [
+		Hypotheek: [
 			{
 				link: 'Rekenmachine',
 				href: '/mortgage/maximum-mortgage-calculator',
@@ -1459,7 +1531,7 @@ const nl = {
 				href: '/faq/mortgage',
 			},
 		],
-		'Tax': [
+		Belasting: [
 			{
 				link: 'Kenniscentrum',
 				href: '/knowledge-hub/tax',
@@ -1469,7 +1541,7 @@ const nl = {
 				href: '/faq/tax',
 			},
 		],
-		'Legalities': [
+		Legalities: [
 			{
 				link: 'Privacybeleid',
 				href: '/privacy-policy',
@@ -1479,7 +1551,7 @@ const nl = {
 				href: '/tnc',
 			},
 			{
-				link: 'Disclaimer',
+				link: 'Vrijwaring',
 				href: '/disclaimer',
 			},
 			{
@@ -1487,11 +1559,11 @@ const nl = {
 				href: 'cookie-policy',
 			},
 			{
-				link: 'Governance',
-				href:'/governance'
-			}
+				link: 'Bestuur',
+				href: '/governance',
+			},
 		],
-	}
+	},
 }
 
 export default nl
