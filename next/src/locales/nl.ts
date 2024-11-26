@@ -1541,6 +1541,30 @@ const nl = {
 				href: '/faq/tax',
 			},
 		],
+		'Juridische Zaken': [
+			{
+				link: 'Privacybeleid',
+				href: '/privacy-policy',
+			},
+			{
+				link: 'Algemene Voorwaarden',
+				href: '/tnc',
+			},
+			{
+				link: 'Vrijwaring',
+				href: '/disclaimer',
+			},
+			{
+				link: 'Cookiebeleid',
+				href: 'cookie-policy',
+			},
+			{
+				link: 'Bestuur',
+				href: '/governance',
+			},
+		],
+	},
+	bottomFooter: {
 		Legalities: [
 			{
 				link: 'Privacybeleid',
