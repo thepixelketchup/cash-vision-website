@@ -635,7 +635,7 @@ const nl = {
 			title: 'Vragen over Belasting? Wij Hebben je Gedekt',
 			subtitle:
 				'Duidelijke en eenvoudige antwoorden op je meest voorkomende belastingvragen.',
-			'general-tax-questions': [
+			'algemene-belastingvragen': [
 				{
 					heading: 'Welke diensten bieden jullie voor belastingvoorbereiding?',
 					content:
@@ -658,7 +658,7 @@ const nl = {
 						'Ja, wij zijn gespecialiseerd in het oplossen van belastingproblemen, inclusief achterstallige belastingen, belastingcontroles en schuldafspraken. We kunnen namens jou onderhandelen om de best mogelijke uitkomst te bereiken.',
 				},
 			],
-			'tax-planning-and-strategy': [
+			'belastingplanning-en-beschrijving': [
 				{
 					heading: 'Bieden jullie belastingplanning voor bedrijven aan?',
 					content:
@@ -670,7 +670,7 @@ const nl = {
 						'Effectieve belastingplanning kan je helpen geld te besparen, verrassingen tijdens de belastingperiode te voorkomen en ervoor te zorgen dat je voldoet aan de belastingwetten. Het stelt je ook in staat om het hele jaar door weloverwogen financiële beslissingen te nemen.',
 				},
 			],
-			'tax-deductions-and-credits': [
+			'belastingaftrek-en-tegoeden': [
 				{
 					heading: 'Welke aftrekken kan ik claimen op mijn belastingaangifte?',
 					content:
@@ -693,7 +693,7 @@ const nl = {
 			title: 'Vragen over Hypotheken? Wij Maken het Simpel',
 			subtitle:
 				'Vind antwoorden op al je vragen over het verkrijgen van een hypotheek in Nederland.',
-			'mortgage-basics': [
+			'hypotheek-basisprincipes': [
 				{
 					heading: 'Welke soorten hypotheken bieden jullie aan?',
 					content:
@@ -711,7 +711,7 @@ const nl = {
 						'Een hypotheek met vaste rente heeft een constante rente en maandelijkse betaling gedurende de looptijd van de lening, terwijl een hypotheek met variabele rente (ARM) een rente heeft die periodiek kan veranderen op basis van marktomstandigheden.',
 				},
 			],
-			'mortgage-application-process': [
+			hypotheekaanvraagproces: [
 				{
 					heading:
 						'Welke documenten heb ik nodig om een hypotheek aan te vragen?',
@@ -730,7 +730,7 @@ const nl = {
 						'Ja, wij bieden diensten voor hypotheekvoorafkeuring, waarmee je een duidelijker beeld krijgt van hoeveel je kunt lenen en waarmee je een concurrerender koper wordt op de huizenmarkt.',
 				},
 			],
-			'mortgage-refinancing': [
+			'hypotheek-herfinanciering': [
 				{
 					heading: 'Wat is het herfinancieren van een hypotheek?',
 					content:
