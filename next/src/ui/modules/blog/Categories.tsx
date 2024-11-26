@@ -1,5 +1,8 @@
+"use client"
+
 import { cn } from '@/lib/utils'
 import Category from './Category'
+import {useLanguage} from "@/context/LanguageContext";
 
 export default function Categories({
 	categories,
@@ -8,6 +11,9 @@ export default function Categories({
 	categories?: Sanity.BlogCategory[]
 	className?: string
 }) {
+
+	const {language} = useLanguage();
+
 	if (!categories?.length) return null
 
 	return (
@@ -20,7 +26,7 @@ export default function Categories({
 						className,
 					)}
 				>
-					<Category value={category} label={category.title} />
+					<Category value={category} label={language==="nl"?category.title_dutch:category.title} />
 				</li>
 			))}
 		</ul>
