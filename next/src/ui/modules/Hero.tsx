@@ -44,7 +44,7 @@ const Hero = ({
 					/>
 				</div>
 			</div>
-			<p className="xs:text-[24px] flex h-24 w-full items-center justify-between bg-beige500 px-mobileSides text-xl text-brown500 sm:h-40 sm:justify-around sm:text-[36px] xl:px-sides">
+			<p className="flex h-24 w-full items-center justify-between bg-beige500 px-mobileSides text-[16px] text-brown500 sm:h-40 sm:justify-around sm:text-[28px] xl:px-sides">
 				{features.map((feature, index) => (
 					<>
 						<span>{feature}</span>
