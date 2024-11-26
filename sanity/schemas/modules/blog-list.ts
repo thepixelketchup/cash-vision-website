@@ -25,7 +25,17 @@ export default defineType({
 			group: 'content',
 		}),
 		defineField({
+			name: 'bannerDutchTitle',
+			type: 'string',
+			group: 'content',
+		}),
+		defineField({
 			name: 'bannerDescription',
+			type: 'string',
+			group: 'content',
+		}),
+		defineField({
+			name: 'bannerDutchDescription',
 			type: 'string',
 			group: 'content',
 		}),
