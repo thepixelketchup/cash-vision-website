@@ -20,8 +20,8 @@ const Stats = ({stats, title, description, buttons}:StatsPropTypes) => {
 					alt="wave-img"
 					className="absolute top-32 sm:top-40 md:top-44 xl:top-48 -z-10 right-0 aspect-auto w-[45em]"
 				/>
-				<div className="flex flex-col-reverse md:flex-row min-h-[80vh] lg:bg-transparent w-full items-center justify-between px-mobileSides xl:px-sides py-10 md:py-0">
-					<div className="flex w-full md:w-1/2 lg:w-3/5 xl:w-[45%] flex-col items-center lg:items-start gap-5 text-darkBlue">
+				<div className="flex flex-col-reverse lg:flex-row min-h-[80vh] gap-0 md:gap-12 lg:gap-0 lg:bg-transparent w-full items-center justify-between px-mobileSides xl:px-sides py-10 md:py-0">
+					<div className="flex w-full md:w-4/5 lg:w-3/5 xl:w-[45%] flex-col items-center lg:items-start gap-5 text-darkBlue">
 						<h2 className="text-[24px] sm:text-[28px] lg:text-[36px] xl:text-[42px] font-bold self-start" dangerouslySetInnerHTML={{__html:title}} />
 						<p className="text-[18px] lg:text-[20px] text-darkBlue900" dangerouslySetInnerHTML={{__html:description}} />
 						<div className="flex w-full flex-col gap-5">
