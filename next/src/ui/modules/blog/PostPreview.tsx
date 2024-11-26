@@ -53,6 +53,9 @@ function PreviewCategories({
 	asideBlogs?: boolean
 	categories?: Sanity.BlogCategory[]
 }) {
+
+	const {language} = useLanguage();
+
 	if (!categories?.length) return null
 
 	const customStyling = asideBlogs
@@ -63,7 +66,7 @@ function PreviewCategories({
 		<ul className="flex flex-wrap gap-2">
 			{categories.map((category, key) => (
 				<li key={key} className={cn('text-md flex text-black', customStyling)}>
-					<PreviewCategory value={category} label={category.title} />
+					<PreviewCategory value={category} label={language === "nl"?category.title_dutch:category.title} />
 				</li>
 			))}
 		</ul>
