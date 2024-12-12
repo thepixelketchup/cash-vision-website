@@ -9,6 +9,7 @@ const Hero = ({
 	description,
 	cta,
 	features,
+	language
 }: HeroPropTypes) => {
 	return (
 		<section className="flex min-h-screen w-full flex-col items-center justify-center">
@@ -25,9 +26,9 @@ const Hero = ({
 						dangerouslySetInnerHTML={{ __html: title }}
 					/>
 					<h2 className="xs:text-[28px] relative text-[20px] font-bold sm:text-[32px] xl:text-[42px]">
-						{subtitle.split(' ').slice(0, -2).join(' ')}{' '}
+						{language==="en"?subtitle.split(' ').slice(0, -2).join(' '):subtitle.split(' ').slice(0, -2).join(' ')}{' '}
 						<span className="relative">
-							{subtitle.split(' ').slice(-2).join(' ')}
+							{language==="en"?subtitle.split(' ').slice(-2).join(' '):subtitle.split(' ').slice(-1).join(' ')}
 							<span className="absolute bottom-0 left-0 -z-10 h-[40%] w-full rounded-md bg-beige600 xl:rounded-lg"></span>
 						</span>
 					</h2>

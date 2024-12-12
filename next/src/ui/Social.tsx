@@ -1,14 +1,10 @@
 import { getSite } from '@/lib/sanity/queries'
-import CTA from './CTA'
 import { cn } from '@/lib/utils'
 
-import {FaLinkedin, FaSquareInstagram, FaTiktok, FaYoutube} from 'react-icons/fa6'
-import {IoIosLink, IoLogoFacebook} from 'react-icons/io'
+import {FaLinkedin, FaSquareInstagram} from 'react-icons/fa6'
+import {IoIosLink} from 'react-icons/io'
 import {
 	FaFacebookSquare,
-	FaGithubSquare,
-	FaInstagramSquare,
-	FaTwitterSquare,
 } from 'react-icons/fa'
 import Link from "next/link";
 
@@ -25,18 +21,13 @@ export default async function Social({
 				switch (item._type) {
 					case 'link':
 						return (
-							<CTA
-								className="py-1 pr-2"
-								link={item}
-								key={key}
-							>
 								<Icon
+									key={key}
 									size={16}
 									url={item.external}
 									aria-label={item.label}
-									className="text-lightGray"
+									className="text-lightGray py-1 pr-2"
 								/>
-							</CTA>
 						)
 
 					default:

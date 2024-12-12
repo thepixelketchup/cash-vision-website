@@ -129,6 +129,7 @@ export type FAQAccordionProps = {
 
 // Hero Component
 export type HeroPropTypes={
+	language:String
 	title:string
 	subtitle:string
 	description:string

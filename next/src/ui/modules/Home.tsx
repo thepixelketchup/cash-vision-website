@@ -10,11 +10,11 @@ import {useLanguage} from "@/context/LanguageContext";
 
 export default function Home() {
 
-	const {translations} = useLanguage()
+	const {translations, language} = useLanguage()
 
 	return (
 		<>
-			<Hero title={translations.home.hero.title} subtitle={translations.home.hero.subtitle} description={translations.home.hero.description} cta={translations.home.hero.cta} features={translations.home.hero.features} />
+			<Hero language={language} title={translations.home.hero.title} subtitle={translations.home.hero.subtitle} description={translations.home.hero.description} cta={translations.home.hero.cta} features={translations.home.hero.features} />
 			<Stats stats={translations.home.stats.numbers} title={translations.home.stats.title} description={translations.home.stats.description} buttons={translations.home.stats.buttons} />
 			<Services title={translations.home.services.title} cardData={translations.home.services.cardData} />
 			<Features desc1={translations.home.features.desc1} desc2={translations.home.features.desc2} featureCards={translations.home.features.featureCards} cta={translations.home.features.cta} />

@@ -52,7 +52,7 @@ export default async function Footer({ className }: { className?: string }) {
 									<Social />
 								</div>
 							</div>
-							<FooterRating className="flex md:hidden" />
+							<FooterRating className="flex lg:hidden" />
 						</div>
 						<Navigation />
 						<FooterAccordion />
