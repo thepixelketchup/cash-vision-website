@@ -22,15 +22,15 @@ const BlogBanner = ({
 	return (
 		<header className="flex flex-col items-center justify-between bg-banner-gradient-reversed px-mobileSides py-4 md:p-0">
 			{/* Breadcrumbs at the top on all screen sizes */}
-			{/*<Breadcrumbs*/}
-			{/*	crumbs={*/}
-			{/*		crumbs?.map((crumb) => ({*/}
-			{/*			type: 'internal',*/}
-			{/*			internal: crumb,*/}
-			{/*		})) as Omit<Sanity.Link[], '_type' | 'label'>*/}
-			{/*	}*/}
-			{/*	className="mb-4 flex md:mb-0 md:hidden"*/}
-			{/*/>*/}
+			<Breadcrumbs
+				crumbs={
+					crumbs?.map((crumb) => ({
+						type: 'internal',
+						internal: crumb,
+					})) as Omit<Sanity.Link[], '_type' | 'label'>
+				}
+				className="mb-4 flex md:mb-0 md:hidden"
+			/>
 
 			{/* Banner image for mobile screens */}
 			{imageProps?.src && (
@@ -58,15 +58,15 @@ const BlogBanner = ({
 				}}
 			>
 				<div className="flex h-full w-full flex-col justify-between space-y-4 lg:w-[95%] xl:w-[80%]">
-					{/*<Breadcrumbs*/}
-					{/*	crumbs={*/}
-					{/*		crumbs?.map((crumb) => ({*/}
-					{/*			type: 'internal',*/}
-					{/*			internal: crumb,*/}
-					{/*		})) as Omit<Sanity.Link[], '_type' | 'label'>*/}
-					{/*	}*/}
-					{/*	className="mb-4 hidden md:mb-0 md:flex"*/}
-					{/*/>*/}
+					<Breadcrumbs
+						crumbs={
+							crumbs?.map((crumb) => ({
+								type: 'internal',
+								internal: crumb,
+							})) as Omit<Sanity.Link[], '_type' | 'label'>
+						}
+						className="mb-4 hidden md:mb-0 md:flex"
+					/>
 					<div className="flex flex-col">
 						<Date language={language} value={post.publishDate} />
 						<h1 className="w-full py-2 text-[28px] font-semibold leading-[1.1em] sm:text-[36px] md:text-[48px] lg:w-[70%]">

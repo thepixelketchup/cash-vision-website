@@ -59,7 +59,7 @@ const en = {
 				Rated: '5.0',
 			},
 			title: `Your Financial Journey, <br class="md:block hidden" /><span class="text-brown500">Our Expertise</span>`,
-			description: `<strong>You're not alone.</strong> At <strong>CashVision</strong>, we understand your unique challenges. As fellow Indians, we speak your language, both literally and culturally. Our deep understanding of Indian financial practices combined with our expertise in the Dutch system ensures you get the best possible advice.`,
+			description: `<strong>You're not alone.</strong> At <strong>Cash Vision</strong>, we understand your unique challenges. As fellow Indians, we speak your language, both literally and culturally. Our deep understanding of Indian financial practices combined with our expertise in the Dutch system ensures you get the best possible advice.`,
 			buttons: [
 				{ text: 'Mortgage Advice', link: '/mortgage' },
 				{ text: 'Tax Advice', link: '/tax' },
