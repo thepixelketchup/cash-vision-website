@@ -45,7 +45,7 @@ function TeamCard({
                 />
             </div>
             <div className="w-full h-full flex flex-col gap-2 pb-4 pt-2 px-4">
-                <h2 className="font-bold text-xl sm:text-[22px] lg:text-3xl xl:text-[34px]">
+                <h2 className="font-bold text-base sm:text-[18px] lg:text-2xl">
                     {name}
                 </h2>
                 <div className="w-full flex flex-col gap-1">
