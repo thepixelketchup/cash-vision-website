@@ -45,9 +45,7 @@ function TeamCard({
                 />
             </div>
             <div className="w-full h-full flex flex-col gap-2 pb-4 pt-2 px-4">
-                <h2 className="font-bold text-base sm:text-[18px] lg:text-2xl">
-                    {name}
-                </h2>
+                <h2 className="font-bold text-base sm:text-[18px] lg:text-2xl" dangerouslySetInnerHTML={{__html:name}} />
                 <div className="w-full flex flex-col gap-1">
                     {description?.map((desc, index) => (
                         <p key={index} className="font-medium text-base">

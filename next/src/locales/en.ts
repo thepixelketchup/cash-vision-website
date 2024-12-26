@@ -551,7 +551,7 @@ const en = {
 			title: 'The Team',
 			teamData: [
 				{
-					name: 'Pankaj Kumar Dhand MSc, Tax and Mortgage Advisor',
+					name: 'Pankaj Kumar Dhand<br /> M.Sc., Tax and Mortgage Advisor',
 					image: pankaj,
 					description: [
 						"Born and raised in the Netherlands, I hold both a Bachelor's and Master's in Accountancy from the University of Amsterdam, where my academic journey was deeply rooted in the Dutch financial landscape. My professional path includes five years at a renowned Big Four firm, where I developed a strong expertise in tax and financial advisory, gaining insights into the complexities of global financial operations.",
@@ -560,7 +560,7 @@ const en = {
 					],
 				},
 				{
-					name: 'Radhika Dhand, LL.B, Mortgage Advisor',
+					name: 'Radhika Dhand<br /> LL.B, Mortgage Advisor',
 					image: radhika,
 					description: [
 						'Born and raised in the Netherlands, I hold a Law degree (LL.B.) and bring a wealth of experience across various legal sectors. Over the course of my career, I spent three years working with housing associations, where I gained in-depth knowledge of property law, financial regulations, and housing frameworks. This was followed by four years at a notary office, where I refined my skills in contract law, estate planning, and financial compliance, ensuring that legal processes aligned with financial best practices.\n',
