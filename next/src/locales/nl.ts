@@ -548,7 +548,7 @@ const nl = {
 			title: 'Het Team',
 			teamData: [
 				{
-					name: 'Pankaj Kumar Dhand MSc, Tax and Mortgage Advisor',
+					name: 'Pankaj Kumar Dhand M.Sc<br/> Tax and Mortgage Advisor',
 					image: pankaj,
 					description: [
 						'Geboren en getogen in Nederland, heb ik zowel een Bachelor als een Master in Accountancy van de Universiteit van Amsterdam, waar mijn academische reis diep geworteld was in het Nederlandse financiële landschap. Mijn professionele pad omvat vijf jaar bij een gerenommeerd Big Four-bedrijf, waar ik een sterke expertise ontwikkelde in belasting- en financieel advies, en inzicht kreeg in de complexiteit van wereldwijde financiële operaties.',
@@ -557,7 +557,7 @@ const nl = {
 					],
 				},
 				{
-					name: 'Radhika Dhand, LL.B, Mortgage Advisor',
+					name: 'Radhika Dhand LL.B<br/> Mortgage Advisor',
 					image: radhika,
 					description: [
 						'Geboren en getogen in Nederland, heb ik een diploma in Rechten (LL.B.) en breng ik een schat aan ervaring mee op diverse juridische gebieden. Gedurende mijn carrière heb ik drie jaar gewerkt met woningcorporaties, waar ik diepgaande kennis heb opgedaan van vastgoedrecht, financiële regelgeving en woningkaders. Daarna heb ik vier jaar bij een notaris gewerkt, waar ik mijn vaardigheden heb verfijnd in contractenrecht, estate planning en financiële naleving, en ervoor zorgde dat juridische processen in lijn waren met financiële best practices.\n',
