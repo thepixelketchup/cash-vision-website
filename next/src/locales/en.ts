@@ -1396,7 +1396,7 @@ const en = {
 						},
 						{
 							heading: 'Eindhoven',
-							subheading: `Flight Forum 40, <br/>5657 Eindhoven<br/><br/>`,
+							subheading: `Flight Forum 40, <br/>5657 DB Eindhoven<br/><br/>`,
 						},
 						{
 							heading: 'Opening Hours',
