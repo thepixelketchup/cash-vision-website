@@ -1,3 +1,4 @@
+import GoogleAnalytics from '@/Analytics/Analytics'
 import { LanguageProvider } from '@/context/LanguageContext'
 import '@/styles/app.css'
 import CookieConsent from '@/ui/CookieConsent'
@@ -11,7 +12,6 @@ import { VisualEditing } from 'next-sanity'
 import { DM_Sans, Poppins } from 'next/font/google'
 import { draftMode } from 'next/headers'
 import Script from 'next/script'
-import GoogleAnalytics from "@/Analytics/Analytics";
 
 const poppins = Poppins({
 	subsets: ['latin', 'latin-ext'],
@@ -39,7 +39,9 @@ export default async function RootLayout({
 }) {
 	return (
 		<html lang="en">
-		<head><GoogleAnalytics/></head>
+			<head>
+				<GoogleAnalytics />
+			</head>
 			<body className={`${dm_sans.className} ${poppins.className}`}>
 				<LanguageProvider>
 					<SkipToContent />
@@ -54,10 +56,6 @@ export default async function RootLayout({
 
 				<Analytics />
 				<SpeedInsights />
-				<Script
-					src="//code.tidio.co/6ldousdhdfsvriygosxf1i7xbnzjhuuf.js"
-					async
-				></Script>
 				{draftMode().isEnabled && <VisualEditing />}
 			</body>
 		</html>
