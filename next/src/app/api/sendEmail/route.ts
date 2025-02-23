@@ -1,23 +1,22 @@
-import { addDoc, collection } from 'firebase/firestore'
 import { NextRequest, NextResponse } from 'next/server'
 import nodemailer from 'nodemailer'
-// import { firestore } from '../../(root)/firebaseConfig'
 
 export async function POST(req: NextRequest) {
 	try {
 		const { email, lName, fName, phone, message } = await req.json()
 
-		// Sending email using nodemailer
 		const transporter = nodemailer.createTransport({
-			service: 'gmail',
+			host: 'smtp.gmail.com',
+			port: 465,
+			secure: true,
 			auth: {
-				user: 'sparshshandilya123@gmail.com',
-				pass: 'ytdljecvxvnvpunv',
+				user: 'queries.cashvision@gmail.com',
+				pass: 'ayrp puhs ellt antw',
 			},
 		})
 
 		const mailOptions = {
-			from: 'sparshshandilya123@gmail.com',
+			from: 'queries.cashvision@gmail.com',
 			to: 'info@cash-vision.nl',
 			subject: `Enquiry Mail by ${fName} ${lName}`,
 			text: `Name: ${fName} ${lName}\nEmail: ${email}\nPhone: ${phone}\nMessage: ${message}`,
@@ -25,21 +24,14 @@ export async function POST(req: NextRequest) {
 
 		await transporter.sendMail(mailOptions)
 
-		// await addDoc(collection(firestore, 'users'), {
-		// 	email: email,
-		// 	message: message,
-		// 	name: `${fName} ${lName}`,
-		// 	phone: phone,
-		// 	timestamp: new Date().toISOString(),
-		// })
-
 		return NextResponse.json(
 			{ message: 'Email sent successfully', success: true },
 			{ status: 200 },
 		)
-	} catch (err) {
+	} catch (err: any) {
+		console.error('Server Error:', err)
 		return NextResponse.json(
-			{ message: `Error: ${err}`, success: false },
+			{ message: `Error: ${err.message}`, success: false },
 			{ status: 500 },
 		)
 	}
