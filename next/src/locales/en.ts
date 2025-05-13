@@ -396,14 +396,6 @@ const en = {
 				'Just tell us what your situation is and leave the rest to Cash Vision.',
 			buttons: [
 				{
-					text: 'Calculate maximum Mortgage',
-					href: '/mortgage/maximum-mortgage-calculator',
-				},
-				{
-					text: 'Current Interest Rate',
-					href: '/mortgage/mortgage-interest-rates',
-				},
-				{
 					text: 'Buy your first house',
 					href: '/blog/buying-a-house-in-the-netherlands',
 				},
@@ -761,110 +753,111 @@ const en = {
 		title: 'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
-				"heading": "Terms and Conditions for Cash Vision Tax and Mortgage Advisors",
-				"text": "",
-				"subsections": [
+				heading:
+					'Terms and Conditions for Cash Vision Tax and Mortgage Advisors',
+				text: '',
+				subsections: [
 					{
-						"subheading": "Last updated: September 1, 2024",
-						"text": ""
-					}
-				]
+						subheading: 'Last updated: September 1, 2024',
+						text: '',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "Welcome to the website of Cash Vision Tax and Mortgage Advisors (\"we,\" \"us,\" or \"our\"). These Terms and Conditions (\"Terms\") govern your access to and use of our website (www.cash-vision.nl) and related services. By using our website, you agree to these Terms. If you do not agree to these Terms, please do not use our website."
+				heading: '',
+				text: 'Welcome to the website of Cash Vision Tax and Mortgage Advisors ("we," "us," or "our"). These Terms and Conditions ("Terms") govern your access to and use of our website (www.cash-vision.nl) and related services. By using our website, you agree to these Terms. If you do not agree to these Terms, please do not use our website.',
 			},
 			{
-				"heading": "Acceptance of Terms",
-				"text": "By accessing or using our website, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy and Cookie Policy. These Terms apply to all visitors, users, and others who access or use the website."
+				heading: 'Acceptance of Terms',
+				text: 'By accessing or using our website, you acknowledge that you have read, understood, and agree to be bound by these Terms, as well as our Privacy Policy and Cookie Policy. These Terms apply to all visitors, users, and others who access or use the website.',
 			},
 			{
-				"heading": "Use of the Website",
-				"text": "You agree to use our website only for lawful purposes. You must not use our website in a way that:",
-				"subsections": [
+				heading: 'Use of the Website',
+				text: 'You agree to use our website only for lawful purposes. You must not use our website in a way that:',
+				subsections: [
 					{
-						"subheading": "",
-						"text": "Violates applicable local, national, or international laws or regulations;"
+						subheading: '',
+						text: 'Violates applicable local, national, or international laws or regulations;',
 					},
 					{
-						"subheading": "",
-						"text": "Intentionally transmits, receives, uploads, downloads, uses, or reuses material that does not comply with our content standards;"
+						subheading: '',
+						text: 'Intentionally transmits, receives, uploads, downloads, uses, or reuses material that does not comply with our content standards;',
 					},
 					{
-						"subheading": "",
-						"text": "Impersonates or attempts to impersonate Cash Vision Tax and Mortgage Advisors, our employees, another user, or any other person or entity;"
+						subheading: '',
+						text: 'Impersonates or attempts to impersonate Cash Vision Tax and Mortgage Advisors, our employees, another user, or any other person or entity;',
 					},
 					{
-						"subheading": "",
-						"text": "Engages in conduct that restricts or inhibits anyone’s use or enjoyment of the website, or which may harm us or users of the website."
-					}
-				]
+						subheading: '',
+						text: 'Engages in conduct that restricts or inhibits anyone’s use or enjoyment of the website, or which may harm us or users of the website.',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "We reserve the right to terminate or restrict your access to the website at any time and for any reason, without notice."
+				heading: '',
+				text: 'We reserve the right to terminate or restrict your access to the website at any time and for any reason, without notice.',
 			},
 			{
-				"heading": "Intellectual Property Rights",
-				"text": "All content, features, and functionality (including but not limited to text, images, logos, icons, graphics, and software) on the website are owned by Cash Vision Tax and Mortgage Advisors or its licensors and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works, publicly display, publicly perform, republish, download, store, or transmit any content on our website without our prior written consent."
+				heading: 'Intellectual Property Rights',
+				text: 'All content, features, and functionality (including but not limited to text, images, logos, icons, graphics, and software) on the website are owned by Cash Vision Tax and Mortgage Advisors or its licensors and are protected by international copyright, trademark, patent, trade secret, and other intellectual property laws. You may not reproduce, distribute, modify, create derivative works, publicly display, publicly perform, republish, download, store, or transmit any content on our website without our prior written consent.',
 			},
 			{
-				"heading": "Limitation of Liability",
-				"text": "To the extent permitted by law:",
-				"subsections": [
+				heading: 'Limitation of Liability',
+				text: 'To the extent permitted by law:',
+				subsections: [
 					{
-						"subheading": "Indirect Damages",
-						"text": "Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective employees, agents, and licensors are not liable for any indirect, incidental, consequential, special, or punitive damages, including but not limited to loss of profits, goodwill, data, or intangible losses."
+						subheading: 'Indirect Damages',
+						text: 'Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective employees, agents, and licensors are not liable for any indirect, incidental, consequential, special, or punitive damages, including but not limited to loss of profits, goodwill, data, or intangible losses.',
 					},
 					{
-						"subheading": "Direct Damages",
-						"text": "Liability for direct damages is excluded unless otherwise required by mandatory law."
-					}
-				]
+						subheading: 'Direct Damages',
+						text: 'Liability for direct damages is excluded unless otherwise required by mandatory law.',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "In no event will our total liability to you for all claims arising from or related to your use of the website or services exceed the amount you have paid, if any, for access to the website or services."
+				heading: '',
+				text: 'In no event will our total liability to you for all claims arising from or related to your use of the website or services exceed the amount you have paid, if any, for access to the website or services.',
 			},
 			{
-				"heading": "Legal Costs",
-				"text": "To the extent that you hold us liable or initiate legal proceedings against us, you are obligated to reimburse all reasonable costs we have incurred, provided that liability is dismissed or you are found at fault. This includes, but is not limited to, actual legal assistance costs (including attorney fees), court costs, and all other expenses reasonably related to the proceedings and/or defending our rights."
+				heading: 'Legal Costs',
+				text: 'To the extent that you hold us liable or initiate legal proceedings against us, you are obligated to reimburse all reasonable costs we have incurred, provided that liability is dismissed or you are found at fault. This includes, but is not limited to, actual legal assistance costs (including attorney fees), court costs, and all other expenses reasonably related to the proceedings and/or defending our rights.',
 			},
 			{
-				"heading": "Indemnification",
-				"text": "You agree to indemnify, defend, and hold harmless Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective officers, directors, employees, agents, and licensors from and against all claims, liabilities, damages, judgments, losses, costs, expenses, or fees (including reasonable third-party legal fees) arising out of or related to your violation of these Terms or your use of the website, including but not limited to any use of the content, services, or products of the website other than as expressly authorized in these Terms."
+				heading: 'Indemnification',
+				text: 'You agree to indemnify, defend, and hold harmless Cash Vision Tax and Mortgage Advisors, its affiliates, and their respective officers, directors, employees, agents, and licensors from and against all claims, liabilities, damages, judgments, losses, costs, expenses, or fees (including reasonable third-party legal fees) arising out of or related to your violation of these Terms or your use of the website, including but not limited to any use of the content, services, or products of the website other than as expressly authorized in these Terms.',
 			},
 			{
-				"heading": "Disclaimer of Warranties",
-				"text": "The information on this website is provided solely for general informational purposes. We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics on the website for any purpose. Your use of the website is at your own risk."
+				heading: 'Disclaimer of Warranties',
+				text: 'The information on this website is provided solely for general informational purposes. We make no representations or warranties of any kind, express or implied, about the completeness, accuracy, reliability, suitability, or availability of the website or the information, products, services, or related graphics on the website for any purpose. Your use of the website is at your own risk.',
 			},
 			{
-				"heading": "Governing Law",
-				"text": "These Terms and any disputes arising out of or related to these Terms, including their validity, interpretation, or enforceability, will be governed by and construed in accordance with the laws of the Netherlands, without regard to any conflict of law principles."
+				heading: 'Governing Law',
+				text: 'These Terms and any disputes arising out of or related to these Terms, including their validity, interpretation, or enforceability, will be governed by and construed in accordance with the laws of the Netherlands, without regard to any conflict of law principles.',
 			},
 			{
-				"heading": "Changes to Terms",
-				"text": "We may update these Terms from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we make changes, we will post the updated Terms on our website and update the \"Last Updated\" date at the top of this page. Your continued use of the website following changes signifies your acceptance of the revised Terms."
+				heading: 'Changes to Terms',
+				text: 'We may update these Terms from time to time to reflect changes in our practices or for other operational, legal, or regulatory reasons. When we make changes, we will post the updated Terms on our website and update the "Last Updated" date at the top of this page. Your continued use of the website following changes signifies your acceptance of the revised Terms.',
 			},
 			{
-				"heading": "Contact Us",
-				"text": "If you have any questions or comments about these Terms, please contact us at:",
-				"subsections": [
+				heading: 'Contact Us',
+				text: 'If you have any questions or comments about these Terms, please contact us at:',
+				subsections: [
 					{
-						"subheading": "Cash Vision Tax and Mortgage Advisors",
-						"text": "Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam"
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: 'Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam',
 					},
 					{
-						"subheading": "",
-						"text": "0203086761"
+						subheading: '',
+						text: '0203086761',
 					},
 					{
-						"subheading": "",
-						"text": "info@cash-vision.nl"
-					}
-				]
-			}
-		]
+						subheading: '',
+						text: 'info@cash-vision.nl',
+					},
+				],
+			},
+		],
 	},
 	privacyPolicy: {
 		bannerTitle: 'Your Privacy, Our Priority',

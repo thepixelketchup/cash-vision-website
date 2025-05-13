@@ -1,22 +1,32 @@
-"use client"
+'use client'
 
+import { useLanguage } from '@/context/LanguageContext'
 import Img from '@/ui/Img'
-import Categories from '../blog/Categories'
 import Link from 'next/link'
-import {useLanguage} from "@/context/LanguageContext";
+import Categories from '../blog/Categories'
 
 export default function TableOfContents({
 	blogs,
 }: {
 	blogs: Sanity.BlogPost[]
 }) {
-
-	const {language} = useLanguage()
+	const { language } = useLanguage()
 
 	return (
 		<div className="accordion rounded-lg bg-[#FCF6ED] px-4 py-7 font-dm_Sans">
 			<h5 className="text-sm font-black uppercase leading-[1.5em] tracking-[2px] text-[rgba(21,20,57,0.3)]">
-				{language==="en"?<span>You might Also find<br /> these interesting</span>:<span>Je vindt<br />deze misschien ook interessant</span>}
+				{language === 'en' ? (
+					<span>
+						You might Also find
+						<br /> these interesting
+					</span>
+				) : (
+					<span>
+						Je vindt
+						<br />
+						deze misschien ook interessant
+					</span>
+				)}
 			</h5>
 
 			<ol className="anim-fade-to-b mt-2 flex flex-col items-center justify-center gap-5 leading-tight">
@@ -28,8 +38,13 @@ export default function TableOfContents({
 	)
 }
 
-function AsideBlogCard({ language, blog }: { language:String, blog: Sanity.BlogPost }) {
-
+function AsideBlogCard({
+	language,
+	blog,
+}: {
+	language: String
+	blog: Sanity.BlogPost
+}) {
 	return (
 		<Link
 			href={blog.metadata.slug.current}
@@ -43,14 +58,17 @@ function AsideBlogCard({ language, blog }: { language:String, blog: Sanity.BlogP
 			</div>
 			<div className="flex h-full w-1/2 flex-col justify-between gap-2 py-2">
 				<h3 className="line-clamp-3 text-[14px] leading-relaxed text-darkBlue">
-					{language === "en"
+					{language === 'en'
 						? blog.metadata.title
-						: (blog.metadata as { title_dutch?: string }).title_dutch || blog.metadata.title}
+						: (blog.metadata as { title_dutch?: string }).title_dutch ||
+							blog.metadata.title}
 				</h3>
-				<Categories
-					className="rounded-sm bg-beige550 px-2 py-[3px] text-[12px] text-black"
-					categories={blog.categories.slice(0,2)}
-				/>
+				{blog && blog.categories && blog.categories.length > 0 && (
+					<Categories
+						className="rounded-sm bg-beige550 px-2 py-[3px] text-[12px] text-black"
+						categories={blog.categories.slice(0, 2)}
+					/>
+				)}
 			</div>
 		</Link>
 	)

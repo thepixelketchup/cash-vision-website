@@ -1,13 +1,13 @@
-"use client";
+'use client'
 
+import { useLanguage } from '@/context/LanguageContext'
 import { cn } from '@/lib/utils'
-import {Fragment, useEffect, useState} from 'react'
 import CTA from '@/ui/CTA'
+import { splitNCapitalize } from '@/ui/modules/blog/Category'
 import { stegaClean } from '@sanity/client/stega'
+import Link from 'next/link'
+import { Fragment, useEffect, useState } from 'react'
 import { CgChevronRight } from 'react-icons/cg'
-import Link from "next/link";
-import {splitNCapitalize} from "@/ui/modules/blog/Category";
-import {useLanguage} from "@/context/LanguageContext";
 
 export default function Breadcrumbs({
 	crumbs,
@@ -18,37 +18,43 @@ export default function Breadcrumbs({
 	currentPage: Sanity.Page | Sanity.BlogPost
 	className: string
 }>) {
+	const { language } = useLanguage()
 
-	const {language} = useLanguage();
+	const [blogLink, setBlogLink] = useState<string>(
+		language === 'nl' ? 'Blogs' : 'Blogs',
+	)
+	const [link, setLink] = useState<string>('')
 
-	const [blogLink, setBlogLink] = useState<string>(language==="nl"?"Blogs":"Blogs");
-	const [link, setLink] = useState<string>("");
-
-	function handleBlogPageName(){
-		const linkName:string | null = window.localStorage.getItem("pathname")
-		setLink(linkName!)
-		setBlogLink(linkName!.slice(1));
+	function handleBlogPageName() {
+		const linkName: string | null = window.localStorage.getItem('pathname')
+		if (linkName === null) {
+			setLink('/blog')
+			setBlogLink('/tax')
+		} else {
+			setLink(linkName!)
+			setBlogLink(linkName!.slice(1))
+		}
 	}
 
-	function changeLanguage(text:string){
-		if(text.toLowerCase()==="news"){
-			if(language==="en"){
-				return "News"
-			}else{
-				return "Nieuws"
+	function changeLanguage(text: string) {
+		if (text.toLowerCase() === 'news') {
+			if (language === 'en') {
+				return 'News'
+			} else {
+				return 'Nieuws'
 			}
-		}else{
-			if(language==="en"){
-				return "Knowledge Hub"
-			}else{
-				return "Kennishub"
+		} else {
+			if (language === 'en') {
+				return 'Knowledge Hub'
+			} else {
+				return 'Kennishub'
 			}
 		}
 	}
 
-	useEffect(()=>{
+	useEffect(() => {
 		handleBlogPageName()
-	},[])
+	}, [])
 
 	return (
 		<nav className={cn('w-full py-4 text-left text-sm', className)}>
@@ -57,9 +63,13 @@ export default function Breadcrumbs({
 				itemScope
 				itemType="https://schema.org/BreadcrumbList"
 			>
-				<Link href="/" className="hover:underline font-medium">Cash Vision</Link>
-				<CgChevronRight/>
-				<Link href={link} className="hover:underline font-medium">{changeLanguage(splitNCapitalize(blogLink,"-"))}</Link>
+				<Link href="/" className="font-medium hover:underline">
+					Cash Vision
+				</Link>
+				<CgChevronRight />
+				<Link href={link} className="font-medium hover:underline">
+					{changeLanguage(splitNCapitalize(blogLink, '-'))}
+				</Link>
 			</ol>
 		</nav>
 	)

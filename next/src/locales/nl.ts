@@ -404,11 +404,6 @@ const nl = {
 				'Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.',
 			buttons: [
 				{
-					text: 'Bereken maximale hypotheek',
-					href: '/mortgage/maximum-mortgage-calculator',
-				},
-				{ text: 'Huidige rente', href: '/mortgage/mortgage-interest-rates' },
-				{
 					text: 'Koop uw eerste huis',
 					href: '/blog/buying-a-house-in-the-netherlands',
 				},
@@ -762,110 +757,111 @@ const nl = {
 		title: 'Algemene voorwaarden voor Cash Vision Tax and Mortgage Advisors',
 		content: [
 			{
-				"heading": "Algemene voorwaarden voor Cash Vision Tax and Mortgage Advisors",
-				"text": "",
-				"subsections": [
+				heading:
+					'Algemene voorwaarden voor Cash Vision Tax and Mortgage Advisors',
+				text: '',
+				subsections: [
 					{
-						"subheading": "Laatst bijgewerkt: 1 september 2024",
-						"text": ""
-					}
-				]
+						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						text: '',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "Welkom op de website van Cash Vision Tax and Mortgage Advisors (\"wij,\" \"ons,\" of \"onze\"). Deze Algemene Voorwaarden (\"Voorwaarden\") regelen uw toegang tot en gebruik van onze website (www.cash-vision.nl) en gerelateerde diensten. Door gebruik te maken van onze website, gaat u akkoord met deze Voorwaarden. Als u niet akkoord gaat met deze Voorwaarden, gebruik dan onze website niet."
+				heading: '',
+				text: 'Welkom op de website van Cash Vision Tax and Mortgage Advisors ("wij," "ons," of "onze"). Deze Algemene Voorwaarden ("Voorwaarden") regelen uw toegang tot en gebruik van onze website (www.cash-vision.nl) en gerelateerde diensten. Door gebruik te maken van onze website, gaat u akkoord met deze Voorwaarden. Als u niet akkoord gaat met deze Voorwaarden, gebruik dan onze website niet.',
 			},
 			{
-				"heading": "Aanvaarding van voorwaarden",
-				"text": "Door toegang te krijgen tot of gebruik te maken van onze website, erkent u dat u deze Voorwaarden hebt gelezen, begrepen en ermee instemt gebonden te zijn aan deze Voorwaarden, evenals ons Privacybeleid en Cookiebeleid. Deze Voorwaarden gelden voor alle bezoekers, gebruikers en anderen die toegang hebben tot of gebruik maken van de website."
+				heading: 'Aanvaarding van voorwaarden',
+				text: 'Door toegang te krijgen tot of gebruik te maken van onze website, erkent u dat u deze Voorwaarden hebt gelezen, begrepen en ermee instemt gebonden te zijn aan deze Voorwaarden, evenals ons Privacybeleid en Cookiebeleid. Deze Voorwaarden gelden voor alle bezoekers, gebruikers en anderen die toegang hebben tot of gebruik maken van de website.',
 			},
 			{
-				"heading": "Gebruik van de website",
-				"text": "U stemt ermee in onze website alleen voor wettige doeleinden te gebruiken. U mag onze website niet gebruiken op een manier die:",
-				"subsections": [
+				heading: 'Gebruik van de website',
+				text: 'U stemt ermee in onze website alleen voor wettige doeleinden te gebruiken. U mag onze website niet gebruiken op een manier die:',
+				subsections: [
 					{
-						"subheading": "",
-						"text": "In strijd is met toepasselijke lokale, nationale of internationale wetten of regelgeving;"
+						subheading: '',
+						text: 'In strijd is met toepasselijke lokale, nationale of internationale wetten of regelgeving;',
 					},
 					{
-						"subheading": "",
-						"text": "Opzettelijk materiaal verzendt, ontvangt, uploadt, downloadt, gebruikt of hergebruikt dat niet voldoet aan onze inhoudsnormen;"
+						subheading: '',
+						text: 'Opzettelijk materiaal verzendt, ontvangt, uploadt, downloadt, gebruikt of hergebruikt dat niet voldoet aan onze inhoudsnormen;',
 					},
 					{
-						"subheading": "",
-						"text": "Zich voordoet als of een poging doet zich voor te doen als Cash Vision Tax and Mortgage Advisors, onze werknemers, een andere gebruiker of een andere persoon of entiteit;"
+						subheading: '',
+						text: 'Zich voordoet als of een poging doet zich voor te doen als Cash Vision Tax and Mortgage Advisors, onze werknemers, een andere gebruiker of een andere persoon of entiteit;',
 					},
 					{
-						"subheading": "",
-						"text": "Deelneemt aan gedrag dat het gebruik of het genot van de website door anderen beperkt of belemmert, of dat ons of gebruikers van de website kan schaden."
-					}
-				]
+						subheading: '',
+						text: 'Deelneemt aan gedrag dat het gebruik of het genot van de website door anderen beperkt of belemmert, of dat ons of gebruikers van de website kan schaden.',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "We behouden ons het recht voor om uw toegang tot de website op elk moment en om welke reden dan ook te beëindigen of te beperken, zonder kennisgeving."
+				heading: '',
+				text: 'We behouden ons het recht voor om uw toegang tot de website op elk moment en om welke reden dan ook te beëindigen of te beperken, zonder kennisgeving.',
 			},
 			{
-				"heading": "Intellectuele eigendomsrechten",
-				"text": "Alle inhoud, functies en functionaliteit (inclusief maar niet beperkt tot tekst, afbeeldingen, logo’s, pictogrammen, afbeeldingen en software) op de website zijn eigendom van Cash Vision Tax and Mortgage Advisors of zijn licentiegevers en zijn beschermd door internationale auteursrechten, handelsmerken, octrooien, handelsgeheimen en andere intellectuele eigendomswetten. U mag geen inhoud van onze website reproduceren, verspreiden, wijzigen, afgeleide werken maken, openbaar weergeven, openbaar uitvoeren, herpubliceren, downloaden, opslaan of verzenden zonder onze voorafgaande schriftelijke toestemming."
+				heading: 'Intellectuele eigendomsrechten',
+				text: 'Alle inhoud, functies en functionaliteit (inclusief maar niet beperkt tot tekst, afbeeldingen, logo’s, pictogrammen, afbeeldingen en software) op de website zijn eigendom van Cash Vision Tax and Mortgage Advisors of zijn licentiegevers en zijn beschermd door internationale auteursrechten, handelsmerken, octrooien, handelsgeheimen en andere intellectuele eigendomswetten. U mag geen inhoud van onze website reproduceren, verspreiden, wijzigen, afgeleide werken maken, openbaar weergeven, openbaar uitvoeren, herpubliceren, downloaden, opslaan of verzenden zonder onze voorafgaande schriftelijke toestemming.',
 			},
 			{
-				"heading": "Beperking van aansprakelijkheid",
-				"text": "Voor zover wettelijk toegestaan:",
-				"subsections": [
+				heading: 'Beperking van aansprakelijkheid',
+				text: 'Voor zover wettelijk toegestaan:',
+				subsections: [
 					{
-						"subheading": "Indirecte schade",
-						"text": "Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve werknemers, agenten en licentiegevers zijn niet aansprakelijk voor enige indirecte, incidentele, gevolgschade, speciale of bestraffende schade, inclusief maar niet beperkt tot verlies van winst, goodwill, gegevens of immateriële verliezen."
+						subheading: 'Indirecte schade',
+						text: 'Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve werknemers, agenten en licentiegevers zijn niet aansprakelijk voor enige indirecte, incidentele, gevolgschade, speciale of bestraffende schade, inclusief maar niet beperkt tot verlies van winst, goodwill, gegevens of immateriële verliezen.',
 					},
 					{
-						"subheading": "Directe schade",
-						"text": "Aansprakelijkheid voor directe schade wordt hierbij uitgesloten, tenzij anders bepaald door dwingend recht."
-					}
-				]
+						subheading: 'Directe schade',
+						text: 'Aansprakelijkheid voor directe schade wordt hierbij uitgesloten, tenzij anders bepaald door dwingend recht.',
+					},
+				],
 			},
 			{
-				"heading": "",
-				"text": "In geen geval zal onze totale aansprakelijkheid jegens u voor alle claims die voortvloeien uit of verband houden met uw gebruik van de website of diensten het bedrag overschrijden dat u, indien van toepassing, hebt betaald voor toegang tot de website of diensten."
+				heading: '',
+				text: 'In geen geval zal onze totale aansprakelijkheid jegens u voor alle claims die voortvloeien uit of verband houden met uw gebruik van de website of diensten het bedrag overschrijden dat u, indien van toepassing, hebt betaald voor toegang tot de website of diensten.',
 			},
 			{
-				"heading": "Kosten juridische procedures",
-				"text": "Voor zover u ons aansprakelijk stelt of een juridische procedure aanspant tegen ons, bent u verplicht alle redelijke kosten die wij hebben gemaakt te vergoeden voor zover de aansprakelijkheid van de hand wordt gewezen of u in het ongelijk wordt gesteld. Dit omvat, maar is niet beperkt tot, de daadwerkelijke kosten voor juridische bijstand (waaronder advocaatkosten), gerechtelijke kosten en alle andere kosten die redelijkerwijs verband houden met de procedure en/of het verdedigen van onze rechten."
+				heading: 'Kosten juridische procedures',
+				text: 'Voor zover u ons aansprakelijk stelt of een juridische procedure aanspant tegen ons, bent u verplicht alle redelijke kosten die wij hebben gemaakt te vergoeden voor zover de aansprakelijkheid van de hand wordt gewezen of u in het ongelijk wordt gesteld. Dit omvat, maar is niet beperkt tot, de daadwerkelijke kosten voor juridische bijstand (waaronder advocaatkosten), gerechtelijke kosten en alle andere kosten die redelijkerwijs verband houden met de procedure en/of het verdedigen van onze rechten.',
 			},
 			{
-				"heading": "Schadeloosstelling",
-				"text": "U stemt ermee in Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve functionarissen, directeuren, werknemers, agenten en licentiegevers te vrijwaren, verdedigen en schadeloos te stellen van en tegen alle claims, aansprakelijkheden, schade, vonnissen, verliezen, kosten, uitgaven of vergoedingen (inclusief redelijke advocatenkosten van derden) die voortvloeien uit of verband houden met uw schending van deze Voorwaarden of uw gebruik van de website, inclusief, maar niet beperkt tot, elk gebruik van de inhoud, diensten of producten van de website anders dan zoals uitdrukkelijk is toegestaan in deze Voorwaarden."
+				heading: 'Schadeloosstelling',
+				text: 'U stemt ermee in Cash Vision Tax and Mortgage Advisors, haar gelieerde ondernemingen en hun respectieve functionarissen, directeuren, werknemers, agenten en licentiegevers te vrijwaren, verdedigen en schadeloos te stellen van en tegen alle claims, aansprakelijkheden, schade, vonnissen, verliezen, kosten, uitgaven of vergoedingen (inclusief redelijke advocatenkosten van derden) die voortvloeien uit of verband houden met uw schending van deze Voorwaarden of uw gebruik van de website, inclusief, maar niet beperkt tot, elk gebruik van de inhoud, diensten of producten van de website anders dan zoals uitdrukkelijk is toegestaan in deze Voorwaarden.',
 			},
 			{
-				"heading": "Vrijwaring van garanties",
-				"text": "De informatie op deze website wordt uitsluitend voor algemene informatieve doeleinden verstrekt. Wij doen geen uitspraken of geven geen garanties van welke aard dan ook, expliciet of impliciet, over de volledigheid, juistheid, betrouwbaarheid, geschiktheid of beschikbaarheid van de website of de informatie, producten, diensten of gerelateerde grafische afbeeldingen op de website voor welk doel dan ook. Uw gebruik van de website is op eigen risico."
+				heading: 'Vrijwaring van garanties',
+				text: 'De informatie op deze website wordt uitsluitend voor algemene informatieve doeleinden verstrekt. Wij doen geen uitspraken of geven geen garanties van welke aard dan ook, expliciet of impliciet, over de volledigheid, juistheid, betrouwbaarheid, geschiktheid of beschikbaarheid van de website of de informatie, producten, diensten of gerelateerde grafische afbeeldingen op de website voor welk doel dan ook. Uw gebruik van de website is op eigen risico.',
 			},
 			{
-				"heading": "Toepasselijk recht",
-				"text": "Deze Voorwaarden en eventuele geschillen die voortvloeien uit of verband houden met deze Voorwaarden, inclusief hun geldigheid, interpretatie of afdwingbaarheid, worden beheerst door en geïnterpreteerd in overeenstemming met de wetten van Nederland, zonder rekening te houden met eventuele conflicterende wettelijke principes."
+				heading: 'Toepasselijk recht',
+				text: 'Deze Voorwaarden en eventuele geschillen die voortvloeien uit of verband houden met deze Voorwaarden, inclusief hun geldigheid, interpretatie of afdwingbaarheid, worden beheerst door en geïnterpreteerd in overeenstemming met de wetten van Nederland, zonder rekening te houden met eventuele conflicterende wettelijke principes.',
 			},
 			{
-				"heading": "Wijzigingen in de voorwaarden",
-				"text": "We kunnen deze Voorwaarden van tijd tot tijd bijwerken om wijzigingen in onze praktijken of om andere operationele, juridische of regelgevende redenen weer te geven. Wanneer we wijzigingen aanbrengen, zullen we de bijgewerkte Voorwaarden op onze website plaatsen en de datum \"Laatst bijgewerkt\" bovenaan deze pagina bijwerken. Uw voortdurende gebruik van de website na wijzigingen betekent dat u akkoord gaat met de herziene Voorwaarden."
+				heading: 'Wijzigingen in de voorwaarden',
+				text: 'We kunnen deze Voorwaarden van tijd tot tijd bijwerken om wijzigingen in onze praktijken of om andere operationele, juridische of regelgevende redenen weer te geven. Wanneer we wijzigingen aanbrengen, zullen we de bijgewerkte Voorwaarden op onze website plaatsen en de datum "Laatst bijgewerkt" bovenaan deze pagina bijwerken. Uw voortdurende gebruik van de website na wijzigingen betekent dat u akkoord gaat met de herziene Voorwaarden.',
 			},
 			{
-				"heading": "Neem contact met ons op",
-				"text": "Als u vragen of opmerkingen heeft over deze Voorwaarden, neem dan contact met ons op via:",
-				"subsections": [
+				heading: 'Neem contact met ons op',
+				text: 'Als u vragen of opmerkingen heeft over deze Voorwaarden, neem dan contact met ons op via:',
+				subsections: [
 					{
-						"subheading": "Cash Vision Tax and Mortgage Advisors",
-						"text": "Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam"
+						subheading: 'Cash Vision Tax and Mortgage Advisors',
+						text: 'Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam',
 					},
 					{
-						"subheading": "",
-						"text": "0203086761"
+						subheading: '',
+						text: '0203086761',
 					},
 					{
-						"subheading": "",
-						"text": "info@cash-vision.nl"
-					}
-				]
-			}
-		]
+						subheading: '',
+						text: 'info@cash-vision.nl',
+					},
+				],
+			},
+		],
 	},
 
 	privacyPolicy: {
