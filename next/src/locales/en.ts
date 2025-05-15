@@ -396,6 +396,14 @@ const en = {
 				'Just tell us what your situation is and leave the rest to Cash Vision.',
 			buttons: [
 				{
+					text: 'Calculate maximum Mortgage',
+					href: '/mortgage/maximum-mortgage-calculator',
+				},
+				{
+					text: 'Current Interest Rate',
+					href: '/mortgage/mortgage-interest-rates',
+				},
+				{
 					text: 'Buy your first house',
 					href: '/blog/buying-a-house-in-the-netherlands',
 				},
