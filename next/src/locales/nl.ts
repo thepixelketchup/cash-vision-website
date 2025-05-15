@@ -404,6 +404,11 @@ const nl = {
 				'Vertel ons gewoon wat uw situatie is en laat de rest over aan Cash Vision.',
 			buttons: [
 				{
+					text: 'Bereken maximale hypotheek',
+					href: '/mortgage/maximum-mortgage-calculator',
+				},
+				{ text: 'Huidige rente', href: '/mortgage/mortgage-interest-rates' },
+				{
 					text: 'Koop uw eerste huis',
 					href: '/blog/buying-a-house-in-the-netherlands',
 				},
