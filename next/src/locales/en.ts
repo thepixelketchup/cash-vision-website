@@ -360,7 +360,7 @@ const en = {
 			title: "Navigating the Dutch Mortgage Market? We've Got You Covered",
 			description:
 				'Let your Indian Mortgage Advisors handle the complexities, while you focus on your life in Netherlands.',
-			cta: 'Calculate your mortgage',
+			cta: 'Calculate Your Mortgage',
 		},
 		features: {
 			featureCards: [
