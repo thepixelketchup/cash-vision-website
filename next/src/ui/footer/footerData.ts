@@ -67,6 +67,10 @@ export const footerLinks: Record<string, FooterLinkType[]> = {
 		{
 			link: 'Governance',
 			href:'/governance'
+		},
+		{
+			link: 'Downloads',
+			href: '/downloads',
 		}
 	],
 }
