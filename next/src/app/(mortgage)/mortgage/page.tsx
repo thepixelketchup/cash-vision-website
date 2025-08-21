@@ -25,7 +25,7 @@ const page = () => {
 				imgUrl={mortgageImage}
 				button
 				buttonText={translations.mortgage.banner.cta}
-				buttonLink="/maximum-mortgage-calculator"
+				buttonLink="/mortgage/maximum-mortgage-calculator"
 				className="min-h-[90vh]"
 			/>
 			<Features featuresData={translations.mortgage.features.featureCards} />
