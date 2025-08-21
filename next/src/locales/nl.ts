@@ -368,7 +368,7 @@ const nl = {
 				'Navigeren door de Nederlandse hypotheekmarkt? Wij staan voor u klaar',
 			description:
 				'Laat uw Indiase hypotheekadviseurs de complexiteit afhandelen, terwijl u zich concentreert op uw leven in Nederland.',
-			cta: 'Maak een afspraak',
+			cta: 'Bereken uw hypotheek',
 		},
 		features: {
 			featureCards: [
