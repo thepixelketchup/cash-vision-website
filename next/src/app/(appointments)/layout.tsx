@@ -53,6 +53,7 @@ export default async function RootLayout({
 					</main>
 					<Footer className="bg-beige-light" />
 				</LanguageProvider>
+				<script src="//code.tidio.co/6ldousdhdfsvriygosxf1i7xbnzjhuuf.js" async></script>
 
 				<Analytics />
 				<SpeedInsights />
