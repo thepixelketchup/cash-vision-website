@@ -1533,6 +1533,10 @@ const en = {
 				link: 'Mortgage FAQs',
 				href: '/faq/mortgage',
 			},
+			{
+			link: 'Comparison Card',
+			href: 'https://vergelijkingskaart-hypotheek.tiiny.site/'
+			}
 		],
 		Tax: [
 			{

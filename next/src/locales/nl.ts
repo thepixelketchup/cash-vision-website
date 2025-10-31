@@ -1538,6 +1538,10 @@ const nl = {
 				link: 'Hypotheek FAQs',
 				href: '/faq/mortgage',
 			},
+			{
+			link: 'Vergelijkingskaart',
+			href: 'https://vergelijkingskaart-hypotheek.tiiny.site/'
+			}
 		],
 		Belasting: [
 			{
