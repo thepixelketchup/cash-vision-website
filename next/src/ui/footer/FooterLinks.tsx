@@ -12,6 +12,7 @@ export default function FooterLinks({ links, title }: FooterLinksProps) {
 					<Link
 						key={index}
 						href={link.href}
+						target={link.target ? link.target : "_self"}
 						className="text-left text-[12px] md:text-sm"
 					>
 						{link.link}

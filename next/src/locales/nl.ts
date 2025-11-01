@@ -1540,7 +1540,8 @@ const nl = {
 			},
 			{
 			link: 'Vergelijkingskaart',
-			href: 'https://vergelijkingskaart-hypotheek.tiiny.site/'
+			href: 'https://cash-vision.nl/Vergelijkingskaart%20Hypotheek.pdf',
+			target: "_blank"
 			}
 		],
 		Belasting: [

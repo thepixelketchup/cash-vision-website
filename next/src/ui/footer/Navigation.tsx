@@ -9,7 +9,7 @@ export default function FooterMenu() {
 
 	const footerLinks = translations.footer as Record<
 		string,
-		{ link: string; href: string }[]
+		{ link: string; href: string, target?: string }[]
 	>
 
 	return (

@@ -49,6 +49,7 @@ const AccordionItem = ({
 						<Link
 							key={index}
 							href={link.href}
+							target={link.target ? link.target : "_self"}
 							className="text-sm"
 							onClick={onClose}
 						>
@@ -66,7 +67,7 @@ const FooterAccordion = () => {
 	const [openIndex, setOpenIndex] = useState<number | null>(null)
 	const {translations} = useLanguage()
 
-	const footerLinks = translations.footer as Record<string, { link: string; href: string }[]>;
+	const footerLinks = translations.footer as Record<string, { link: string; href: string, target?: string }[]>;
 
 	const handleToggle = (index: number) => {
 		setOpenIndex(openIndex === index ? null : index)
