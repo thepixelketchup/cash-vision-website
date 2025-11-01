@@ -1540,7 +1540,8 @@ const nl = {
 			},
 			{
 			link: 'Vergelijkingskaart',
-			href: 'https://vergelijkingskaart-hypotheek.tiiny.site/'
+			href: 'https://vergelijkingskaart-hypotheek.tiiny.site/',
+			target: "_blank"
 			}
 		],
 		Belasting: [

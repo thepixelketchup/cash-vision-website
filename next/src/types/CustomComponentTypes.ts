@@ -4,6 +4,7 @@ import { IconType } from 'react-icons'
 export type FooterLinkType = {
 	link: string
 	href: string
+	target?: string
 }
 
 export type FooterLinksProps = {
