@@ -1424,15 +1424,15 @@ const nl = {
 					content: [
 						{
 							heading: 'KVK-nummer',
-							subheading: `87201151`,
+							subheading: `98624075`,
 						},
 						{
 							heading: 'Kifid-nummer',
-							subheading: `300.018443`,
+							subheading: `300.019366`,
 						},
 						{
 							heading: 'AFM-vergunningnummer',
-							subheading: '12049095',
+							subheading: '12050851',
 						},
 					],
 				},
@@ -1540,7 +1540,7 @@ const nl = {
 			},
 			{
 			link: 'Vergelijkingskaart',
-			href: 'https://cash-vision.nl/Vergelijkingskaart%20Hypotheek.pdf',
+			href: 'https://cash-vision.nl/Vergelijkingskaart-Hypotheek.pdf',
 			target: "_blank"
 			}
 		],
