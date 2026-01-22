@@ -1534,10 +1534,10 @@ const en = {
 				href: '/faq/mortgage',
 			},
 			{
-			link: 'Comparison Card',
-			href: 'https://cash-vision.nl/Vergelijkingskaart-Hypotheek.pdf',
-			target: "_blank"
-			}
+				link: 'Comparison Card',
+				href: 'https://cash-vision.nl/Vergelijkingskaart-Hypotheek.pdf',
+				target: '_blank',
+			},
 		],
 		Tax: [
 			{
