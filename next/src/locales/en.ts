@@ -852,16 +852,12 @@ const en = {
 				text: 'If you have any questions or comments about these Terms, please contact us at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: 'Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam',
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: '0203086761',
-					},
-					{
-						subheading: '',
-						text: 'info@cash-vision.nl',
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
@@ -1000,16 +996,12 @@ const en = {
 				text: 'If you have any questions or concerns about this Privacy Policy or our data practices, please contact us at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: `0203086761`,
-					},
-					{
-						subheading: '',
-						text: `info@cash-vision.nl`,
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
@@ -1092,16 +1084,12 @@ const en = {
 				text: 'If you have any questions about our use of cookies or this Cookie Statement, please contact us at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: `0203086761`,
-					},
-					{
-						subheading: '',
-						text: `info@cash-vision.nl`,
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
@@ -1156,16 +1144,12 @@ const en = {
 				text: 'If you have any questions or concerns about this Disclaimer or the content on our website, please contact us at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: `0203086761`,
-					},
-					{
-						subheading: '',
-						text: `info@cash-vision.nl`,
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
@@ -1226,16 +1210,12 @@ const en = {
 				text: 'If you believe that any content on this website infringes on your copyright or other intellectual property rights, please contact us immediately at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: `0203086761`,
-					},
-					{
-						subheading: '',
-						text: `info@cash-vision.nl`,
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
@@ -1338,16 +1318,12 @@ const en = {
 				text: 'For any questions or concerns related to the governance of www.cash-vision.nl, or if you need further information, please contact us at:',
 				subsections: [
 					{
-						subheading: 'Cash Vision Tax and Mortgage Advisors',
-						text: `Burgemeester Stramanweg 101, 2.0.7 1101 AA Amsterdam`,
+						subheading: 'Cash Vision B.V.',
+						text: 'Burgemeester Stramanweg 101, Unit 2.0.7',
 					},
 					{
 						subheading: '',
-						text: `0203086761`,
-					},
-					{
-						subheading: '',
-						text: `info@cash-vision.nl`,
+						text: '1101 AA, Amsterdam',
 					},
 				],
 			},
