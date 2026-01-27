@@ -767,7 +767,7 @@ const nl = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						subheading: 'Laatst bijgewerkt: 1 januari 2026',
 						text: '',
 					},
 				],
@@ -876,7 +876,7 @@ const nl = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						subheading: 'Laatst bijgewerkt: 1 januari 2026',
 						text: '',
 					},
 				],
@@ -1021,7 +1021,7 @@ const nl = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						subheading: 'Laatst bijgewerkt: 1 januari 2026',
 						text: '',
 					},
 				],
@@ -1109,7 +1109,7 @@ const nl = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						subheading: 'Laatst bijgewerkt: 1 januari 2026',
 						text: '',
 					},
 				],
@@ -1236,7 +1236,7 @@ const nl = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Laatst bijgewerkt: 1 september 2024',
+						subheading: 'Laatst bijgewerkt: 1 januari 2026',
 						text: '',
 					},
 				],
@@ -1391,7 +1391,7 @@ const nl = {
 					content: [
 						{
 							heading: 'Belasting & Hypotheek',
-							subheading: `020-3086761`,
+							subheading: `020 308 67 61`,
 						},
 					],
 				},

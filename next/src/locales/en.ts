@@ -766,7 +766,7 @@ const en = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last updated: September 1, 2024',
+						subheading: 'Last updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -874,7 +874,7 @@ const en = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -1018,7 +1018,7 @@ const en = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -1106,7 +1106,7 @@ const en = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -1232,7 +1232,7 @@ const en = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -1386,7 +1386,7 @@ const en = {
 					content: [
 						{
 							heading: 'Tax & Mortgage',
-							subheading: `020-3086761`,
+							subheading: `020 308 67 61`,
 						},
 					],
 				},
