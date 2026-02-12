@@ -9,6 +9,7 @@ import redirect from './documents/redirect'
 import logo from './documents/logo'
 import pricing from './documents/pricing'
 import testimonial from './documents/testimonial'
+import review from "./documents/review"
 
 // objects
 import cta from './objects/cta'
@@ -48,6 +49,7 @@ export const schemaTypes = [
 	logo,
 	pricing,
 	testimonial,
+	review,
 
 	// objects
 	cta,

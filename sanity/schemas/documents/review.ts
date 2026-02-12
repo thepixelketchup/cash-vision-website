@@ -1,0 +1,31 @@
+import { defineType, defineField } from "sanity";
+
+export default defineType({
+    name: "review",
+    title: "Review",
+    type: "document",
+    fields: [
+        defineField({ name: "query", type: "string" }),
+        defineField({ name: "name", type: "string" }),
+        defineField({ name: "google_id", type: "string" }),
+        defineField({ name: "place_id", type: "string" }),
+        defineField({ name: "location_link", type: "url" }),
+        defineField({ name: "reviews_link", type: "url" }),
+        defineField({ name: "reviews", type: "number" }),
+        defineField({ name: "rating", type: "number" }),
+        defineField({ name: "review_id", type: "string" }),
+        defineField({ name: "review_pagination_id", type: "string" }),
+        defineField({ name: "author_link", type: "url" }),
+        defineField({ name: "author_title", type: "string" }),
+        defineField({ name: "author_id", type: "string" }),
+        defineField({ name: "author_image", type: "url" }),
+        defineField({ name: "author_reviews_count", type: "number" }),
+        defineField({ name: "author_ratings_count", type: "number" }),
+        defineField({ name: "review_text", type: "text" }),
+        defineField({ name: "review_rating", type: "number" }),
+        defineField({ name: "review_timestamp", type: "number" }),
+        defineField({ name: "review_datetime_utc", type: "string" }),
+        defineField({ name: "review_likes", type: "number" }),
+        defineField({ name: "reviews_id", type: "string" }),
+    ],
+});

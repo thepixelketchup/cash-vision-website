@@ -67,13 +67,13 @@ export function TestimonialSlider({
 
 	const nextSlide = () => {
 		setCurrentIndex((prev) =>
-			prev >= maxIndex ? prev : prev + 1
+			prev >= maxIndex ? 0 : prev + 1
 		)
 	}
 
 	const prevSlide = () => {
 		setCurrentIndex((prev) =>
-			prev <= 0 ? 0 : prev - 1
+			prev <= 0 ? maxIndex : prev - 1
 		)
 	}
 
@@ -109,20 +109,30 @@ export function TestimonialSlider({
 								</p>
 
 								<div className="flex items-center gap-3 mt-4">
-									<Image
-										src={testImage ? testImage : testimonial.image}
-										alt="testimonial-image"
-										width={50}
-										height={50}
-										className="rounded-full object-cover"
-									/>
+									{(testImage || testimonial.image) && (
+										<Image
+											src={testImage ? testImage : testimonial.image!}
+											alt="testimonial-image"
+											width={50}
+											height={50}
+											className="rounded-full object-cover"
+										/>
+									)}
 
 									<div>
-										<h3 className="font-bold text-darkBlue900 uppercase text-sm">
-											{testimonial.name}
-										</h3>
+										{testimonial.reviewLink ? (
+											<a href={testimonial.reviewLink} target="_blank" rel="noopener noreferrer">
+												<h3 className="font-bold text-darkBlue900 uppercase text-sm hover:underline">
+													{testimonial.name}
+												</h3>
+											</a>
+										) : (
+											<h3 className="font-bold text-darkBlue900 uppercase text-sm">
+												{testimonial.name}
+											</h3>
+										)}
 										<div className="flex gap-1">
-											{Array.from({ length: 5 }).map((_, i) => (
+											{Array.from({ length: testimonial.reviewNumber ? Math.min(Math.max(testimonial.reviewNumber, 1), 5) : 5 }).map((_, i) => (
 												<FaStar key={i} className="text-yellow-500 text-xs" />
 											))}
 										</div>
@@ -138,21 +148,11 @@ export function TestimonialSlider({
 			{/* Arrows */}
 			<div className="flex items-center gap-10 text-blue300">
 				<FiArrowLeftCircle
-					className={cn(
-						"h-10 w-10 transition",
-						currentIndex === 0
-							? "opacity-30 cursor-not-allowed"
-							: "cursor-pointer hover:scale-110"
-					)}
+					className="h-10 w-10 transition cursor-pointer hover:scale-110"
 					onClick={prevSlide}
 				/>
 				<FiArrowRightCircle
-					className={cn(
-						"h-10 w-10 transition",
-						currentIndex >= maxIndex
-							? "opacity-30 cursor-not-allowed"
-							: "cursor-pointer hover:scale-110"
-					)}
+					className="h-10 w-10 transition cursor-pointer hover:scale-110"
 					onClick={nextSlide}
 				/>
 			</div>

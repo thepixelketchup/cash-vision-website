@@ -86,7 +86,7 @@ export type BannerProps = {
 // Tax-Mortgage Features Component
 export type FeaturesProps = {
 	title?: string
-	featuresData:FeaturesCardType[]
+	featuresData: FeaturesCardType[]
 }
 
 // TabNavigation Component
@@ -129,21 +129,21 @@ export type FAQAccordionProps = {
 }
 
 // Hero Component
-export type HeroPropTypes={
-	language:String
-	title:string
-	subtitle:string
-	description:string
-	cta:string
-	features:string[]
+export type HeroPropTypes = {
+	language: String
+	title: string
+	subtitle: string
+	description: string
+	cta: string
+	features: string[]
 }
 
 // Stats Component
-export type StatsPropTypes={
-	stats:Record<string, string>
-	title:string
-	description:string
-	buttons:StatsButtonType[]
+export type StatsPropTypes = {
+	stats: Record<string, string>
+	title: string
+	description: string
+	buttons: StatsButtonType[]
 }
 
 type StatsButtonType = {
@@ -171,132 +171,134 @@ type CardDataType = {
 
 //Features Component
 export type FeaturesComponentType = {
-	desc1:string
-	desc2:string
-	featureCards:FeaturesCardType[]
-	cta:string
+	desc1: string
+	desc2: string
+	featureCards: FeaturesCardType[]
+	cta: string
 }
 
 type FeaturesCardType = {
-	title:string
-	description:string
-	Icon:IconType
+	title: string
+	description: string
+	Icon: IconType
 }
 
 //Testimonials Component
 export type TestimonialsComponentType = {
-	title:string
-	description:string
-	category:"about" | "tax" | "mortgage"
-	testimonialData:TestimonialsDataType[]
+	title: string
+	description: string
+	category: "about" | "tax" | "mortgage"
+	testimonialData: TestimonialsDataType[]
 }
 
 export type TestimonialsDataType = {
-	id:number
-	text:string
-	name:string
-	image:StaticImageData
+	id: number | string
+	text: string
+	name: string
+	image?: StaticImageData | string
+	reviewNumber?: number
+	reviewLink?: string
 }
 
 export type ResourcesComponentType = {
-	buttonURL:string
-	category?:"tax"|"mortgage"
-	blogs:BlogDataType[]
-	title:string
-	cta:string
+	buttonURL: string
+	category?: "tax" | "mortgage"
+	blogs: BlogDataType[]
+	title: string
+	cta: string
 }
 
 type BlogDataType = {
-	image:StaticImageData
-	text:string
-	link:string
+	image: StaticImageData
+	text: string
+	link: string
 }
 
 export type FAQComponentType = {
-	title:string
-	category:"tax" | "mortgage"
-	faqData:FAQDataType[]
+	title: string
+	category: "tax" | "mortgage"
+	faqData: FAQDataType[]
 }
 
 type FAQDataType = {
-	heading:string
-	desc:string
+	heading: string
+	desc: string
 }
 
 export type TaxServicesComponentType = {
-	title:string
-	category:"tax" | "mortgage"
-	description:string
-	buttons:{
-		text:string
-		href:string
+	title: string
+	category: "tax" | "mortgage"
+	description: string
+	buttons: {
+		text: string
+		href: string
 	}[]
-	cardData:CardDataType
+	cardData: CardDataType
 }
 
 //About Us Page
 export type AboutUsBanner = Pick<BannerProps, 'heading'> & {
-	breadcrumbs:Breadcrumb[]
+	breadcrumbs: Breadcrumb[]
 }
 
 type Breadcrumb = {
-	text:string,
-	link:string,
+	text: string,
+	link: string,
 }
 
 export type TeamProps = {
-	title:string
-	teamData:TeamInfo[]
+	title: string
+	teamData: TeamInfo[]
 }
 
 type TeamInfo = {
-	name:string
-	image:StaticImageData
-	description:string[]
+	name: string
+	image: StaticImageData
+	description: string[]
 }
 
 export type AboutServicesType = {
-	title:string
-	description:string
-	servicesDesc:AboutUsServiceData[]
+	title: string
+	description: string
+	servicesDesc: AboutUsServiceData[]
 }
 
 type AboutUsServiceData = {
-	title:string
-	description:string
+	title: string
+	description: string
 }
 
 //Contact Us
 
 export type ContactUsInfoType = {
-	title:string
-	contactData:ContactCardType[]
-	secondTitle:string
-	socials:{
-		icon:IconType
-		title:string
-		link:string
+	title: string
+	contactData: ContactCardType[]
+	secondTitle: string
+	socials: {
+		icon: IconType
+		title: string
+		link: string
 	}[]
-	thirdTitle:string
-	description:string
-	cta:string
+	thirdTitle: string
+	description: string
+	cta: string
 }
 
 type ContactCardType = {
-	icon:IconType
-	content:{
-		heading:string
-		subheading:string
+	icon: IconType
+	content: {
+		heading: string
+		subheading: string
 	}[]
 }
 
 export type ContactFormType = {
-	title:string
-	fields:ContactFormField[]
-	cta:{
-		initial:string
-		loading:string
-		final:string
+	title: string
+	fields: ContactFormField[]
+	cta: {
+		initial: string
+		loading: string
+		final: string
 	}
 }
 

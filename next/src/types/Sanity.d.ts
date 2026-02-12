@@ -87,6 +87,31 @@ declare global {
 			}
 		}>
 
+		type Review = SanityDocument<{
+			query?: string
+			name?: string
+			google_id?: string
+			place_id?: string
+			location_link?: string
+			reviews_link?: string
+			reviews?: number
+			rating?: number
+			review_id?: string
+			review_pagination_id?: string
+			author_link?: string
+			author_title?: string
+			author_id?: string
+			author_image?: string
+			author_reviews_count?: number
+			author_ratings_count?: number
+			review_text?: string
+			review_rating?: number
+			review_timestamp?: number
+			review_datetime_utc?: string
+			review_likes?: number
+			reviews_id?: string
+		}>
+
 		// objects
 
 		type CTA = {
@@ -132,4 +157,4 @@ declare global {
 	}
 }
 
-export {}
+export { }
