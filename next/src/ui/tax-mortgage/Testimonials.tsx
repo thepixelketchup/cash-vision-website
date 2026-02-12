@@ -5,7 +5,7 @@ import { TestimonialsComponentType } from "@/types/CustomComponentTypes";
 const Testimonials = ({ category, title, description, testimonialData }: TestimonialsComponentType) => {
 	return (
 		<div className="mb-20 flex w-full items-center justify-center bg-beige200 px-mobileSides xl:px-sides">
-			<div className="flex flex-col items-center w-full justify-between py-28">
+			<div className="flex flex-col items-center w-full justify-between gap-5 py-28">
 				<div className="flex flex-col h-1/2 w-full lg:w-1/2 items-center justify-center text-darkBlue">
 					<h1 className="text-[32px] lg:text-[36px] xl:text-[42px] font-bold">
 						{title}
@@ -15,7 +15,7 @@ const Testimonials = ({ category, title, description, testimonialData }: Testimo
 					</p>
 				</div>
 				<TestimonialSlider
-					className="rounded-xl border-transparent bg-white"
+					className="rounded-xl border-transparent"
 					type="no-quote"
 					testImage={testImage}
 					category={category}
