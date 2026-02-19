@@ -1374,7 +1374,7 @@ const nl = {
 					content: [
 						{
 							heading: 'Amsterdam',
-							subheading: `Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
+							subheading: `Cash Vision B.V.<br />Burgemeester Stramanweg 101, 2.0.7, <br/>1101 AA Amsterdam`,
 						},
 						{
 							heading: 'Eindhoven',

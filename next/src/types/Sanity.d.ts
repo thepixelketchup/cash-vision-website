@@ -110,6 +110,7 @@ declare global {
 			review_datetime_utc?: string
 			review_likes?: number
 			reviews_id?: string
+			review_link?: string
 		}>
 
 		// objects
