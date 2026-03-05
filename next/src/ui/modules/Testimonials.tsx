@@ -3,7 +3,7 @@ import user from '@/assets/user.png'
 import { cn } from '@/lib/utils'
 import { StaticImport } from 'next/dist/shared/lib/get-img-props'
 import Image from 'next/image'
-import { useCallback, useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { FaQuoteLeft, FaStar } from 'react-icons/fa6'
 import { FiArrowLeftCircle, FiArrowRightCircle } from 'react-icons/fi'
 import { TestimonialsDataType } from "@/types/CustomComponentTypes";
@@ -45,23 +45,6 @@ function TestimonialCardContent({
 	type: "quote" | "no-quote"
 	testImage?: string | StaticImport
 }) {
-	const [expanded, setExpanded] = useState(false)
-	const [isClamped, setIsClamped] = useState(false)
-	const textRef = useRef<HTMLParagraphElement>(null)
-
-	useEffect(() => {
-		const el = textRef.current
-		if (el) {
-			setIsClamped(el.scrollHeight > el.clientHeight)
-		}
-	}, [testimonial.text])
-
-	const handleToggle = useCallback((e: React.MouseEvent) => {
-		e.preventDefault()
-		e.stopPropagation()
-		setExpanded((prev) => !prev)
-	}, [])
-
 	return (
 		<div className="flex flex-col justify-between bg-white rounded-2xl shadow-md p-6 w-full h-full min-h-[250px]">
 			{type === "quote" && (
@@ -69,19 +52,17 @@ function TestimonialCardContent({
 			)}
 
 			<div>
-				<p
-					ref={textRef}
-					className={cn("text-base", !expanded && "line-clamp-4")}
-				>
+				<p className="text-base line-clamp-4">
 					{testimonial.text}
 				</p>
-				{(isClamped || expanded) && (
-					<button
-						onClick={handleToggle}
-						className="text-sm text-blue-600 hover:underline mt-1 font-medium"
+				{testimonial.reviewLink && (
+					<Link
+						href={testimonial.reviewLink}
+						target="_blank"
+						className="inline-block text-sm text-footerBlue hover:underline mt-1 font-medium"
 					>
-						{expanded ? "Show less" : "Read more"}
-					</button>
+						Read more
+					</Link>
 				)}
 			</div>
 
@@ -172,35 +153,19 @@ export function TestimonialSlider({
 						transform: `translateX(-${currentIndex * cardWidthPercent}%)`,
 					}}
 				>
-					{testimonialData.map((testimonial) =>
-						testimonial.reviewLink ? (
-							<Link
-								target='_blank'
-								href={testimonial.reviewLink}
-								key={testimonial.id}
-								style={{ flex: `0 0 ${cardWidthPercent}%` }}
-								className="p-3 flex"
-							>
-								<TestimonialCardContent
-									testimonial={testimonial}
-									type={type}
-									testImage={testImage}
-								/>
-							</Link>
-						) : (
-							<div
-								key={testimonial.id}
-								style={{ flex: `0 0 ${cardWidthPercent}%` }}
-								className="p-3 flex"
-							>
-								<TestimonialCardContent
-									testimonial={testimonial}
-									type={type}
-									testImage={testImage}
-								/>
-							</div>
-						)
-					)}
+					{testimonialData.map((testimonial) => (
+						<div
+							key={testimonial.id}
+							style={{ flex: `0 0 ${cardWidthPercent}%` }}
+							className="p-3 flex"
+						>
+							<TestimonialCardContent
+								testimonial={testimonial}
+								type={type}
+								testImage={testImage}
+							/>
+						</div>
+					))}
 				</div>
 			</div>
 
