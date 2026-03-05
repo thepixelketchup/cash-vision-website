@@ -67,6 +67,7 @@ export type CustomButtonProps = {
 	Icon?: IconType
 	href?: string
 	iconPos?: 'left' | 'right'
+	disabled?: boolean
 }
 
 // Banner Component
