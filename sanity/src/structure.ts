@@ -25,6 +25,7 @@ const structure: StructureResolver = (S, context) =>
 				S.documentTypeListItem('logo').title('Logos'),
 				S.documentTypeListItem('pricing').title('Pricing tiers'),
 				S.documentTypeListItem('testimonial').title('Testimonials'),
+				S.documentTypeListItem('review').title('Reviews'),
 			]).icon(BsDatabaseAdd),
 		])
 

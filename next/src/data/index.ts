@@ -119,7 +119,7 @@ export const staticPagesContent = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -226,7 +226,7 @@ export const staticPagesContent = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -371,7 +371,7 @@ export const staticPagesContent = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -460,7 +460,7 @@ export const staticPagesContent = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],
@@ -591,7 +591,7 @@ export const staticPagesContent = {
 				text: '',
 				subsections: [
 					{
-						subheading: 'Last Updated: September 01, 2024',
+						subheading: 'Last Updated: January 01, 2026',
 						text: '',
 					},
 				],

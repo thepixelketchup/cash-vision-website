@@ -13,6 +13,7 @@ const CustomButton: React.FC<CustomButtonProps> = ({
 	Icon,
 	href,
 	iconPos,
+	disabled,
 }) => {
 	let variantStyles
 	switch (variants) {

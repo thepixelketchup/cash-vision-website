@@ -37,6 +37,19 @@ export async function getSite() {
 	return site
 }
 
+export const reviewQuery = groq`
+	...,
+`
+
+export async function getReviews() {
+	return await fetchSanity<Sanity.Review[]>(
+		groq`*[_type == 'review'] | order(review_timestamp desc){
+			${reviewQuery}
+		}`,
+		{ tags: ['reviews'] },
+	)
+}
+
 export const modulesQuery = groq`
 	...,
 	ctas[]{

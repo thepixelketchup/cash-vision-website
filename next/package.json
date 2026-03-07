@@ -11,6 +11,7 @@
 		"deploy-prod": "npx vercel --prod"
 	},
 	"dependencies": {
+		"@marsidev/react-turnstile": "^1.4.2",
 		"@next/third-parties": "^14.2.4",
 		"@portabletext/react": "^3.1.0",
 		"@portabletext/to-html": "^2.0.13",
