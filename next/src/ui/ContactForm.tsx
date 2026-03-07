@@ -1,13 +1,12 @@
 'use client'
 
 import React, { FormEvent, forwardRef, useRef, useState } from 'react'
-import { Turnstile } from "@marsidev/react-turnstile"
+import { Turnstile } from '@marsidev/react-turnstile'
 import ClipLoader from 'react-spinners/ClipLoader'
 import CustomButton from './CustomButton'
-import { ContactFormField, ContactFormType } from "@/types/CustomComponentTypes";
+import { ContactFormField, ContactFormType } from '@/types/CustomComponentTypes'
 
 const ContactForm = ({ title, fields, cta }: ContactFormType) => {
-
 	const emailRef = useRef<HTMLInputElement>(null)
 	const messageRef = useRef<HTMLTextAreaElement>(null)
 	const fNameRef = useRef<HTMLInputElement>(null)
@@ -19,19 +18,19 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 
 	function merge(fields: ContactFormField[], refs: React.RefObject<any>[]) {
 		fields.forEach((field, i) => {
-			field["ref"] = refs[i]
+			field['ref'] = refs[i]
 		})
 		return fields
 	}
 
 	const refs = [fNameRef, lNameRef, phoneRef, emailRef, messageRef]
-	const contactFormFields = merge(fields, refs);
+	const contactFormFields = merge(fields, refs)
 
 	async function handleSubmit(e: FormEvent) {
 		e.preventDefault()
 
 		if (!captchaToken) {
-			alert("Please complete captcha verification")
+			alert('Please complete captcha verification')
 			return
 		}
 
@@ -42,7 +41,6 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 			lNameRef.current &&
 			phoneRef.current
 		) {
-
 			const email = emailRef.current.value
 			const message = messageRef.current.value
 			const fName = fNameRef.current.value
@@ -61,28 +59,27 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 						fName,
 						lName,
 						phone,
-						token: captchaToken
+						token: captchaToken,
 					}),
 				})
 
 				if (!response.ok) {
-					throw new Error("Captcha or email failed")
+					throw new Error('Captcha or email failed')
 				}
 
 				setLoading(2)
 
-				emailRef.current.value = ""
-				messageRef.current.value = ""
-				fNameRef.current.value = ""
-				lNameRef.current.value = ""
-				phoneRef.current.value = ""
+				emailRef.current.value = ''
+				messageRef.current.value = ''
+				fNameRef.current.value = ''
+				lNameRef.current.value = ''
+				phoneRef.current.value = ''
 
 				setCaptchaToken(null)
 
 				setTimeout(() => {
-					setLoading(0);
-				}, 1500);
-
+					setLoading(0)
+				}, 1500)
 			} catch (error) {
 				setLoading(0)
 				console.error('Error sending email:', error)
@@ -103,7 +100,6 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 				onSubmit={handleSubmit}
 				className="flex h-full w-full flex-col items-center gap-3"
 			>
-
 				<div className="flex w-full flex-col items-center justify-center gap-3 sm:flex-row">
 					{contactFormFields.slice(0, 2).map((field, index) => (
 						<CustomInput
@@ -139,9 +135,11 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 					variants="primary"
 					type="submit"
 					text={
-						loading === 0 ? cta.initial :
-							loading === 1 ? cta.loading :
-								cta.final
+						loading === 0
+							? cta.initial
+							: loading === 1
+								? cta.loading
+								: cta.final
 					}
 					className={`w-1/2 ${loading === 2 && 'bg-green-600'}`}
 					disabled={!captchaToken || loading === 1}
@@ -152,15 +150,12 @@ const ContactForm = ({ title, fields, cta }: ContactFormType) => {
 						<ClipLoader size={20} />
 					</div>
 				)}
-
 			</form>
 		</div>
 	)
 }
 
 export default ContactForm
-
-
 
 type CustomInputType = {
 	type: string
@@ -172,11 +167,9 @@ const CustomInput = forwardRef<
 	HTMLInputElement | HTMLTextAreaElement,
 	CustomInputType
 >(({ type, name, placeholder }, ref) => {
-
 	return (
 		<>
 			{type === 'textarea' ? (
-
 				<div className="flex w-full flex-col gap-2">
 					<label className="font-bold text-darkBlue">
 						{name[0].toUpperCase() + name.slice(1)}
@@ -188,16 +181,12 @@ const CustomInput = forwardRef<
 						placeholder={placeholder}
 						className="w-full rounded-lg border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
 						rows={8}
+						required
 					/>
-
 				</div>
-
 			) : (
-
 				<div className="flex w-full flex-col gap-2">
-					<label className="font-bold text-darkBlue">
-						{placeholder}
-					</label>
+					<label className="font-bold text-darkBlue">{placeholder}</label>
 
 					<input
 						ref={ref as React.Ref<HTMLInputElement>}
@@ -205,10 +194,9 @@ const CustomInput = forwardRef<
 						name={name}
 						placeholder={placeholder}
 						className="w-full rounded-lg border border-gray-200 px-4 py-3 text-sm outline-none md:text-lg"
+						required
 					/>
-
 				</div>
-
 			)}
 		</>
 	)

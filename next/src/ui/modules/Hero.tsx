@@ -2,6 +2,7 @@ import heroImg from '@/assets/couple.jpg'
 import { HeroPropTypes } from '@/types/CustomComponentTypes'
 import Image from 'next/image'
 import CustomButton from '../CustomButton'
+import { Fragment } from 'react'
 
 const Hero = ({
 	title,
@@ -26,9 +27,9 @@ const Hero = ({
 						dangerouslySetInnerHTML={{ __html: title }}
 					/>
 					<h2 className="xs:text-[28px] relative text-[20px] font-bold sm:text-[32px] xl:text-[42px]">
-						{language==="en"?subtitle.split(' ').slice(0, -2).join(' '):subtitle.split(' ').slice(0, -1).join(' ')}{' '}
+						{language === "en" ? subtitle.split(' ').slice(0, -2).join(' ') : subtitle.split(' ').slice(0, -1).join(' ')}{' '}
 						<span className="relative">
-							{language==="en"?subtitle.split(' ').slice(-2).join(' '):subtitle.split(' ').slice(-1).join(' ')}
+							{language === "en" ? subtitle.split(' ').slice(-2).join(' ') : subtitle.split(' ').slice(-1).join(' ')}
 							<span className="absolute bottom-0 left-0 -z-10 h-[40%] w-full rounded-md bg-beige600 xl:rounded-lg"></span>
 						</span>
 					</h2>
@@ -47,10 +48,10 @@ const Hero = ({
 			</div>
 			<p className="flex h-24 w-full items-center justify-between bg-beige500 px-mobileSides text-[16px] text-brown500 sm:h-40 sm:justify-around sm:text-[28px] xl:px-sides">
 				{features.map((feature, index) => (
-					<>
+					<Fragment key={index}>
 						<span>{feature}</span>
 						{index !== features.length - 1 && <span>|</span>}
-					</>
+					</Fragment>
 				))}
 			</p>
 		</section>
