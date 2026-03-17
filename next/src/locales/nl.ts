@@ -148,6 +148,7 @@ const nl = {
 			title: 'Wat onze klanten van ons vinden',
 			description:
 				'Cash Vision levert deskundig financieel advies en biedt gepersonaliseerde oplossingen om klanten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u te begeleiden bij elke stap van uw financiële reis.',
+			googleRating: 'Beoordeeld met <strong>{{rating}}/5</strong> op Google (<span class="font-bold">{{count}} Recensies</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -267,6 +268,7 @@ const nl = {
 			title: 'Wat onze klanten van ons vinden',
 			description:
 				'Bij Cash Vision bieden we deskundige belastingbegeleiding en helpen we klanten de complexiteit te vereenvoudigen en hun financiële resultaten te optimaliseren. Vertrouw op onze ervaring om uw belastingplanning naadloos en zonder stress te laten verlopen.',
+			googleRating: 'Beoordeeld met <strong>{{rating}}/5</strong> op Google (<span class="font-bold">{{count}} Recensies</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -450,6 +452,7 @@ const nl = {
 			title: 'Wat onze klanten van ons vinden',
 			description:
 				'Cash Vision biedt deskundig hypotheekadvies en helpt klanten bij het vinden van op maat gemaakte oplossingen voor hun financieringsbehoeften. Vertrouw op onze expertise om u moeiteloos door elke stap van het hypotheekproces te begeleiden.',
+			googleRating: 'Beoordeeld met <strong>{{rating}}/5</strong> op Google (<span class="font-bold">{{count}} Recensies</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -598,6 +601,7 @@ const nl = {
 			title: 'Wat onze klanten van ons vinden',
 			description:
 				'Cash Vision levert deskundig financieel advies en biedt persoonlijke oplossingen om cliënten te helpen hun doelen te bereiken. Vertrouw op hun ervaring om u door elke stap van uw financiële reis te begeleiden.',
+			googleRating: 'Beoordeeld met <strong>{{rating}}/5</strong> op Google (<span class="font-bold">{{count}} Recensies</span>)',
 			testimonialsData: [
 				{
 					id: 1,

@@ -143,6 +143,7 @@ const en = {
 			title: 'What our clients think of us',
 			description:
 				'Cash Vision delivers expert financial advice, offering personalized solutions to help clients achieve their goals. Trust their experience to guide you through every step of your financial journey.',
+			googleRating: 'Rated <strong>{{rating}}/5</strong> on Google (<span class="font-bold">{{count}} Reviews</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -262,6 +263,7 @@ const en = {
 			title: 'What our clients think of us',
 			description:
 				'At Cash Vision, we offer expert tax guidance, helping clients simplify complexities and optimize their financial outcomes. Rely on our experience to make your tax planning seamless and stress-free.',
+			googleRating: 'Rated <strong>{{rating}}/5</strong> on Google (<span class="font-bold">{{count}} Reviews</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -445,6 +447,7 @@ const en = {
 			title: 'What our clients think of us',
 			description:
 				'Cash Vision provides expert mortgage advice, helping clients find tailored solutions for their home financing needs. Trust our expertise to guide you through every step of the mortgage process with ease.',
+			googleRating: 'Rated <strong>{{rating}}/5</strong> on Google (<span class="font-bold">{{count}} Reviews</span>)',
 			testimonialsData: [
 				{
 					id: 1,
@@ -601,6 +604,7 @@ const en = {
 			title: 'What our clients think of us',
 			description:
 				'Cash Vision delivers expert financial advice, offering personalized solutions to help clients achieve their goals. Trust their experience to guide you through every step of your financial journey.',
+			googleRating: 'Rated <strong>{{rating}}/5</strong> on Google (<span class="font-bold">{{count}} Reviews</span>)',
 			testimonialsData: [
 				{
 					id: 1,
