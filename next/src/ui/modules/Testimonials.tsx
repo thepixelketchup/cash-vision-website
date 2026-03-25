@@ -59,7 +59,7 @@ function TestimonialCardContent({
 					<Link
 						href={testimonial.reviewLink}
 						target="_blank"
-						className="inline-block text-sm text-footerBlue hover:underline mt-1 font-medium"
+						className="inline-block text-sm text-darkBlue900 underline mt-1 font-bold hover:text-black"
 					>
 						Read more
 					</Link>
